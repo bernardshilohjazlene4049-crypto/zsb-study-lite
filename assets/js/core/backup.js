@@ -3,6 +3,65 @@ import { clearAllStores, dumpStores, getAll, put } from "./storage.js";
 import { mergeMistake } from "../features/mistake-rules.js";
 import { readRecentTopic, RECENT_TOPIC_META_KEY, saveRecentTopic } from "../features/recent-learning.js";
 
+// 这些学习数据仍由旧版互动页保存在 localStorage。只允许学习记录进入备份，
+// 不导出 tutor/ocr/sync 地址，避免把外部服务配置带到另一台设备。
+export const LOCAL_LEARNING_KEYS = [
+  "zsb.exam.07.v1", "zsb.exam.07.practical.v1", "zsb.exam.07.diagnosis.v1", "zsb.exam.07.report.v1",
+  "zsb.reader.favorites.v1", "zsb.lesson-checklist.v1", "zsb.atlas.last.v1",
+  "zsb.ui.lastTopic", "zsb.ui.lastTopicAt", "zsb.ui.lastTopicLocation", "zsb.ui.optional.digital_electronics",
+  "zsb.ui.overviewRange", "zsb.ui.graphColor", "zsb.system.mode.v1", "zsb.daily.goal.v1",
+  "zsb.codelab.v1.c", "zsb.codelab.v1.html", "zsb.codelab.v1.sql", "zsb.codelab.v1.c_stdin"
+];
+const LOCAL_CLEAR_KEYS = [
+  "zsb.exam.07.v1", "zsb.exam.07.practical.v1", "zsb.exam.07.diagnosis.v1", "zsb.exam.07.report.v1",
+  "zsb.reader.favorites.v1", "zsb.lesson-checklist.v1", "zsb.atlas.last.v1",
+  "zsb.ui.lastTopic", "zsb.ui.lastTopicAt", "zsb.ui.lastTopicLocation",
+  "zsb.codelab.v1.c", "zsb.codelab.v1.html", "zsb.codelab.v1.sql", "zsb.codelab.v1.c_stdin"
+];
+
+export function readLocalLearning(storage = globalThis.localStorage) {
+  const values = {};
+  for (const key of LOCAL_LEARNING_KEYS) {
+    try {
+      const value = storage?.getItem(key);
+      if (value !== null) values[key] = value;
+    } catch { /* 某些浏览器禁止读取单个键时跳过该键 */ }
+  }
+  return values;
+}
+
+function mergeLocalValue(current, incoming, key) {
+  if (current === null || current === undefined) return incoming;
+  if (key === "zsb.reader.favorites.v1") {
+    try {
+      const a = JSON.parse(current), b = JSON.parse(incoming);
+      if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify([...new Set([...a, ...b])]);
+    } catch { /* 保留当前原文 */ }
+  }
+  if (/^zsb\.(exam\.07\.(?:v1|practical\.v1)|lesson-checklist\.v1)$/.test(key)) {
+    try {
+      const a = JSON.parse(current), b = JSON.parse(incoming);
+      if (a && b && !Array.isArray(a) && !Array.isArray(b)) return JSON.stringify({ ...b, ...a });
+    } catch { /* 保留当前原文 */ }
+  }
+  // 文本编辑器草稿和偏好可能正在编辑，已有值优先，避免导入覆盖当前输入。
+  return current;
+}
+
+export function restoreLocalLearning(values, storage = globalThis.localStorage) {
+  if (!values || typeof values !== "object" || Array.isArray(values)) return [];
+  const restored = [];
+  for (const key of LOCAL_LEARNING_KEYS) {
+    if (typeof values[key] !== "string") continue;
+    try {
+      const current = storage?.getItem(key);
+      storage?.setItem(key, mergeLocalValue(current, values[key], key));
+      restored.push(key);
+    } catch { /* 单个键失败不阻塞 IndexedDB 记录恢复 */ }
+  }
+  return restored;
+}
+
 export function validateBundle(data) {
   if (!data || typeof data !== "object" || Array.isArray(data)) {
     throw new Error("这份备份无法读取。");
@@ -49,7 +108,8 @@ export async function exportBundle() {
     exported_at: new Date().toISOString(),
     app: "zsb-study",
     learner_id: "local-guest",
-    stores
+    stores,
+    local_storage: readLocalLearning()
   };
 }
 
@@ -182,15 +242,14 @@ export async function importBundle(data) {
     report.skipped[name] = skipCount;
   }
 
+  report.local_storage = restoreLocalLearning(data.local_storage);
   return report;
 }
 
 export async function wipeLocalLearningData() {
   await clearAllStores();
   try {
-    localStorage.removeItem(UI_KEYS.lastTopic);
-    localStorage.removeItem(UI_KEYS.lastTopicAt);
-    localStorage.removeItem(UI_KEYS.lastTopicLocation);
+    for (const key of LOCAL_CLEAR_KEYS) localStorage.removeItem(key);
   } catch {
     // 浏览器禁止 localStorage 时，IndexedDB 中的对应记录已随其他学习记录清空。
   }

@@ -97,7 +97,7 @@ async function downloadBackup(ctx, report) {
   link.remove();
   URL.revokeObjectURL(url);
   try { localStorage.setItem(UI_KEYS.lastExportAt, bundle.exported_at); } catch { /* ignore */ }
-  report.textContent = `已导出。作答 ${bundle.stores.attempts?.length || 0} 条，错题档案 ${bundle.stores.mistake_entries?.length || 0} 条。`;
+    report.textContent = `已导出。作答 ${bundle.stores.attempts?.length || 0} 条，错题档案 ${bundle.stores.mistake_entries?.length || 0} 份，实操与收藏 ${Object.keys(bundle.local_storage || {}).length} 项。`;
 }
 
 async function importLearning(ctx, event, report) {
@@ -111,7 +111,7 @@ async function importLearning(ctx, event, report) {
     const data = JSON.parse(await file.text());
     const result = await importBundle(data);
     await ctx.reload();
-    ctx.setNotice(`导入完成。新增作答 ${result.added.attempts || 0} 条，跳过重复作答 ${result.skipped.attempts || 0} 条，合并错题档案 ${result.mergedMistakes} 份。`);
+    ctx.setNotice(`导入完成。新增作答 ${result.added.attempts || 0} 条，跳过重复作答 ${result.skipped.attempts || 0} 条，合并错题档案 ${result.mergedMistakes} 份，恢复本机学习设置 ${result.local_storage?.length || 0} 项。`);
     ctx.render();
   } catch (error) {
     report.textContent = error.message || "导入失败。";
