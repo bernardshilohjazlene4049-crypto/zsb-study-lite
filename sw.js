@@ -7,7 +7,6 @@
 const VERSION = "zsb-lite-269";
 const PRECACHE = ["./","index.html","offline.html","manifest.webmanifest","assets/css/site-unify.css","assets/css/site-shell.css","assets/css/linen-cobalt.css","assets/css/lesson-upgrade.css","assets/js/site-shell.js","assets/js/sw-register.js","assets/js/shell/home.js","assets/js/shell/model.js","assets/js/shell/ui.js","assets/js/shell/common.js","assets/js/shell/lesson-upgrade.js","assets/js/core/storage.js","assets/js/core/paths.js","assets/js/core/schema.js","assets/js/core/ids.js","assets/js/core/events.js","assets/js/features/records.js","assets/js/features/review-topic-compat.js","assets/js/features/page-attempts.js","assets/js/features/topic-progress.js","assets/js/features/recent-learning.js","assets/js/features/mistake-rules.js","assets/js/features/fsrs.js","assets/js/features/review-config.js","assets/js/features/topic-index.js","assets/js/features/topic-merges.js","data/subjects.json","data/topics.json","data/dependencies.json","data/resources.json","data/page-questions.json","data/lesson-guides.json","search.html","data/search-index.json","assets/css/site-search.css","assets/js/site-search.js","assets/js/site-search-format.js","assets/js/site-search-topics.js","notes/data/topic-links.json","notes/data/network-sources.json","notes/data/web-sources.json","notes/network-review.html","notes/web-review.html","assets/css/classroom-notes.css","assets/js/course-review.js","notes/assets/review/packet-forwarding.webp","notes/assets/review/structure-style-form.webp"];
 const CACHE = "zsb-study-lite-shell-" + VERSION;
-const PRIMARY_ORIGIN = "https://bernardshilohjazlene4049-crypto.github.io/zsb-study-home";
 const FRESH = /\.(html?|js|mjs|css|json|vtt|webmanifest|pf_[a-z]+)$|\/$/i;
 const MEDIA = /\.(mp4|webm|m4v|mov|mp3|m4a)$/i;
 
@@ -76,13 +75,8 @@ async function cacheFirst(request) {
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   const url = new URL(request.url);
-  if (url.origin === self.location.origin && MEDIA.test(url.pathname)) {
-    const target = new URL(url.pathname + url.search, PRIMARY_ORIGIN);
-    event.respondWith(fetch(new Request(target.href, { method: request.method, headers: request.headers, mode: "cors", credentials: "omit", cache: "no-store" })).catch(() => Response.error()));
-    return;
-  }
-  if (request.method !== "GET") return;
-  if (url.origin !== self.location.origin) return;
+  if (request.method !== "GET" || request.headers.has("range")) return;
+  if (url.origin !== self.location.origin || MEDIA.test(url.pathname)) return;
   if (request.mode === "navigate" || FRESH.test(url.pathname)) event.respondWith(networkFirst(request));
   else event.respondWith(cacheFirst(request));
 });
