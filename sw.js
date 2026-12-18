@@ -78,7 +78,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin === self.location.origin && MEDIA.test(url.pathname)) {
     const target = new URL(url.pathname + url.search, PRIMARY_ORIGIN);
-    event.respondWith(fetch(new Request(target.href, request)).catch(() => Response.error()));
+    event.respondWith(fetch(new Request(target.href, { method: request.method, headers: request.headers, mode: "cors", credentials: "omit", cache: "no-store" })).catch(() => Response.error()));
     return;
   }
   if (request.method !== "GET") return;
