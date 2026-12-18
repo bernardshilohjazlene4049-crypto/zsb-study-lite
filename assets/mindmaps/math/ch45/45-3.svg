@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="45-3">
+<title id="title">45-3 · 练习可视化讲解</title>
+<desc id="desc">z=xy·f(x²+y, x-y²)，f 可微，求 ∂z/∂x
+\(z=xy\,f(u,v),\ u=x^2+y,\ v=x-y^2\)。
+**答：\(\dfrac{\partial z}{\partial x}=y\,f+xy(2x\,f_u&#x27;+f_v&#x27;)\)**
+\(\dfrac{\partial z}{\partial x}=y\,f+xy(2x\,f_u&#x27;+f_v&#x27;)\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">45-3  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">z=xy·f(x²+y, x-y²)，f 可微，求 ∂z/∂x</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<rect x="235.0" y="15" width="330" height="44" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="400" y="44" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">z=xy·f(u,v)</text>
+<rect x="96.0" y="90" width="260" height="44" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="226" y="119" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">u=x²+y</text>
+<rect x="444.0" y="90" width="260" height="44" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="574" y="119" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">v=x−y²</text>
+<rect x="195.0" y="174" width="410" height="44" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="400" y="203" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">x（还需对 xy 求导）</text>
+<line x1="360.00" y1="59.00" x2="226.00" y2="87.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="440.00" y1="59.00" x2="574.00" y2="87.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="226.00" y1="134.00" x2="359.00" y2="171.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="574.00" y1="134.00" x2="441.00" y2="171.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">画依赖图，连线相乘、分线相加；抽象 f 用 f₁,f₂（或 f_(u),</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">f_(v)）表示。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">z=xy f(u,v), u=x²+y, v=x-y²。</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">答：(∂ z)/(∂ x)=y f+xy(2x f_(u)&#x27;+f_(v)&#x27;)</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(∂ z)/(∂ x)=y f+xy(2x f_(u)&#x27;+f_(v)&#x27;)</text>
+</g>
+</svg>

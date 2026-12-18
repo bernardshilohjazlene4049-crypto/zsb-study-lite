@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f6f9">
+  <meta name="description" content="当前离线，辽宁专升本学习站暂时无法连接网络，可继续访问已缓存的页面与离线实操。">
+  <title>当前离线 · 辽宁专升本</title>
+  <base href="/zsb-study-lite/">
+  <link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--page:#f5f6f9;--panel:white;--ink:#10151f;--secondary:#546279;--link:#065bdd;--rule:#e6eaf0}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei UI",sans-serif;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
+a,button{display:inline-flex;align-items:center;text-decoration:none;color:var(--link);font-size:15px;line-height:1.5;font-weight:550;min-height:46px;cursor:pointer;touch-action:manipulation}
+button{background:none;border:0;font-family:inherit;font-weight:600;font-size:15px}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+header{display:flex;justify-content:space-between;align-items:center;margin:0 auto;width:min(100%,1100px);gap:10px}
+header a{gap:9px;font-weight:650;font-size:15px}
+header a:first-child{color:var(--ink);font-size:17px}
+main{width:min(100%,540px);margin:auto;min-width:0;padding:32px 0}
+main>svg{height:46px;width:46px;color:var(--link);margin-bottom:5px}
+small{font-weight:600;color:var(--link);display:block;margin:6px 0}
+h1{font-size:clamp(27px,6vw,36px);line-height:1.3;letter-spacing:-.8px;margin:0 0 10px}
+p{font-size:15px;color:var(--secondary);margin:0 0 20px}
+h2{font-weight:650;font-size:18px;margin:26px 0 10px}
+form,nav{display:grid;gap:8px;padding:6px;background:var(--panel);border-radius:19px}
+form{grid-template-columns:minmax(0,1fr) auto}
+input{padding:0 5px 0 11px;min-width:0;background:transparent;color:inherit;border:0;font:inherit;border-radius:13px}
+input::placeholder{color:var(--secondary)}
+.primary{padding:10px 20px;margin:0;justify-content:center;color:white;background:#075cdd;border-radius:24px;font-weight:620}
+nav{padding:0 16px;gap:0}
+nav a{color:var(--ink);font-weight:520;font-size:15px;min-height:54px;gap:8px;justify-content:space-between}
+nav a+a{border-top:1px solid var(--rule)}
+nav a:after{content:"›";color:var(--secondary);font-size:21px}
+nav a:hover{color:var(--link)}
+[hidden]{display:none!important}
+@media(prefers-color-scheme:dark){:root{--page:#101216;--panel:#1c1e24;--ink:#f5f6fb;--secondary:#bbc6d8;--link:#8bbaff;--rule:#363b45}}
+</style>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/offline.html">
+  <meta name="zsb-module" content="site">
+  <meta name="zsb-status" content="error">
+</head>
+<body>
+<header>
+  <a href="./index.html"><svg viewBox="0 0 32 32" width="28" height="28" fill="#075cdd" aria-hidden="true"><path d="M2 7c6 0 10 1 13 5v16c-4-3-9-4-13-4zm28 0c-6 0-10 1-13 5v16c4-3 9-4 13-4z"/><path fill="#38a2ff" d="M9 3c3 0 5 1 7 3 3-2 5-3 8-3v3c-3 0-6 1-8 4-2-3-4-4-7-4Z"/></svg>辽宁专升本</a>
+  <a href="./index.html" data-pagefind-ignore>返回首页</a>
+</header>
+<main>
+  <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.1" aria-hidden="true"><path d="M3 3l26 26M3 12a20 20 0 0 1 4-3m6-2a20 20 0 0 1 16 5M7 17a14 14 0 0 1 5-3m6-1a14 14 0 0 1 7 4M11 22a8 8 0 0 1 6-2"/><circle cx="16" cy="26" r="1.5" fill="currentColor" stroke="none"/></svg>
+  <h1>暂时连不上网络</h1>
+  <p role="status" id="connection">这个页面还没保存在本机。网络恢复后，可以重新打开。</p>
+  <button type="button" class="primary" id="reconnect">重新连接</button>
+  <section hidden id="stored">
+    <h2 id="stored-h">本机已缓存的页面</h2>
+    <nav id="local-pages" aria-label="本机已缓存的页面"></nav>
+    <p>部分图片、视频和实操环境仍需联网加载。</p>
+  </section>
+</main>
+<script>
+  const statusLine = document.getElementById("connection");
+  const retry = document.getElementById("reconnect");
+  const direct = location.pathname.endsWith("/offline.html");
+  retry.addEventListener("click", () => {
+    if (!navigator.onLine) {
+      statusLine.textContent = "仍处于离线状态。请检查网络后再试。";
+      return;
+    }
+    if (direct) location.assign(new URL("index.html", document.baseURI));
+    else location.reload();
+  });
+  window.addEventListener("online", () => {
+    statusLine.textContent = "检测到网络连接，可以再试一次。";
+    retry.textContent = "重新打开";
+  });
+  async function listStoredPages() {
+    const links = document.getElementById("local-pages");
+    const pages = [
+      ["index.html", "学习首页"], ["study/exam.html", "讲义与实操"],
+      ["study/lab.html", "代码实操台"], ["search.html", "考点搜索"],
+      ["notes/network-review.html", "计算机网络课堂"], ["notes/web-review.html", "网页制作课堂"],
+      ["c/notes.html", "C 语言讲义"], ["gs/gs1.html", "高数第一章"],
+      ["jsj/jsj1.html", "计算机应用基础"], ["yy/yy5.html", "英语讲义"]
+    ];
+    for (const [href, name] of pages) {
+      const url = new URL(href, document.baseURI);
+      if (!await caches.match(url, {ignoreSearch:true})) continue;
+      const a = document.createElement("a");
+      a.href = url.href;
+      a.textContent = name;
+      links.append(a);
+      document.getElementById("stored").hidden = false;
+    }
+  }
+  if ("caches" in window) listStoredPages().catch(() => {});
+</script>
+</body>
+</html>

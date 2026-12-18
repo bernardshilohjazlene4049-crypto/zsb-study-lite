@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="534" viewBox="0 0 560 534" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.css.howto" data-source="wy/css/howto.html">
+<title id="svg-title">三种引入 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 wy/css/howto.html</desc>
+<rect width="100%" height="100%" rx="14" fill="#f6f8fb"/>
+<path d="M 32 78 H 32 V 117 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 144 H 64 V 238 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 32 78 H 32 V 359 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 386 H 64 V 425 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 386 H 64 V 491 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="24" width="512" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.5"/>
+<text x="280" y="51" text-anchor="middle" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">三种引入</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="44" y="90" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="117" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">重点</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="76" y="156" width="460" height="164" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="182" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">引入 CSS 有三种： 行内 （style</text>
+<text x="92" y="210" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">属性）、 内部 （&lt;style&gt;）、 外部</text>
+<text x="92" y="238" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">（&lt;link rel=&quot;stylesheet&quot;&gt;）。考试常</text>
+<text x="92" y="266" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">问优先级：行内 &gt; 内部/外部（同优先级看书</text>
+<text x="92" y="294" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">写顺序与选择器权重）。</text>
+</g>
+<g data-node="3" data-depth="1">
+<rect x="44" y="332" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="359" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">考试提醒</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="76" y="398" width="460" height="54" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="425" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">推荐项目用外部 CSS，便于复用与维护。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="76" y="464" width="460" height="54" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="491" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">行内样式权重大，但不利于维护，少用。</text>
+</g>
+</svg>

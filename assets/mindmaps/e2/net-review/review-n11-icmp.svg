@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="912" viewBox="0 0 600 912" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:n11-icmp" data-source="notes/network-review.html#n11-icmp">
+<title id="svg-title">22 ICMP差错报告与网络诊断 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/network-review.html</desc>
+<rect width="100%" height="100%" rx="16" fill="#f6f8fb"/>
+<path d="M 36 74 V 80 H 13 V 727" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 13 135 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 619 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 727 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 176 V 182 H 60 V 511" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 229 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 323 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 417 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 511 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 768 V 774 H 60 V 835" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 835 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="552" height="54" rx="10" fill="#234b70" stroke="#234b70" stroke-width="1.3"/>
+<text x="39" y="52" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#ffffff">22 ICMP差错报告与网络诊断</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="45" y="94" width="531" height="82" rx="10" fill="#e6eff8" stroke="#91adc7" stroke-width="1.3"/>
+<text x="60" y="126" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">认识ICMP在IP网络中的辅助作用，</text>
+<text x="60" y="154" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">区分控制报文和应用层数据传输。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="77" y="188" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="220" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">ICMP用于传递与IP网络处理有关的控制、</text>
+<text x="92" y="248" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">差错和诊断信息。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="77" y="282" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="314" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">常见ICMP消息包括Echo Request、Echo</text>
+<text x="92" y="342" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">Reply、目的不可达和超时等。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="77" y="376" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="408" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">IPv4的ICMP报文封装在IP数据报中，</text>
+<text x="92" y="436" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">不属于TCP或UDP承载的应用数据。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="77" y="470" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="502" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">ping常利用ICMP回显请求和应答测试网络可达性</text>
+<text x="92" y="530" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">，但没有应答不一定意味着主机完全不可达。</text>
+</g>
+<g data-node="6" data-depth="1">
+<rect x="45" y="564" width="531" height="110" rx="10" fill="#fff4df" stroke="#d8b87c" stroke-width="1.3"/>
+<text x="60" y="596" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">易错点 ICMP不能保证每次错误都产生报告，</text>
+<text x="60" y="624" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">网络设备也可能限制ICMP消息。</text>
+<text x="60" y="652" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">不能仅凭ping失败就断定物理链路已经断开。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="45" y="686" width="531" height="82" rx="10" fill="#e5f3ef" stroke="#87b8ac" stroke-width="1.3"/>
+<text x="60" y="718" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">自测 某IPv4数据报在路由过程中TTL递减为0，</text>
+<text x="60" y="746" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">路由器通常使用哪类ICMP消息告知发送方？</text>
+</g>
+<g data-node="8" data-depth="2">
+<rect x="77" y="780" width="499" height="110" rx="10" fill="#ffffff" stroke="#a8c9c0" stroke-width="1.3"/>
+<text x="92" y="812" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">通常使用ICMP超时消息，即Time Exceeded。</text>
+<text x="92" y="840" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">路由器丢弃TTL到期的数据报，</text>
+<text x="92" y="868" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">并在适用条件下向源端报告超时。</text>
+</g>
+</svg>

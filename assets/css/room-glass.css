@@ -1,0 +1,105 @@
+/* 科目插画共用一张本地图集。纯色文字、表格和控件保持原生可选中。 */
+.room-art {
+  display:block; flex:none; aspect-ratio:1; background:url(../visuals/subject-glass.webp) var(--cx) var(--cy) / 300% 300% no-repeat;
+  pointer-events:none; user-select:none;
+}
+.exam .ex-banner .room-art {
+  float:right; width:clamp(78px,22vw,139px); margin:-4px -6px 0 6px;
+  filter:drop-shadow(0 10px 8px #27578023);
+}
+.exam .ex-course .ex-banner:after { content:none; }
+.exam .ex-course .ex-banner { display:flow-root; }
+body[data-room] {
+  --room-top:#fbfcff; --room-bottom:#f5f6f9; --room-glass:#ffffffbd; --room-paper:#fff;
+  --room-base:#161b24; --room-text:#3d485b; --room-weak:#edf1f6; --room-sub:#526076;
+  --room-milk:color-mix(in srgb,var(--room-glow) 60%,var(--room-top));
+  --room-shine:color-mix(in srgb,var(--room-main) 5%,transparent);
+  --room-shadow:inset 0 0 0 1px #ffffff69,0 6px 24px #244a7806;
+  --room-light:#0874ec; --room-gap:16px;
+}
+body[data-room=sql] { --room-glow:#c4e3ff; --room-ink:#045bc7; }
+body[data-room=math] { --room-glow:#e2d5ff; --room-ink:#6330ce; --room-main:#6933cf; --room-light:#8353ed; }
+body[data-room=sheet] { --room-glow:#bcefe2; --room-main:#007954; --room-light:#00885e; }
+body[data-room=slides] { --room-glow:#ffdfc4; --room-main:#b94712; --room-light:#d45418; }
+body[data-room=code] { --room-light:#5269df; }
+body[data-room=net] { --room-light:#00839c; }
+body[data-room=eng] { --room-light:#cb4068; }
+body[data-room=web] { --room-light:#c65812; }
+body[data-room=bits] { --room-light:#446adc; }
+body[data-room=word] { --room-light:#286dd7; }
+.study-room .room-art {
+  width:clamp(90px,27vw,122px); align-self:center; margin:-5px -7px -5px -5px;
+  filter:drop-shadow(0 10px 9px color-mix(in srgb,var(--room-main) 17%,transparent));
+}
+.exam .study-room .room-heading h2 { line-height:1.23; text-wrap:balance; }
+.exam .study-room .room-heading p { margin-top:7px; line-height:1.5; font-size:15px; }
+.exam .study-room .lab-choices {
+  background:color-mix(in srgb,var(--room-weak) 62%,var(--room-shine));
+  border-radius:25px; padding:3px; box-shadow:inset 0 1px 3px #0a193209;
+}
+.exam .study-room .lab-choices button { min-height:44px; border-radius:22px; color:var(--room-text); }
+.exam .study-room .lab-choices button[aria-pressed=true] {
+  background:var(--room-paper); color:var(--tone); box-shadow:0 3px 8px #102b5511,0 1px 2px #0a1a3112,inset 0 0 0 .55px #12222708;
+}
+.exam .study-room .room-round { background:var(--room-glass); }
+.exam .study-room .room-tool { color:var(--tone); }
+.exam .study-room .room-tools button { min-width:44px; }
+.exam .study-room .ex-reader-actions { gap:12px; }
+.exam .study-room .ex-reader-actions>:first-child { background:var(--room-weak); border-color:#ffffff36; box-shadow:inset 0 1px 3px #ffffff70,0 1px 6px #24294506; }
+.exam .study-room .ex-reader-actions .primary {
+  box-shadow:0 8px 13px -6px color-mix(in srgb,var(--room-main) 35%,transparent),inset 0 1.3px 2.4px #ffffff5c;
+}
+.exam .study-room .ex-reader-actions::before {
+  background:linear-gradient(transparent, color-mix(in srgb,var(--room-paper) 95%,transparent) 30%,var(--room-paper) 73%);
+}
+@media screen and (min-width:931px) {
+  .exam .study-room .ex-reader-actions {
+    position:sticky; bottom:15px; max-width:444px; padding:6px; margin-top:20px;
+    background:color-mix(in srgb,var(--room-paper) 87%,transparent);
+    border-radius:42px; box-shadow:0 8px 32px #162d501a,inset 0 0 0 1px #a3b6ce2e;
+    -webkit-backdrop-filter:blur(16px) saturate(135%); backdrop-filter:blur(16px) saturate(135%);
+  }
+  .exam .study-room .ex-reader-actions>:first-child,.exam .study-room .ex-reader-actions .primary { min-height:48px; }
+}
+@media(max-width:930px) {
+  html[data-shell-kind] body.exam-body[data-room]:has(.co-rail),body.exam-body[data-room] {
+    background:
+      radial-gradient(ellipse 90% 310px at 94% 53px,var(--room-glow),transparent 82%),
+      radial-gradient(ellipse 88% 265px at 24% 45px,var(--room-top),transparent 90%),
+      linear-gradient(165deg,var(--room-top),var(--room-milk) 425px,var(--room-bottom) 795px);
+    background-repeat:no-repeat; background-color:var(--room-bottom);
+  }
+  .exam-body[data-room] .room-heading { min-height:110px; padding:15px 3px 16px 5px; }
+  .exam-body[data-room] .exam .study-room .room-bar { min-height:53px; }
+  .exam .study-room .room-round { background:color-mix(in srgb,var(--room-glass) 72%,transparent); }
+  .exam .study-room :is(.room-title,.room-round) { color:var(--room-base); }
+  .exam .study-room .room-card { border-radius:var(--room-radius); }
+  .exam .study-room:not(.input-active) :is(.sql-editor,.room-settings,.lesson-answer,.fx-options,.expense-controls) {
+    padding:20px 22px 22px; border-radius:30px; background:var(--room-paper);
+    margin-inline:0;
+  }
+}
+@media(max-width:520px) {
+  .exam .study-room .room-heading h2.room-compact { font-size:clamp(21px,6.18vw,29px); letter-spacing:-.045em; }
+  .exam .study-room .room-heading:has(.room-compact) .room-art { width:23vw; }
+  .exam .study-room:not(.input-active) :is(.sql-editor,.room-settings,.lesson-answer,.fx-options,.expense-controls) {
+    margin-inline:0; padding-inline:var(--room-pad);
+    padding-bottom:23px;
+  }
+  .exam-body[data-room] .exam .study-room .ex-reader-actions { grid-template-columns:minmax(107px,1fr) 1.95fr; }
+  .exam .study-room .ex-reader-actions>:first-child { gap:6px; padding-inline:5px; }
+}
+@media(max-width:374px) {
+  body[data-room] { --edge:12px; --room-gap:12px; }
+  .study-room .room-art { width:23vw; margin-left:-6px; }
+  .exam-body[data-room] .room-heading { padding:10px 3px 14px; min-height:99px; }
+  .exam .study-room .room-heading h2 { font-size:clamp(22px,7vw,26px); }
+  .exam .study-room .room-heading p { font-size:14px; }
+  .exam .study-room .ex-reader-actions { gap:8px; }
+  .exam-body[data-room] .exam .study-room .ex-reader-actions { grid-template-columns:minmax(94px,1fr) 1.8fr; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .exam .study-room .lab-choices button { transition:background-color .18s,color .15s,box-shadow .16s,transform .16s; }
+  .exam .study-room .lab-choices button:not(:disabled):active { transform:scale(.965); }
+}
+@media print { .room-art { display:none; } }

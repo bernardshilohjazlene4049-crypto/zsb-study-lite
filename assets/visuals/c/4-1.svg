@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="1002" viewBox="0 0 800 1002" role="img" aria-labelledby="title desc" data-practice-id="4-1">
+  <title id="title">4-1 · 随堂题分步图解</title>
+  <desc id="desc">下列关于 C 语言输入输出的说法中，正确的是（ ）。</desc>
+  <rect width="800" height="1002" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">4-1 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">下列关于 C 语言输入输出的说法中，正确的是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="200" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="222" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="238" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="268" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. C 语言本身提供 printf 和 scanf 两个输入输出关键字</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="300" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="330" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. 输入输出是以程序员为主体而言的</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="362" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="392" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. 包含系统标准输入输出头文件应写成 #include &lt;stdio.h&gt;</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="424" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="454" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. 预处理指令 #include &lt;stdio.h&gt; 末尾必须加分号</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="496" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="518" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="534" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="564" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 错：printf/scanf 是标准库函数，不是 C 语言关键字或内置语句</text>
+    <text x="60" y="592" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 616 V 630 M 394 624 L 400 630 L 406 624" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="634" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="664" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 错：输入输出以计算机为主体（进入计算机为输入，</text>
+    <text x="60" y="692" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">离开计算机到屏幕为输出）。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 716 V 730 M 394 724 L 400 730 L 406 724" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="734" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="764" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 对：系统库头文件使用 #include &lt;stdio.h&gt;。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 788 V 802 M 394 796 L 400 802 L 406 796" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="806" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="836" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 错：预处理指令末尾不加分号。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="878" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="900" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="916" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="946" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C。</text>
+  </g>
+</svg>

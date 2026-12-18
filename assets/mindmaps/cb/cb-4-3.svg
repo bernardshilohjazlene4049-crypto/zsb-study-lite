@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="708" viewBox="0 0 1000 708" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="cb.excel.43">
+<title id="svg-title">4.3 数据美化 · 思维导图</title>
+<desc id="svg-desc">按原始 Mermaid 节点层级排列的逐点思维导图。</desc>
+<defs>
+<linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fafc"/><stop offset="1" stop-color="#edf3f8"/></linearGradient>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#17324d" flood-opacity=".08"/></filter>
+</defs>
+<rect width="1000" height="708" rx="22" fill="url(#background)"/>
+<path d="M 64 135 V 179 H 98" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 223 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 267 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 311 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 355 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 399 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 443 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 487 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 179 V 531 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 64 135 V 575 H 98" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 575 V 619 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 110 575 V 663 H 144" fill="none" stroke="#9bb0c2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="52" y="99" width="896" height="35" rx="10" fill="#1d4668" stroke="#1d4668" stroke-width="1.2" filter="url(#soft)"/>
+<text x="69" y="123" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="25" font-weight="700" fill="#ffffff">4.3 数据美化</text>
+<rect x="98" y="143" width="850" height="35" rx="10" fill="#e5eef5" stroke="#c7d8e5" stroke-width="1.2" filter="url(#soft)"/>
+<text x="115" y="167" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="650" fill="#244b68">局部美化</text>
+<rect x="144" y="187" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="211" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">单元格格式三入口</text>
+<rect x="144" y="231" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="255" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">垂直5 水平8</text>
+<rect x="144" y="275" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="299" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">合并只留左上角 无拆分</text>
+<rect x="144" y="319" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="343" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">小数四舍五入</text>
+<rect x="144" y="363" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="387" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">双击分隔线自动调整</text>
+<rect x="144" y="407" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="431" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">样式组</text>
+<rect x="144" y="451" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="475" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">查找在编辑组</text>
+<rect x="144" y="495" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="519" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">批注红三角</text>
+<rect x="98" y="539" width="850" height="35" rx="10" fill="#e5eef5" stroke="#c7d8e5" stroke-width="1.2" filter="url(#soft)"/>
+<text x="115" y="563" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="650" fill="#244b68">整体美化</text>
+<rect x="144" y="583" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="607" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">背景只能是图片</text>
+<rect x="144" y="627" width="804" height="35" rx="10" fill="#ffffff" stroke="#d5e0e9" stroke-width="1.2" filter="url(#soft)"/>
+<text x="161" y="651" font-family="Inter, Noto Sans SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="500" fill="#314a5e">网格线默认显示不打印</text>
+</svg>

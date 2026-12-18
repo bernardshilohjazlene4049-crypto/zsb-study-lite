@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1006" viewBox="0 0 600 1006" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:n05-modulation-pcm" data-source="notes/network-review.html#n05-modulation-pcm">
+<title id="svg-title">05 数字调制与PCM编码 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/network-review.html</desc>
+<rect width="100%" height="100%" rx="16" fill="#f6f8fb"/>
+<path d="M 36 74 V 80 H 13 V 821" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 13 135 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 685 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 821 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 176 V 182 H 60 V 563" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 215 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 295 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 389 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 469 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 563 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 890 V 896 H 60 V 943" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 943 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="552" height="54" rx="10" fill="#234b70" stroke="#234b70" stroke-width="1.3"/>
+<text x="39" y="52" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#ffffff">05 数字调制与PCM编码</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="45" y="94" width="531" height="82" rx="10" fill="#e6eff8" stroke="#91adc7" stroke-width="1.3"/>
+<text x="60" y="126" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">理解数字信息怎样通过信号参数变化进行表示，</text>
+<text x="60" y="154" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">以及模拟信号数字化的基本流程。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="77" y="188" width="499" height="54" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="220" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">ASK通过改变载波幅度区分信号状态。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="77" y="254" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="286" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">FSK通过不同频率表示不同状态，</text>
+<text x="92" y="314" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">PSK通过相位变化区分状态。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="77" y="348" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="380" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">QAM利用正交分量表示不同状态，</text>
+<text x="92" y="408" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">通常体现为幅度与相位的组合变化。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="77" y="442" width="499" height="54" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="474" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">PCM的基本处理顺序是采样、量化、编码。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="77" y="508" width="499" height="110" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="540" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">采样得到离散时间的样本，</text>
+<text x="92" y="568" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">量化将样本映射到有限幅值级别，</text>
+<text x="92" y="596" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">编码再将量化结果表示为数字码字。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="45" y="630" width="531" height="110" rx="10" fill="#fff4df" stroke="#d8b87c" stroke-width="1.3"/>
+<text x="60" y="662" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">易错点 调制和信源编码不是同一个过程。</text>
+<text x="60" y="690" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">PCM把模拟信息转成数字表示，ASK、FSK、</text>
+<text x="60" y="718" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">PSK等主要描述信号如何承载数字信息。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="45" y="752" width="531" height="138" rx="10" fill="#e5f3ef" stroke="#87b8ac" stroke-width="1.3"/>
+<text x="60" y="784" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">自测 某通信系统先以固定时间间隔获取模拟语音样</text>
+<text x="60" y="812" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">本，再将样本幅值归入有限等级，</text>
+<text x="60" y="840" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">最后用二进制表示等级编号。</text>
+<text x="60" y="868" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">这三个过程分别是什么？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="77" y="902" width="499" height="82" rx="10" fill="#ffffff" stroke="#a8c9c0" stroke-width="1.3"/>
+<text x="92" y="934" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">依次为采样、量化、编码。先取得离散时间样本，</text>
+<text x="92" y="962" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">再确定有限幅值级别，最后形成数字码字。</text>
+</g>
+</svg>

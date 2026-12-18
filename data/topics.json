@@ -1,0 +1,3533 @@
+{
+  "schema_version": 1,
+  "disclaimer": "以下章节和小节来自现有学习站页面的导航草案，verified 均为 false。标题沿用原页面用词，不代表官方考纲、考频或完整考试范围。 知识点编号、先修边表的组织方式参考了 https://github.com/xiaoyang111222/cn-math-taxonomy 的结构思路，未复制其文本或数据。该项目采用 CC BY-NC 4.0 许可证。高数先修边已按核对意见修订；英语专题之间的先修关系仍为草稿，待核对。",
+  "chapters": [
+    {
+      "id": "math.ch1",
+      "subject_id": "math",
+      "parent_id": null,
+      "title": "第一章 函数、极限与连续",
+      "order": 1,
+      "source_ref": "gs/index.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch1.s1",
+      "subject_id": "math",
+      "parent_id": "math.ch1",
+      "title": "1.1 函数的定义域与四大性质",
+      "order": 1,
+      "source_ref": "gs/gs1.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch1.s2",
+      "subject_id": "math",
+      "parent_id": "math.ch1",
+      "title": "1.2 数列/函数极限、无穷小与渐近线",
+      "order": 2,
+      "source_ref": "gs/gs1.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch1.s3",
+      "subject_id": "math",
+      "parent_id": "math.ch1",
+      "title": "1.3 连续性、间断点分类与闭区间性质",
+      "order": 3,
+      "source_ref": "gs/gs1.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch4",
+      "subject_id": "math",
+      "parent_id": null,
+      "title": "第四章 向量代数与空间解析几何",
+      "order": 4,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch4.s1",
+      "subject_id": "math",
+      "parent_id": "math.ch4",
+      "title": "4.1 空间向量运算与位置关系",
+      "order": 1,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch4.s2",
+      "subject_id": "math",
+      "parent_id": "math.ch4",
+      "title": "4.2 空间平面方程与直线方程",
+      "order": 2,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch5",
+      "subject_id": "math",
+      "parent_id": null,
+      "title": "第五章 多元函数微分学与二重积分",
+      "order": 5,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch5.s1",
+      "subject_id": "math",
+      "parent_id": "math.ch5",
+      "title": "5.1 多元函数定义域、偏导数与全微分",
+      "order": 1,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch5.s2",
+      "subject_id": "math",
+      "parent_id": "math.ch5",
+      "title": "5.2 二元函数极值判别与最值应用",
+      "order": 2,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "math.ch5.s3",
+      "subject_id": "math",
+      "parent_id": "math.ch5",
+      "title": "5.3 二重积分性质、直角坐标计算与换序",
+      "order": 3,
+      "source_ref": "gs/gs45.html",
+      "verified": false
+    },
+    {
+      "id": "english.nonfinite",
+      "subject_id": "english",
+      "parent_id": null,
+      "title": "第一板块 非谓语动词核心体系",
+      "order": 1,
+      "source_ref": "yy/index.html",
+      "verified": false
+    },
+    {
+      "id": "english.nonfinite.s1",
+      "subject_id": "english",
+      "parent_id": "english.nonfinite",
+      "title": "1.1 非谓语三大形式（to do / doing / done）与进阶",
+      "order": 1,
+      "source_ref": "yy/index.html",
+      "verified": false
+    },
+    {
+      "id": "english.clauses",
+      "subject_id": "english",
+      "parent_id": null,
+      "title": "第二板块 三大从句核心体系",
+      "order": 2,
+      "source_ref": "yy/index.html",
+      "verified": false
+    },
+    {
+      "id": "english.clauses.s1",
+      "subject_id": "english",
+      "parent_id": "english.clauses",
+      "title": "2.1 定语从句（关系代词 vs 关系副词）",
+      "order": 1,
+      "source_ref": "yy/index.html",
+      "verified": false
+    },
+    {
+      "id": "english.clauses.s2",
+      "subject_id": "english",
+      "parent_id": "english.clauses",
+      "title": "2.2 名词性从句（主/宾/表/同位语从句）",
+      "order": 2,
+      "source_ref": "yy/index.html",
+      "verified": false
+    },
+    {
+      "id": "english.clauses.s3",
+      "subject_id": "english",
+      "parent_id": "english.clauses",
+      "title": "2.3 状语从句（九大逻辑语义连词）",
+      "order": 3,
+      "source_ref": "yy/index.html",
+      "verified": false
+    },
+    {
+      "id": "english.syntax",
+      "subject_id": "english",
+      "parent_id": null,
+      "title": "第三板块 句法一致、特殊句型与综合串讲",
+      "order": 3,
+      "source_ref": "yy/yy5.html",
+      "verified": false
+    },
+    {
+      "id": "english.syntax.s1",
+      "subject_id": "english",
+      "parent_id": "english.syntax",
+      "title": "3.1 主谓一致三原则与特殊句型（倒装/强调/虚拟）",
+      "order": 1,
+      "source_ref": "yy/yy5.html",
+      "verified": false
+    },
+    {
+      "id": "english.syntax.s2",
+      "subject_id": "english",
+      "parent_id": "english.syntax",
+      "title": "3.2 五专题系统讲义与 50 题真题复盘",
+      "order": 2,
+      "source_ref": "yy/yy5.html",
+      "verified": false
+    },
+    {
+      "id": "cb.ch1",
+      "subject_id": "computer_basics",
+      "parent_id": null,
+      "title": "第一模块 计算机系统与硬件基础",
+      "order": 1,
+      "source_ref": "jsj/jsj1.html",
+      "verified": false
+    },
+    {
+      "id": "cb.ch1.s1",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.ch1",
+      "title": "1.1 计算机发展演进、特点分类与应用",
+      "order": 1,
+      "source_ref": "jsj/jsj1.html",
+      "verified": false
+    },
+    {
+      "id": "cb.ch1.s2",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.ch1",
+      "title": "1.2 冯·诺依曼体系与软硬件系统组成",
+      "order": 2,
+      "source_ref": "jsj/jsj1.html",
+      "verified": false
+    },
+    {
+      "id": "cb.excel",
+      "subject_id": "computer_basics",
+      "parent_id": null,
+      "title": "第二模块 Excel 电子表格核心操作（26 题精讲）",
+      "order": 2,
+      "source_ref": "jsj/index.html",
+      "verified": false
+    },
+    {
+      "id": "cb.excel.s1",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.excel",
+      "title": "2.1 工作簿基础操作与单元格格式美化",
+      "order": 1,
+      "source_ref": "jsj/index.html",
+      "verified": false
+    },
+    {
+      "id": "cb.excel.s2",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.excel",
+      "title": "2.2 公式函数计算与排序/筛选/分类汇总",
+      "order": 2,
+      "source_ref": "jsj/index.html",
+      "verified": false
+    },
+    {
+      "id": "cb.excel.s3",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.excel",
+      "title": "2.3 统计图表设计与页面打印设置",
+      "order": 3,
+      "source_ref": "jsj/index.html",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt",
+      "subject_id": "computer_basics",
+      "parent_id": null,
+      "title": "第三模块 PowerPoint 演示文稿设计与交互",
+      "order": 3,
+      "source_ref": "jsj/ppt5.html",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.s1",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.ppt",
+      "title": "3.1 视图母版、幻灯片编辑与整体版式美化",
+      "order": 1,
+      "source_ref": "jsj/ppt5.html",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.s2",
+      "subject_id": "computer_basics",
+      "parent_id": "cb.ppt",
+      "title": "3.2 动画切换、动作超链接交互与放映输出",
+      "order": 2,
+      "source_ref": "jsj/ppt5.html",
+      "verified": false
+    },
+    {
+      "id": "c.ch1",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第一章 程序设计与 C 语言基础",
+      "order": 1,
+      "source_ref": "c/notes.html#point-1",
+      "verified": false
+    },
+    {
+      "id": "c.ch2",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第二章 标识符、常量、变量与数据类型",
+      "order": 2,
+      "source_ref": "c/notes.html#point-4",
+      "verified": false
+    },
+    {
+      "id": "c.ch3",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第三章 运算符、优先级与表达式求值",
+      "order": 3,
+      "source_ref": "c/notes.html#point-7",
+      "verified": false
+    },
+    {
+      "id": "c.ch4",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第四章 顺序结构与格式化输入输出",
+      "order": 4,
+      "source_ref": "c/notes.html#point-10",
+      "verified": false
+    },
+    {
+      "id": "c.ch5",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第五章 选择结构（if 嵌套与 switch）",
+      "order": 5,
+      "source_ref": "c/notes.html#point-13",
+      "verified": false
+    },
+    {
+      "id": "c.ch6",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第六章 循环结构与流程控制",
+      "order": 6,
+      "source_ref": "c/notes.html#point-16",
+      "verified": false
+    },
+    {
+      "id": "c.ch7",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第七章 一维、二维数组与字符数组",
+      "order": 7,
+      "source_ref": "c/notes.html#point-19",
+      "verified": false
+    },
+    {
+      "id": "c.ch8",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第八章 函数、参数传递与 static 作用域",
+      "order": 8,
+      "source_ref": "c/notes.html#point-22",
+      "verified": false
+    },
+    {
+      "id": "c.ch9",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第九章 指针本质、数组指针公式与传参",
+      "order": 9,
+      "source_ref": "c/notes.html#point-25",
+      "verified": false
+    },
+    {
+      "id": "c.ch10",
+      "subject_id": "c_language",
+      "parent_id": null,
+      "title": "第十章 跨章读程序与综合图题实战",
+      "order": 10,
+      "source_ref": "c/index.html",
+      "verified": false
+    },
+    {
+      "id": "web.ch1",
+      "subject_id": "web_design",
+      "parent_id": null,
+      "title": "第1章 网页设计与 Web 标准基础",
+      "order": 1,
+      "source_ref": "wy/ch1/index.html",
+      "verified": false
+    },
+    {
+      "id": "web.ch2",
+      "subject_id": "web_design",
+      "parent_id": null,
+      "title": "第2章 HTML5 文档结构与头部规范",
+      "order": 2,
+      "source_ref": "wy/ch2/index.html",
+      "verified": false
+    },
+    {
+      "id": "web.html_core",
+      "subject_id": "web_design",
+      "parent_id": null,
+      "title": "第3章 HTML 核心标签、表格表单与 HTML5 语义",
+      "order": 3,
+      "source_ref": "wy/html/index.html",
+      "verified": false
+    },
+    {
+      "id": "web.html_core.s1",
+      "subject_id": "web_design",
+      "parent_id": "web.html_core",
+      "title": "3.1 文本排版、颜色表示与字符实体",
+      "order": 1,
+      "source_ref": "wy/html/headings.html",
+      "verified": false
+    },
+    {
+      "id": "web.html_core.s2",
+      "subject_id": "web_design",
+      "parent_id": "web.html_core",
+      "title": "3.2 超链接、图像、列表、区块与内联框架",
+      "order": 2,
+      "source_ref": "wy/html/links.html",
+      "verified": false
+    },
+    {
+      "id": "web.html_core.s3",
+      "subject_id": "web_design",
+      "parent_id": "web.html_core",
+      "title": "3.3 表格与表单控件（含 HTML5 新型控件与 form 归属）",
+      "order": 3,
+      "source_ref": "wy/html/forms.html",
+      "verified": false
+    },
+    {
+      "id": "web.html_core.s4",
+      "subject_id": "web_design",
+      "parent_id": "web.html_core",
+      "title": "3.4 HTML5 语义分区、原生音视频与 HTML 自测",
+      "order": 4,
+      "source_ref": "wy/html5/semantic.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_base",
+      "subject_id": "web_design",
+      "parent_id": null,
+      "title": "第4章 CSS 语法引入、选择器体系与视觉美化",
+      "order": 4,
+      "source_ref": "wy/css/index.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_base.s1",
+      "subject_id": "web_design",
+      "parent_id": "web.css_base",
+      "title": "4.1 CSS 语法规范与三种引入方式",
+      "order": 1,
+      "source_ref": "wy/css/howto.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_base.s2",
+      "subject_id": "web_design",
+      "parent_id": "web.css_base",
+      "title": "4.2 基础选择器、组合符、伪类与属性选择器",
+      "order": 2,
+      "source_ref": "wy/css/selectors.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_base.s3",
+      "subject_id": "web_design",
+      "parent_id": "web.css_base",
+      "title": "4.3 颜色背景、字体文本与链接/列表/表格/表单样式",
+      "order": 3,
+      "source_ref": "wy/css/text.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_layout",
+      "subject_id": "web_design",
+      "parent_id": null,
+      "title": "第5章 CSS 盒模型、浮动定位与 Flex 弹性布局",
+      "order": 5,
+      "source_ref": "wy/css/box.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_layout.s1",
+      "subject_id": "web_design",
+      "parent_id": "web.css_layout",
+      "title": "5.1 盒模型四要素（content / padding / border / margin）",
+      "order": 1,
+      "source_ref": "wy/css/box.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_layout.s2",
+      "subject_id": "web_design",
+      "parent_id": "web.css_layout",
+      "title": "5.2 标准流 display、浮动 float 与 position 四大定位",
+      "order": 2,
+      "source_ref": "wy/css/position.html",
+      "verified": false
+    },
+    {
+      "id": "web.css_layout.s3",
+      "subject_id": "web_design",
+      "parent_id": "web.css_layout",
+      "title": "5.3 Flex 弹性盒、媒体查询响应式与导航组件实战",
+      "order": 3,
+      "source_ref": "wy/css/flexbox.html",
+      "verified": false
+    },
+    {
+      "id": "web.css3",
+      "subject_id": "web_design",
+      "parent_id": null,
+      "title": "第6章 CSS3 视觉增强与过渡动画",
+      "order": 6,
+      "source_ref": "wy/css/gradients.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch1",
+      "subject_id": "network",
+      "parent_id": null,
+      "title": "第1章 IPv4 地址体系与分类编址",
+      "order": 1,
+      "source_ref": "wl/ch1/index.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch1.s1",
+      "subject_id": "network",
+      "parent_id": "net.ch1",
+      "title": "1.1 IP 协议特点、地址格式与 A/B/C 类范围",
+      "order": 1,
+      "source_ref": "wl/ch1/s11.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch1.s2",
+      "subject_id": "network",
+      "parent_id": "net.ch1",
+      "title": "1.2 点分十进制、私有地址与特殊回送地址真题",
+      "order": 2,
+      "source_ref": "wl/ch1/s12.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch2",
+      "subject_id": "network",
+      "parent_id": null,
+      "title": "第2章 无分类编址 CIDR 与地址块计算",
+      "order": 2,
+      "source_ref": "wl/ch2/index.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch2.s1",
+      "subject_id": "network",
+      "parent_id": "net.ch2",
+      "title": "2.1 网络前缀斜线记法与 AND 按位与匹配",
+      "order": 1,
+      "source_ref": "wl/ch2/s21.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch2.s2",
+      "subject_id": "network",
+      "parent_id": "net.ch2",
+      "title": "2.2 地址块极值、掩码换算与可指派主机数",
+      "order": 2,
+      "source_ref": "wl/ch2/s23.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch3",
+      "subject_id": "network",
+      "parent_id": null,
+      "title": "第3章 子网划分（定长 / VLSM）与规划实战",
+      "order": 3,
+      "source_ref": "wl/ch3/index.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch3.s1",
+      "subject_id": "network",
+      "parent_id": "net.ch3",
+      "title": "3.1 从两级到三级结构与子网划分标准步骤",
+      "order": 1,
+      "source_ref": "wl/ch3/s35.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch3.s2",
+      "subject_id": "network",
+      "parent_id": "net.ch3",
+      "title": "3.2 等长子网划分、变长分配与 /31 点对点链路",
+      "order": 2,
+      "source_ref": "wl/ch3/s31.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch3.s3",
+      "subject_id": "network",
+      "parent_id": "net.ch3",
+      "title": "3.3 院系部门子网规划与掩码选择综合真题",
+      "order": 3,
+      "source_ref": "wl/ch3/s38.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch4",
+      "subject_id": "network",
+      "parent_id": null,
+      "title": "第4章 IPv4 数据报首部与 MTU 分片计算",
+      "order": 4,
+      "source_ref": "wl/ch4/index.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch5",
+      "subject_id": "network",
+      "parent_id": null,
+      "title": "第5章 IPv6 下一代网际协议与基本首部",
+      "order": 5,
+      "source_ref": "wl/ch5/index.html",
+      "verified": false
+    },
+    {
+      "id": "net.ch6",
+      "subject_id": "network",
+      "parent_id": null,
+      "title": "第6章 路由聚合（CIDR 超网汇总）",
+      "order": 6,
+      "source_ref": "wl/ch6/index.html",
+      "verified": false
+    }
+  ],
+  "topics": [
+    {
+      "id": "math.domain",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s1",
+      "title": "定义域",
+      "order": 1,
+      "aliases": [
+        "函数定义域"
+      ],
+      "prereq_ids": [],
+      "source_ref": "gs/gs1.html#point-1",
+      "legacy_url": "gs/gs1.html#point-1",
+      "verified": false,
+      "blurb": "第 1 集。"
+    },
+    {
+      "id": "math.function_properties",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s1",
+      "title": "函数性质",
+      "order": 2,
+      "aliases": [
+        "奇偶性",
+        "周期性"
+      ],
+      "prereq_ids": [
+        "math.domain"
+      ],
+      "source_ref": "gs/gs1.html#point-2",
+      "legacy_url": "gs/gs1.html#point-2",
+      "verified": false,
+      "blurb": "第 1 集。"
+    },
+    {
+      "id": "math.sequence_limit",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s2",
+      "title": "数列极限",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "math.function_properties"
+      ],
+      "source_ref": "gs/gs1.html#point-3",
+      "legacy_url": "gs/gs1.html#point-3",
+      "verified": false,
+      "blurb": "第 2 集。"
+    },
+    {
+      "id": "math.function_limit",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s2",
+      "title": "函数极限",
+      "order": 2,
+      "aliases": [
+        "左右极限"
+      ],
+      "prereq_ids": [
+        "math.sequence_limit"
+      ],
+      "source_ref": "gs/gs1.html#point-4",
+      "legacy_url": "gs/gs1.html#point-4",
+      "verified": false,
+      "blurb": "练习讲解在高等数学页面。"
+    },
+    {
+      "id": "math.infinitesimal",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s2",
+      "title": "无穷小与无穷大",
+      "order": 3,
+      "aliases": [
+        "无穷小",
+        "无穷大"
+      ],
+      "prereq_ids": [
+        "math.function_limit"
+      ],
+      "source_ref": "gs/gs1.html#point-5",
+      "legacy_url": "gs/gs1.html#point-5",
+      "verified": false,
+      "blurb": "第 3 集。"
+    },
+    {
+      "id": "math.important_limits",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s2",
+      "title": "两个重要极限",
+      "order": 4,
+      "aliases": [
+        "重要极限",
+        "洛必达"
+      ],
+      "prereq_ids": [
+        "math.function_limit"
+      ],
+      "source_ref": "gs/gs1.html#point-7",
+      "legacy_url": "gs/gs1.html#point-7",
+      "verified": false,
+      "blurb": "第 4 集。"
+    },
+    {
+      "id": "math.equivalent",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s2",
+      "title": "无穷小的比较",
+      "order": 5,
+      "aliases": [
+        "等价无穷小"
+      ],
+      "prereq_ids": [
+        "math.infinitesimal",
+        "math.important_limits"
+      ],
+      "source_ref": "gs/gs1.html#point-6",
+      "legacy_url": "gs/gs1.html#point-6",
+      "verified": false,
+      "blurb": "练习讲解在高等数学页面。"
+    },
+    {
+      "id": "math.asymptote",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s2",
+      "title": "渐近线",
+      "order": 6,
+      "aliases": [
+        "水平渐近线",
+        "垂直渐近线"
+      ],
+      "prereq_ids": [
+        "math.infinitesimal"
+      ],
+      "source_ref": "gs/gs1.html#point-8",
+      "legacy_url": "gs/gs1.html#point-8",
+      "verified": false,
+      "blurb": "第 4 集。"
+    },
+    {
+      "id": "math.continuity",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s3",
+      "title": "连续定义",
+      "order": 1,
+      "aliases": [
+        "连续"
+      ],
+      "prereq_ids": [
+        "math.function_limit",
+        "math.equivalent",
+        "math.important_limits"
+      ],
+      "source_ref": "gs/gs1.html#point-9",
+      "legacy_url": "gs/gs1.html#point-9",
+      "verified": false,
+      "blurb": "第 5 集。"
+    },
+    {
+      "id": "math.discontinuity",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s3",
+      "title": "间断点类型",
+      "order": 2,
+      "aliases": [
+        "间断点"
+      ],
+      "prereq_ids": [
+        "math.infinitesimal",
+        "math.continuity"
+      ],
+      "source_ref": "gs/gs1.html#point-10",
+      "legacy_url": "gs/gs1.html#point-10",
+      "verified": false,
+      "blurb": "第三节。"
+    },
+    {
+      "id": "math.continuous_properties",
+      "subject_id": "math",
+      "chapter_id": "math.ch1.s3",
+      "title": "闭区间上连续函数性质",
+      "order": 3,
+      "aliases": [
+        "最值定理",
+        "零点定理"
+      ],
+      "prereq_ids": [
+        "math.continuity"
+      ],
+      "source_ref": "gs/gs1.html#point-11",
+      "legacy_url": "gs/gs1.html#point-11",
+      "verified": false,
+      "blurb": "第三节。"
+    },
+    {
+      "id": "math.p36",
+      "subject_id": "math",
+      "chapter_id": "math.ch4.s1",
+      "title": "向量的基本概念、计算及关系",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [],
+      "source_ref": "gs/gs45.html#point-36",
+      "legacy_url": "gs/gs45.html#point-36",
+      "verified": false
+    },
+    {
+      "id": "math.p37",
+      "subject_id": "math",
+      "chapter_id": "math.ch4.s2",
+      "title": "求平面方程",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p36"
+      ],
+      "source_ref": "gs/gs45.html#point-37",
+      "legacy_url": "gs/gs45.html#point-37",
+      "verified": false
+    },
+    {
+      "id": "math.p38",
+      "subject_id": "math",
+      "chapter_id": "math.ch4.s2",
+      "title": "求直线方程",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p36",
+        "math.p37"
+      ],
+      "source_ref": "gs/gs45.html#point-38",
+      "legacy_url": "gs/gs45.html#point-38",
+      "verified": false
+    },
+    {
+      "id": "math.p39",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s1",
+      "title": "二元函数求定义域（补充）",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "math.domain"
+      ],
+      "source_ref": "gs/gs45.html#point-39",
+      "legacy_url": "gs/gs45.html#point-39",
+      "verified": false
+    },
+    {
+      "id": "math.p40",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s1",
+      "title": "二元函数的偏导数（补充）",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p39"
+      ],
+      "source_ref": "gs/gs45.html#point-40",
+      "legacy_url": "gs/gs45.html#point-40",
+      "verified": false
+    },
+    {
+      "id": "math.p45",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s1",
+      "title": "多元复合函数求一阶偏导数",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p40"
+      ],
+      "source_ref": "gs/gs45.html#point-45",
+      "legacy_url": "gs/gs45.html#point-45",
+      "verified": false
+    },
+    {
+      "id": "math.p41",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s1",
+      "title": "二元函数的高阶偏导数",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p40"
+      ],
+      "source_ref": "gs/gs45.html#point-41",
+      "legacy_url": "gs/gs45.html#point-41",
+      "verified": false
+    },
+    {
+      "id": "math.p42",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s1",
+      "title": "二元函数的全微分",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p40"
+      ],
+      "source_ref": "gs/gs45.html#point-42",
+      "legacy_url": "gs/gs45.html#point-42",
+      "verified": false
+    },
+    {
+      "id": "math.p43",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s2",
+      "title": "二元函数求极值",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p41"
+      ],
+      "source_ref": "gs/gs45.html#point-43",
+      "legacy_url": "gs/gs45.html#point-43",
+      "verified": false
+    },
+    {
+      "id": "math.p44",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s2",
+      "title": "二元函数的最值应用",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "math.continuous_properties",
+        "math.p43"
+      ],
+      "source_ref": "gs/gs45.html#point-44",
+      "legacy_url": "gs/gs45.html#point-44",
+      "verified": false
+    },
+    {
+      "id": "math.p46",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s3",
+      "title": "二重积分的性质",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p39"
+      ],
+      "source_ref": "gs/gs45.html#point-46",
+      "legacy_url": "gs/gs45.html#point-46",
+      "verified": false
+    },
+    {
+      "id": "math.p47",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s3",
+      "title": "直角坐标系下二重积分的计算",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p39",
+        "math.p46"
+      ],
+      "source_ref": "gs/gs45.html#point-47",
+      "legacy_url": "gs/gs45.html#point-47",
+      "verified": false
+    },
+    {
+      "id": "math.p48",
+      "subject_id": "math",
+      "chapter_id": "math.ch5.s3",
+      "title": "交换积分次序",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "math.p47"
+      ],
+      "source_ref": "gs/gs45.html#point-48",
+      "legacy_url": "gs/gs45.html#point-48",
+      "verified": false
+    },
+    {
+      "id": "english.nonfinite.basics",
+      "subject_id": "english",
+      "chapter_id": "english.nonfinite.s1",
+      "title": "非谓语动词基础",
+      "order": 1,
+      "aliases": [
+        "非谓语"
+      ],
+      "prereq_ids": [],
+      "source_ref": "yy/index.html#yyvideos",
+      "legacy_url": "yy/index.html#yyvideos",
+      "verified": false,
+      "blurb": "第 1 集。"
+    },
+    {
+      "id": "english.nonfinite.object",
+      "subject_id": "english",
+      "chapter_id": "english.nonfinite.s1",
+      "title": "非谓语作宾语",
+      "order": 2,
+      "aliases": [
+        "to do",
+        "doing"
+      ],
+      "prereq_ids": [
+        "english.nonfinite.basics"
+      ],
+      "source_ref": "yy/index.html#yyvideos",
+      "legacy_url": "yy/index.html#yyvideos",
+      "verified": false,
+      "blurb": "第 2 集。"
+    },
+    {
+      "id": "english.nonfinite.advanced",
+      "subject_id": "english",
+      "chapter_id": "english.nonfinite.s1",
+      "title": "非谓语进阶",
+      "order": 3,
+      "aliases": [
+        "独立主格"
+      ],
+      "prereq_ids": [
+        "english.nonfinite.object"
+      ],
+      "source_ref": "yy/index.html#yyvideos",
+      "legacy_url": "yy/index.html#yyvideos",
+      "verified": false,
+      "blurb": "第 3 集。"
+    },
+    {
+      "id": "english.attributive.basics",
+      "subject_id": "english",
+      "chapter_id": "english.clauses.s1",
+      "title": "定语从句",
+      "order": 1,
+      "aliases": [
+        "先行词"
+      ],
+      "prereq_ids": [],
+      "source_ref": "yy/index.html#yyvideos",
+      "legacy_url": "yy/index.html#yyvideos",
+      "verified": false,
+      "blurb": "第 4 集。"
+    },
+    {
+      "id": "english.noun.basics",
+      "subject_id": "english",
+      "chapter_id": "english.clauses.s2",
+      "title": "名词性从句",
+      "order": 1,
+      "aliases": [
+        "名词性从句"
+      ],
+      "prereq_ids": [
+        "english.attributive.basics"
+      ],
+      "source_ref": "yy/index.html#yyvideos",
+      "legacy_url": "yy/index.html#yyvideos",
+      "verified": false,
+      "blurb": "第 5 集。"
+    },
+    {
+      "id": "english.adverbial.basics",
+      "subject_id": "english",
+      "chapter_id": "english.clauses.s3",
+      "title": "状语从句",
+      "order": 1,
+      "aliases": [
+        "状语从句"
+      ],
+      "prereq_ids": [
+        "english.noun.basics"
+      ],
+      "source_ref": "yy/index.html#yyvideos",
+      "legacy_url": "yy/index.html#yyvideos",
+      "verified": false,
+      "blurb": "第 6 集。"
+    },
+    {
+      "id": "english.agreement.basics",
+      "subject_id": "english",
+      "chapter_id": "english.syntax.s1",
+      "title": "主谓一致",
+      "order": 1,
+      "aliases": [
+        "就近原则",
+        "中心词原则"
+      ],
+      "prereq_ids": [],
+      "source_ref": "yy/yy5.html#topic-7",
+      "legacy_url": "yy/yy5.html#topic-7",
+      "verified": false,
+      "blurb": "系统讲义专题七，含讲解视频与原创练习。"
+    },
+    {
+      "id": "english.special.basics",
+      "subject_id": "english",
+      "chapter_id": "english.syntax.s1",
+      "title": "特殊句型",
+      "order": 2,
+      "aliases": [
+        "倒装",
+        "强调句",
+        "省略",
+        "虚拟语气"
+      ],
+      "prereq_ids": [
+        "english.agreement.basics"
+      ],
+      "source_ref": "yy/yy5.html#topic-8",
+      "legacy_url": "yy/yy5.html#topic-8",
+      "verified": false,
+      "blurb": "系统讲义专题八，含讲解视频与原创练习。"
+    },
+    {
+      "id": "english.yy5.guide",
+      "subject_id": "english",
+      "chapter_id": "english.syntax.s2",
+      "title": "五专题系统讲义",
+      "order": 1,
+      "aliases": [
+        "系统讲义",
+        "yy5"
+      ],
+      "prereq_ids": [
+        "english.attributive.basics",
+        "english.agreement.basics"
+      ],
+      "source_ref": "yy/yy5.html",
+      "legacy_url": "yy/yy5.html",
+      "verified": false,
+      "blurb": "定语从句、名词性从句、状语从句、主谓一致、特殊句型：讲义、视频与原创练习。"
+    },
+    {
+      "id": "cb.ch1.11",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ch1.s1",
+      "title": "1.1 计算机的诞生与发展",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [],
+      "source_ref": "jsj/jsj1.html#mind-1.1",
+      "legacy_url": "jsj/jsj1.html#mind-1.1",
+      "verified": false
+    },
+    {
+      "id": "cb.ch1.12",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ch1.s1",
+      "title": "1.2 计算机的特点、分类与应用",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ch1.11"
+      ],
+      "source_ref": "jsj/jsj1.html#mind-1.2",
+      "legacy_url": "jsj/jsj1.html#mind-1.2",
+      "verified": false
+    },
+    {
+      "id": "cb.ch1.13",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ch1.s2",
+      "title": "1.3 计算机系统组成与工作原理",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ch1.11"
+      ],
+      "source_ref": "jsj/jsj1.html#mind-1.3",
+      "legacy_url": "jsj/jsj1.html#mind-1.3",
+      "verified": false
+    },
+    {
+      "id": "cb.ch1.14",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ch1.s2",
+      "title": "1.4 计算机硬件系统",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ch1.13"
+      ],
+      "source_ref": "jsj/jsj1.html#mind-1.4",
+      "legacy_url": "jsj/jsj1.html#mind-1.4",
+      "verified": false
+    },
+    {
+      "id": "cb.excel.41",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s1",
+      "title": "4.1 基础知识",
+      "order": 1,
+      "aliases": [
+        "Excel 基础知识"
+      ],
+      "prereq_ids": [],
+      "source_ref": "jsj/index.html#video-4-1",
+      "legacy_url": "jsj/index.html#video-4-1",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.excel.42",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s1",
+      "title": "4.2 基本操作",
+      "order": 2,
+      "aliases": [
+        "工作表"
+      ],
+      "prereq_ids": [
+        "cb.excel.41"
+      ],
+      "source_ref": "jsj/index.html#video-4-2",
+      "legacy_url": "jsj/index.html#video-4-2",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.excel.43",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s1",
+      "title": "4.3 数据美化",
+      "order": 3,
+      "aliases": [
+        "单元格格式"
+      ],
+      "prereq_ids": [
+        "cb.excel.42"
+      ],
+      "source_ref": "jsj/index.html#video-4-3",
+      "legacy_url": "jsj/index.html#video-4-3",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.excel.44",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s2",
+      "title": "4.4 数据计算",
+      "order": 1,
+      "aliases": [
+        "公式"
+      ],
+      "prereq_ids": [
+        "cb.excel.42"
+      ],
+      "source_ref": "jsj/index.html#video-4-4",
+      "legacy_url": "jsj/index.html#video-4-4",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.excel.45",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s2",
+      "title": "4.5 数据管理",
+      "order": 2,
+      "aliases": [
+        "排序",
+        "筛选"
+      ],
+      "prereq_ids": [
+        "cb.excel.44"
+      ],
+      "source_ref": "jsj/index.html#video-4-5",
+      "legacy_url": "jsj/index.html#video-4-5",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.excel.46",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s3",
+      "title": "4.6 图表",
+      "order": 1,
+      "aliases": [
+        "图表"
+      ],
+      "prereq_ids": [
+        "cb.excel.45"
+      ],
+      "source_ref": "jsj/index.html#video-4-6",
+      "legacy_url": "jsj/index.html#video-4-6",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.excel.47",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.excel.s3",
+      "title": "4.7 页面设置与打印",
+      "order": 2,
+      "aliases": [
+        "打印"
+      ],
+      "prereq_ids": [
+        "cb.excel.43"
+      ],
+      "source_ref": "jsj/index.html#video-4-7",
+      "legacy_url": "jsj/index.html#video-4-7",
+      "verified": false,
+      "blurb": "第四章讲解视频。"
+    },
+    {
+      "id": "cb.ppt.51",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ppt.s1",
+      "title": "5.1 基础知识",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [],
+      "source_ref": "jsj/ppt5.html",
+      "legacy_url": "jsj/ppt5.html#chapter-5.1",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.52",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ppt.s1",
+      "title": "5.2 基本操作",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ppt.51"
+      ],
+      "source_ref": "jsj/ppt5.html",
+      "legacy_url": "jsj/ppt5.html#chapter-5.2",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.53",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ppt.s1",
+      "title": "5.3 幻灯片制作与编辑",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ppt.52"
+      ],
+      "source_ref": "jsj/ppt5.html",
+      "legacy_url": "jsj/ppt5.html#chapter-5.3",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.54",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ppt.s1",
+      "title": "5.4 整体美化",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ppt.53"
+      ],
+      "source_ref": "jsj/ppt5.html",
+      "legacy_url": "jsj/ppt5.html#chapter-5.4",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.55",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ppt.s2",
+      "title": "5.5 交互设计",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ppt.53"
+      ],
+      "source_ref": "jsj/ppt5.html",
+      "legacy_url": "jsj/ppt5.html#chapter-5.5",
+      "verified": false
+    },
+    {
+      "id": "cb.ppt.56",
+      "subject_id": "computer_basics",
+      "chapter_id": "cb.ppt.s2",
+      "title": "5.6 放映与打印",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "cb.ppt.55"
+      ],
+      "source_ref": "jsj/ppt5.html",
+      "legacy_url": "jsj/ppt5.html#chapter-5.6",
+      "verified": false
+    },
+    {
+      "id": "c.ch1.intro",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch1",
+      "title": "1.1 程序、计算机语言发展与 C 语言概述",
+      "order": 1,
+      "aliases": [
+        "计算机语言",
+        "机器语言",
+        "汇编语言",
+        "高级语言",
+        "结构化语言",
+        "C89",
+        "C99"
+      ],
+      "prereq_ids": [],
+      "source_ref": "c/notes.html#point-1",
+      "legacy_url": "c/notes.html#point-1",
+      "verified": false,
+      "blurb": "计算机语言历经机器语言（二进制直接执行）→汇编语言（符号化）→高级语言（不依赖机器、需编译/解释）；C语言属于高级语言、结构化语言、面向"
+    },
+    {
+      "id": "c.ch1.structure",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch1",
+      "title": "1.2 C 程序结构、注释规则与《C 语言常识》7 条必背",
+      "order": 2,
+      "aliases": [
+        "main函数",
+        "注释",
+        "预处理",
+        "分号",
+        "C语言常识",
+        "块注释"
+      ],
+      "prereq_ids": [
+        "c.ch1.intro"
+      ],
+      "source_ref": "c/notes.html#point-2",
+      "legacy_url": "c/notes.html#point-2",
+      "verified": false,
+      "blurb": "C 语言一条语句以分号 ; 识别；注释在预处理阶段被替换为一个空格（单行 //，多行 /*...*/ 不可嵌套）；程序由一个或多个函数组"
+    },
+    {
+      "id": "c.ch1.compile",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch1",
+      "title": "1.3 程序从编辑到运行的完整过程（.c → .obj → .exe）",
+      "order": 3,
+      "aliases": [
+        "编辑",
+        "编译",
+        "链接",
+        "执行",
+        ".c",
+        ".obj",
+        ".exe"
+      ],
+      "prereq_ids": [
+        "c.ch1.structure"
+      ],
+      "source_ref": "c/notes.html#point-3",
+      "legacy_url": "c/notes.html#point-3",
+      "verified": false,
+      "blurb": "C 程序从编写到运行必须经历四步：编辑（生成 .c 源文件）→ 编译（每个 .c 生成对应二进制目标文件 .obj）→ 链接（合并所有 "
+    },
+    {
+      "id": "c.ch2.identifier",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch2",
+      "title": "2.1 标识符命名规则、32 个关键字与常量/变量概念",
+      "order": 1,
+      "aliases": [
+        "标识符",
+        "关键字",
+        "命名规则",
+        "常量",
+        "变量"
+      ],
+      "prereq_ids": [
+        "c.ch1.structure"
+      ],
+      "source_ref": "c/notes.html#point-4",
+      "legacy_url": "c/notes.html#point-4",
+      "verified": false,
+      "blurb": "标识符只能由字母、数字、下划线组成，首字符必须为字母或下划线，不能使用关键字，且严格区分大小写；常量运行期间值不可变，变量运行期间值可变"
+    },
+    {
+      "id": "c.ch2.constants",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch2",
+      "title": "2.2 五类常量全解析（整型/实型/字符/字符串/符号常量）",
+      "order": 2,
+      "aliases": [
+        "整型常量",
+        "八进制",
+        "十六进制",
+        "指数形式",
+        "转义字符",
+        "字符串常量",
+        "#define",
+        "const"
+      ],
+      "prereq_ids": [
+        "c.ch2.identifier"
+      ],
+      "source_ref": "c/notes.html#point-5",
+      "legacy_url": "c/notes.html#point-5",
+      "verified": false,
+      "blurb": "整型分十/八(0开头,0~7)/十六(0x开头,0~9A~F)进制；实型指数e前后必有数且e后必为整数；字符单引号1个字符（含\\ddd八"
+    },
+    {
+      "id": "c.ch2.datatypes",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch2",
+      "title": "2.3 变量与三大基本数据类型（整型 / char / 浮点型）",
+      "order": 3,
+      "aliases": [
+        "数据类型",
+        "int",
+        "short",
+        "long",
+        "char",
+        "ASCII",
+        "float",
+        "double",
+        "%d",
+        "%f",
+        "%lf"
+      ],
+      "prereq_ids": [
+        "c.ch2.constants"
+      ],
+      "source_ref": "c/notes.html#point-6",
+      "legacy_url": "c/notes.html#point-6",
+      "verified": false,
+      "blurb": "变量必须先定义后使用；数据类型决定分配空间（字节数）和存储形式。核心记忆：char 1字节存ASCII码（'\\0'=0, ' '=32,"
+    },
+    {
+      "id": "c.ch3.priority",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch3",
+      "title": "3.1 表达式计算三步法、优先级口诀与单目运算符",
+      "order": 1,
+      "aliases": [
+        "优先级",
+        "结合性",
+        "单目运算符",
+        "++",
+        "--",
+        "类型转换",
+        "sizeof"
+      ],
+      "prereq_ids": [
+        "c.ch2.datatypes"
+      ],
+      "source_ref": "c/notes.html#point-7",
+      "legacy_url": "c/notes.html#point-7",
+      "verified": false,
+      "blurb": "表达式三步法：先看特殊（&&||短路、三目、逗号、()、++--）→ 按优先级口诀「括号!单目算数关系与或条件赋值逗号」→ 同级看结合性"
+    },
+    {
+      "id": "c.ch3.arith_logic",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch3",
+      "title": "3.2 算数、关系、逻辑运算符与“高归入法”短路求值",
+      "order": 2,
+      "aliases": [
+        "取整",
+        "取余",
+        "关系运算符",
+        "逻辑与",
+        "逻辑或",
+        "短路特性",
+        "高归入法"
+      ],
+      "prereq_ids": [
+        "c.ch3.priority"
+      ],
+      "source_ref": "c/notes.html#point-8",
+      "legacy_url": "c/notes.html#point-8",
+      "verified": false,
+      "blurb": "整数相除 / 必取整（前小后大得0）；% 前后必须均为整数（前小后大得前，负数余数符号与被除数一致）；关系/逻辑结果只有 1 和 0；&"
+    },
+    {
+      "id": "c.ch3.assign_comma",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch3",
+      "title": "3.3 三目条件、赋值、逗号运算符与表达式易错总结",
+      "order": 3,
+      "aliases": [
+        "条件运算符",
+        "三目运算符",
+        "赋值运算符",
+        "左值",
+        "复合赋值",
+        "逗号运算符"
+      ],
+      "prereq_ids": [
+        "c.ch3.arith_logic"
+      ],
+      "source_ref": "c/notes.html#point-9",
+      "legacy_url": "c/notes.html#point-9",
+      "verified": false,
+      "blurb": "三目 ?: 唯一三操作数且右结合；赋值 = 右结合，左值必须有存储空间且可修改，复合赋值拆解右边整体加括号；逗号运算符优先级最低，n 个"
+    },
+    {
+      "id": "c.ch4.io_concept",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch4",
+      "title": "4.1 C 语言五类语句与输入输出预处理概念",
+      "order": 1,
+      "aliases": [
+        "五类语句",
+        "空语句",
+        "复合语句",
+        "#include",
+        "stdio.h",
+        "输入输出"
+      ],
+      "prereq_ids": [
+        "c.ch3.assign_comma"
+      ],
+      "source_ref": "c/notes.html#point-10",
+      "legacy_url": "c/notes.html#point-10",
+      "verified": false,
+      "blurb": "C 语言有控制、函数调用、表达式、空语句(;)和复合语句({})五类语句；输入输出以计算机为主体，C 语言本身不提供输入输出语句，由标准"
+    },
+    {
+      "id": "c.ch4.printf",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch4",
+      "title": "4.2 标准输出函数 printf（域宽、精度、对齐与转义）",
+      "order": 2,
+      "aliases": [
+        "printf",
+        "域宽",
+        "左对齐",
+        "%%",
+        "格式控制字符串",
+        "保留小数"
+      ],
+      "prereq_ids": [
+        "c.ch4.io_concept"
+      ],
+      "source_ref": "c/notes.html#point-11",
+      "legacy_url": "c/notes.html#point-11",
+      "verified": false,
+      "blurb": "printf(\"格式控制字符串\", 输出列表) 按顺序将输出列表数据套入格式声明（%开头）输出；默认右对齐，- 左对齐，+ 显正负号，0"
+    },
+    {
+      "id": "c.ch4.scanf_char_str",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch4",
+      "title": "4.3 scanf 输入规则与字符/字符串专属 I/O 函数",
+      "order": 3,
+      "aliases": [
+        "scanf",
+        "地址列表",
+        "putchar",
+        "getchar",
+        "gets",
+        "puts",
+        "fgets",
+        "fputs"
+      ],
+      "prereq_ids": [
+        "c.ch4.printf"
+      ],
+      "source_ref": "c/notes.html#point-12",
+      "legacy_url": "c/notes.html#point-12",
+      "verified": false,
+      "blurb": "scanf 必须传地址列表（&变量或数组名），可设域宽(%3d)但不能设小数位(%3.2f错)，普通字符须原样输入，%c 接收含空格的任"
+    },
+    {
+      "id": "c.ch5.truth_if",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch5",
+      "title": "5.1 真假判定（0<a<2 陷阱）与 if 单/双/多分支",
+      "order": 1,
+      "aliases": [
+        "真假",
+        "0<a<2",
+        "if单分支",
+        "if双分支",
+        "if多分支",
+        "else if"
+      ],
+      "prereq_ids": [
+        "c.ch3.arith_logic"
+      ],
+      "source_ref": "c/notes.html#point-13",
+      "legacy_url": "c/notes.html#point-13",
+      "verified": false,
+      "blurb": "C 语言以 0 为假、非 0 为真，关系/逻辑运算结果为 1 或 0（0<a<2 恒为 1，应写 a>0 && a<2）；if 单分支管"
+    },
+    {
+      "id": "c.ch5.nested_ternary",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch5",
+      "title": "5.2 if 嵌套配对法则、语法坑与三目等价代入法",
+      "order": 2,
+      "aliases": [
+        "if嵌套",
+        "else配对",
+        "空语句陷阱",
+        "三目等价",
+        "代入法"
+      ],
+      "prereq_ids": [
+        "c.ch5.truth_if"
+      ],
+      "source_ref": "c/notes.html#point-14",
+      "legacy_url": "c/notes.html#point-14",
+      "verified": false,
+      "blurb": "if 嵌套牢记“else 总是与之前、最近、未配对的 if 配对”（不看缩进！）；if/else 默认只管最近 1 条语句，多条须用 {"
+    },
+    {
+      "id": "c.ch5.switch",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch5",
+      "title": "5.3 switch 语句 10 条语法考点、穿透特性与选型铁律",
+      "order": 3,
+      "aliases": [
+        "switch",
+        "case",
+        "default",
+        "break",
+        "穿透特性",
+        "if与switch区别"
+      ],
+      "prereq_ids": [
+        "c.ch5.truth_if"
+      ],
+      "source_ref": "c/notes.html#point-15",
+      "legacy_url": "c/notes.html#point-15",
+      "verified": false,
+      "blurb": "switch 后 ()、表达式、{} 均不可省（唯一必须带 {} 的控制语句）；表达式与 case 值必须是整型或字符型常量且互不相同；"
+    },
+    {
+      "id": "c.ch6.while_dowhile",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch6",
+      "title": "6.1 while 与 do-while 循环对比及死循环判定",
+      "order": 1,
+      "aliases": [
+        "while循环",
+        "do-while循环",
+        "死循环",
+        "最少执行次数"
+      ],
+      "prereq_ids": [
+        "c.ch5.truth_if"
+      ],
+      "source_ref": "c/notes.html#point-16",
+      "legacy_url": "c/notes.html#point-16",
+      "verified": false,
+      "blurb": "已知次数建议用 for，已知条件建议用 while / do-while（三者可互换）；while 先判断后执行（最少 0 次），do-"
+    },
+    {
+      "id": "c.ch6.for_loop",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch6",
+      "title": "6.2 for 循环执行流程与四类省略含义（for(;;);）",
+      "order": 2,
+      "aliases": [
+        "for循环",
+        "执行顺序",
+        "for(;;)",
+        "步进",
+        "循环体省略"
+      ],
+      "prereq_ids": [
+        "c.ch6.while_dowhile"
+      ],
+      "source_ref": "c/notes.html#point-17",
+      "legacy_url": "c/notes.html#point-17",
+      "verified": false,
+      "blurb": "for(①初值; ②条件; ③步进) { ④循环体 } 按 ①→②→④→③→② 顺序执行（① 只执行 1 次）；() 和两个分号 ;; "
+    },
+    {
+      "id": "c.ch6.control_coding",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch6",
+      "title": "6.3 控制语句总结、break/continue 辨析与循环编程模板",
+      "order": 3,
+      "aliases": [
+        "break",
+        "continue",
+        "控制语句总结",
+        "等差数列求和",
+        "循环编程"
+      ],
+      "prereq_ids": [
+        "c.ch6.for_loop"
+      ],
+      "source_ref": "c/notes.html#point-18",
+      "legacy_url": "c/notes.html#point-18",
+      "verified": false,
+      "blurb": "控制语句必背：仅 switch 后必带 {}，仅 do-while() 后必带 ;；break 结束当前层循环或 switch，cont"
+    },
+    {
+      "id": "c.ch7.array1d",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch7",
+      "title": "7.1 数组概念、一维整型数组定义/引用/sizeof 与初始化",
+      "order": 1,
+      "aliases": [
+        "一维数组",
+        "数组名",
+        "地址常量",
+        "sizeof数组",
+        "数组初始化"
+      ],
+      "prereq_ids": [
+        "c.ch6.for_loop"
+      ],
+      "source_ref": "c/notes.html#point-19",
+      "legacy_url": "c/notes.html#point-19",
+      "verified": false,
+      "blurb": "数组用于存放多个、相同类型、连续存储的数据；定义时 [] 内元素个数必须是常量或常量表达式；数组名是首元素地址（指针常量，不可 ++/-"
+    },
+    {
+      "id": "c.ch7.array2d",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch7",
+      "title": "7.2 二维整型数组（挡住法求类型、初始化与行列/对角线遍历）",
+      "order": 2,
+      "aliases": [
+        "二维数组",
+        "挡住法",
+        "省略行数",
+        "主对角线",
+        "副对角线",
+        "按行按列遍历"
+      ],
+      "prereq_ids": [
+        "c.ch7.array1d"
+      ],
+      "source_ref": "c/notes.html#point-20",
+      "legacy_url": "c/notes.html#point-20",
+      "verified": false,
+      "blurb": "二维数组定义时最多只能省略行数（绝不能省列数），物理内存按行连续存放；求类型用“挡住法”（a 是 int[3][4]，a[0] 是 in"
+    },
+    {
+      "id": "c.ch7.char_array",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch7",
+      "title": "7.3 一维与二维字符数组（\\0 结束符、%s 截断与覆盖写）",
+      "order": 3,
+      "aliases": [
+        "字符数组",
+        "字符串",
+        "\\0",
+        "%s",
+        "二维字符数组"
+      ],
+      "prereq_ids": [
+        "c.ch7.array1d"
+      ],
+      "source_ref": "c/notes.html#point-21",
+      "legacy_url": "c/notes.html#point-21",
+      "verified": false,
+      "blurb": "char ch[20] 最多存 19 长度字符串（留 1 位给 \\0）；C 语言有空串 \"\" 无空字符 ''；唯有字符数组可整体 %s "
+    },
+    {
+      "id": "c.ch8.def_call",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch8",
+      "title": "8.1 函数语法 8 条铁律、定义与调用四类模板",
+      "order": 1,
+      "aliases": [
+        "函数定义",
+        "函数调用",
+        "嵌套调用",
+        "逗号表达式参数",
+        "实参形参"
+      ],
+      "prereq_ids": [
+        "c.ch6.control_coding"
+      ],
+      "source_ref": "c/notes.html#point-22",
+      "legacy_url": "c/notes.html#point-22",
+      "verified": false,
+      "blurb": "函数定义必有 {}，可嵌套调用绝不可嵌套定义；参数个数只看顶层逗号数（func(1,2,(3,4)) 是 3 个参数）；返回值最多 1 "
+    },
+    {
+      "id": "c.ch8.decl_pass",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch8",
+      "title": "8.2 函数声明（向前/extern）与值传递 vs 指针传递",
+      "order": 2,
+      "aliases": [
+        "函数声明",
+        "向前声明",
+        "extern",
+        "值传递",
+        "指针传递",
+        "修改实参"
+      ],
+      "prereq_ids": [
+        "c.ch8.def_call"
+      ],
+      "source_ref": "c/notes.html#point-23",
+      "legacy_url": "c/notes.html#point-23",
+      "verified": false,
+      "blurb": "函数声明 = 函数首部 + ;（只关心类型不关心参数名，调用在定义之前需向前声明，跨文件加 extern）；值传递只拷贝数值绝不改实参（"
+    },
+    {
+      "id": "c.ch8.scope_static",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch8",
+      "title": "8.3 全局变量、局部变量与 static 静态变量（四维对比 + 就近原则）",
+      "order": 3,
+      "aliases": [
+        "全局变量",
+        "局部变量",
+        "static",
+        "静态局部变量",
+        "静态全局变量",
+        "就近原则"
+      ],
+      "prereq_ids": [
+        "c.ch8.def_call"
+      ],
+      "source_ref": "c/notes.html#point-24",
+      "legacy_url": "c/notes.html#point-24",
+      "verified": false,
+      "blurb": "全局变量、静态全局、静态局部未初始化默认全为 0，唯独普通局部变量默认是垃圾值；static 延长生命周期到程序结束且限制作用域（静态全"
+    },
+    {
+      "id": "c.ch9.ptr_basics",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch9",
+      "title": "9.1 指针概念、*与&抵消法则、本身/指向类型与 void* 禁区",
+      "order": 1,
+      "aliases": [
+        "指针",
+        "指针类型",
+        "指向类型",
+        "void*",
+        "野指针",
+        "*和&",
+        "指针4字节"
+      ],
+      "prereq_ids": [
+        "c.ch2.datatypes",
+        "c.ch8.decl_pass"
+      ],
+      "source_ref": "c/notes.html#point-25",
+      "legacy_url": "c/notes.html#point-25",
+      "verified": false,
+      "blurb": "指针就是地址（32位考题任何类型指针都是 4B）；定义时有 *，使用时 * 取内容(-*)、& 取地址(+*)，*& 从右向左抵消；挡住"
+    },
+    {
+      "id": "c.ch9.ptr_array1d",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch9",
+      "title": "9.2 一维数组与指针（偏移等价公式、数组名 vs 指针变量）",
+      "order": 2,
+      "aliases": [
+        "一维数组指针",
+        "*(a+i)",
+        "指针常量",
+        "指针变量",
+        "sizeof指针"
+      ],
+      "prereq_ids": [
+        "c.ch9.ptr_basics",
+        "c.ch7.array1d"
+      ],
+      "source_ref": "c/notes.html#point-26",
+      "legacy_url": "c/notes.html#point-26",
+      "verified": false,
+      "blurb": "一维数组定义时一个 [] 可看作一个 *；数组名 a == &a[0]，a + i == &a[i]，*(a + i) == a[i]；"
+    },
+    {
+      "id": "c.ch9.ptr_array2d_param",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch9",
+      "title": "9.3 二维数组与指针 8 大等价公式 + 函数指针传参实战",
+      "order": 3,
+      "aliases": [
+        "二维数组指针",
+        "*(*(a+i)+j)",
+        "行指针",
+        "列指针",
+        "指针传参"
+      ],
+      "prereq_ids": [
+        "c.ch9.ptr_array1d",
+        "c.ch7.array2d"
+      ],
+      "source_ref": "c/notes.html#point-27",
+      "legacy_url": "c/notes.html#point-27",
+      "verified": false,
+      "blurb": "二维数组 a 指向第 0 行（a + 行标 == &a[行标]，跳过整行）；*(a + 行标) == a[行标] == &a[行标][0"
+    },
+    {
+      "id": "c.demo_page",
+      "subject_id": "c_language",
+      "chapter_id": "c.ch10",
+      "title": "10.1 跨章读程序与综合图题实战（运算 / 循环 / 函数 / 指针）",
+      "order": 1,
+      "aliases": [
+        "C 语言示例"
+      ],
+      "prereq_ids": [
+        "c.ch6.for_loop",
+        "c.ch8.decl_pass",
+        "c.ch9.ptr_basics"
+      ],
+      "source_ref": "c/index.html",
+      "legacy_url": "c/index.html",
+      "verified": false,
+      "blurb": "图片题在 C 语言页面。"
+    },
+    {
+      "id": "web.concepts",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch1",
+      "title": "1.1 网页相关概念",
+      "order": 1,
+      "aliases": [
+        "网站"
+      ],
+      "prereq_ids": [],
+      "source_ref": "wy/ch1/s11.html",
+      "legacy_url": "wy/ch1/s11.html",
+      "verified": false,
+      "blurb": "正文在网页设计页面。"
+    },
+    {
+      "id": "web.process",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch1",
+      "title": "1.2 网页设计基本流程",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.concepts"
+      ],
+      "source_ref": "wy/ch1/s12.html",
+      "legacy_url": "wy/ch1/s12.html",
+      "verified": false
+    },
+    {
+      "id": "web.layers",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch1",
+      "title": "1.3 网页的层次结构",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.concepts"
+      ],
+      "source_ref": "wy/ch1/s13.html",
+      "legacy_url": "wy/ch1/s13.html",
+      "verified": false
+    },
+    {
+      "id": "web.tools",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch1",
+      "title": "补充：常用网页制作开发工具",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.process"
+      ],
+      "source_ref": "wy/ch1/s-extra.html",
+      "legacy_url": "wy/ch1/s-extra.html",
+      "verified": false
+    },
+    {
+      "id": "web.s21",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch2",
+      "title": "2.1 HTML 简介",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.concepts"
+      ],
+      "source_ref": "wy/ch2/s21.html",
+      "legacy_url": "wy/ch2/s21.html",
+      "verified": false
+    },
+    {
+      "id": "web.s22",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch2",
+      "title": "2.2 HTML5 文档结构",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s21"
+      ],
+      "source_ref": "wy/ch2/s22.html",
+      "legacy_url": "wy/ch2/s22.html",
+      "verified": false
+    },
+    {
+      "id": "web.s22b",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch2",
+      "title": "2.2 HTML5 编写注意事项（必记）",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s22"
+      ],
+      "source_ref": "wy/ch2/s22b.html",
+      "legacy_url": "wy/ch2/s22b.html",
+      "verified": false
+    },
+    {
+      "id": "web.s23",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch2",
+      "title": "2.3 <meta> 标签详解",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s22"
+      ],
+      "source_ref": "wy/ch2/s23.html",
+      "legacy_url": "wy/ch2/s23.html",
+      "verified": false
+    },
+    {
+      "id": "web.s24",
+      "subject_id": "web_design",
+      "chapter_id": "web.ch2",
+      "title": "2.4 <body> 标签详解",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s22"
+      ],
+      "source_ref": "wy/ch2/s24.html",
+      "legacy_url": "wy/ch2/s24.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.editors",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML 编辑器",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s24"
+      ],
+      "source_ref": "wy/html/editors.html",
+      "legacy_url": "wy/html/editors.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.headings",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML 标题",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s24"
+      ],
+      "source_ref": "wy/html/headings.html",
+      "legacy_url": "wy/html/headings.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.paragraphs",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML 段落",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.headings"
+      ],
+      "source_ref": "wy/html/paragraphs.html",
+      "legacy_url": "wy/html/paragraphs.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.formatting",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML 文本格式化",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.paragraphs"
+      ],
+      "source_ref": "wy/html/formatting.html",
+      "legacy_url": "wy/html/formatting.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.colors",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML 颜色",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s24"
+      ],
+      "source_ref": "wy/html/colors.html",
+      "legacy_url": "wy/html/colors.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.entities",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML 字符实体",
+      "order": 6,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.paragraphs"
+      ],
+      "source_ref": "wy/html/entities.html",
+      "legacy_url": "wy/html/entities.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.url",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s1",
+      "title": "HTML URL",
+      "order": 7,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s21"
+      ],
+      "source_ref": "wy/html/url.html",
+      "legacy_url": "wy/html/url.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.links",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s2",
+      "title": "HTML 链接",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.url"
+      ],
+      "source_ref": "wy/html/links.html",
+      "legacy_url": "wy/html/links.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.images",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s2",
+      "title": "HTML 图像",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.url"
+      ],
+      "source_ref": "wy/html/images.html",
+      "legacy_url": "wy/html/images.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.lists",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s2",
+      "title": "HTML 列表",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.paragraphs"
+      ],
+      "source_ref": "wy/html/lists.html",
+      "legacy_url": "wy/html/lists.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.blocks",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s2",
+      "title": "HTML 区块",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s24"
+      ],
+      "source_ref": "wy/html/blocks.html",
+      "legacy_url": "wy/html/blocks.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.iframes",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s2",
+      "title": "HTML 框架（iframe）",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.links"
+      ],
+      "source_ref": "wy/html/iframes.html",
+      "legacy_url": "wy/html/iframes.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.layouts",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s2",
+      "title": "HTML 布局",
+      "order": 6,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.blocks"
+      ],
+      "source_ref": "wy/html/layouts.html",
+      "legacy_url": "wy/html/layouts.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.tables",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "HTML 表格",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.blocks"
+      ],
+      "source_ref": "wy/html/tables.html",
+      "legacy_url": "wy/html/tables.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.forms",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "HTML 表单",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.blocks"
+      ],
+      "source_ref": "wy/html/forms.html",
+      "legacy_url": "wy/html/forms.html",
+      "verified": false
+    },
+    {
+      "id": "web.class.forms",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "表单、表格与 form 关联属性",
+      "order": 3,
+      "aliases": [
+        "form 属性",
+        "表单嵌套"
+      ],
+      "prereq_ids": [
+        "web.html.tables",
+        "web.html.forms"
+      ],
+      "source_ref": "notes/web.html#forms",
+      "legacy_url": "notes/web.html#forms",
+      "verified": true
+    },
+    {
+      "id": "web.html5.input_types",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "HTML5 Input 类型",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.forms"
+      ],
+      "source_ref": "wy/html5/input-types.html",
+      "legacy_url": "wy/html5/input-types.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.form_elements",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "HTML5 表单元素",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.forms"
+      ],
+      "source_ref": "wy/html5/form-elements.html",
+      "legacy_url": "wy/html5/form-elements.html",
+      "verified": false
+    },
+    {
+      "id": "web.class.widgets",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "datalist 与范围滑块",
+      "order": 6,
+      "aliases": [
+        "datalist",
+        "input range"
+      ],
+      "prereq_ids": [
+        "web.html5.form_elements"
+      ],
+      "source_ref": "notes/web.html#widgets",
+      "legacy_url": "notes/web.html#widgets",
+      "verified": true
+    },
+    {
+      "id": "web.html5.form_attrs",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s3",
+      "title": "表单属性",
+      "order": 7,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html5.input_types"
+      ],
+      "source_ref": "wy/html5/form-attrs.html",
+      "legacy_url": "wy/html5/form-attrs.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.browsers",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "浏览器支持",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s22"
+      ],
+      "source_ref": "wy/html5/browsers.html",
+      "legacy_url": "wy/html5/browsers.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.new_elements",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML5 新元素",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.s22"
+      ],
+      "source_ref": "wy/html5/new-elements.html",
+      "legacy_url": "wy/html5/new-elements.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.semantic",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "语义元素",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.layouts"
+      ],
+      "source_ref": "wy/html5/semantic.html",
+      "legacy_url": "wy/html5/semantic.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.media",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML 媒体概述",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.images"
+      ],
+      "source_ref": "wy/html5/media.html",
+      "legacy_url": "wy/html5/media.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.video",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML5 Video",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html5.media"
+      ],
+      "source_ref": "wy/html5/video.html",
+      "legacy_url": "wy/html5/video.html",
+      "verified": false
+    },
+    {
+      "id": "web.html5.audio",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML5 Audio",
+      "order": 6,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html5.media"
+      ],
+      "source_ref": "wy/html5/audio.html",
+      "legacy_url": "wy/html5/audio.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.cheatsheet",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML 速查（精简）",
+      "order": 7,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.forms"
+      ],
+      "source_ref": "wy/html/cheatsheet.html",
+      "legacy_url": "wy/html/cheatsheet.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.summary",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML 总结",
+      "order": 8,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.cheatsheet"
+      ],
+      "source_ref": "wy/html/summary.html",
+      "legacy_url": "wy/html/summary.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.quiz",
+      "subject_id": "web_design",
+      "chapter_id": "web.html_core.s4",
+      "title": "HTML 自测",
+      "order": 9,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.summary"
+      ],
+      "source_ref": "wy/html/quiz.html",
+      "legacy_url": "wy/html/quiz.html",
+      "verified": false
+    },
+    {
+      "id": "web.html.css_inline",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s1",
+      "title": "HTML 中的 CSS",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.layers"
+      ],
+      "source_ref": "wy/html/css-inline.html",
+      "legacy_url": "wy/html/css-inline.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.intro",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s1",
+      "title": "CSS 简介",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.layers"
+      ],
+      "source_ref": "wy/css/intro.html",
+      "legacy_url": "wy/css/intro.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.syntax",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s1",
+      "title": "CSS 语法",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.intro"
+      ],
+      "source_ref": "wy/css/syntax.html",
+      "legacy_url": "wy/css/syntax.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.howto",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s1",
+      "title": "三种引入",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.syntax"
+      ],
+      "source_ref": "wy/css/howto.html",
+      "legacy_url": "wy/css/howto.html",
+      "verified": false
+    },
+    {
+      "id": "web.class.css",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s1",
+      "title": "CSS 引入、颜色与链接伪类",
+      "order": 5,
+      "aliases": [
+        "链接伪类",
+        "外部样式表"
+      ],
+      "prereq_ids": [
+        "web.css.howto"
+      ],
+      "source_ref": "notes/web.html#css-pseudo",
+      "legacy_url": "notes/web.html#css-pseudo",
+      "verified": true
+    },
+    {
+      "id": "web.css.selectors",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s2",
+      "title": "选择器",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.syntax"
+      ],
+      "source_ref": "wy/css/selectors.html",
+      "legacy_url": "wy/css/selectors.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.combinators",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s2",
+      "title": "组合选择符",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.selectors"
+      ],
+      "source_ref": "wy/css/combinators.html",
+      "legacy_url": "wy/css/combinators.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.pseudo",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s2",
+      "title": "伪类",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.selectors"
+      ],
+      "source_ref": "wy/css/pseudo.html",
+      "legacy_url": "wy/css/pseudo.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.attr_sel",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s2",
+      "title": "属性选择器",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.selectors"
+      ],
+      "source_ref": "wy/css/attr-sel.html",
+      "legacy_url": "wy/css/attr-sel.html",
+      "verified": false
+    },
+    {
+      "id": "web.class.selectors",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s2",
+      "title": ":root 与 :not 选择器",
+      "order": 5,
+      "aliases": [
+        ":root",
+        ":not"
+      ],
+      "prereq_ids": [
+        "web.css.pseudo"
+      ],
+      "source_ref": "notes/web.html#selectors",
+      "legacy_url": "notes/web.html#selectors",
+      "verified": true
+    },
+    {
+      "id": "web.css.colors",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "颜色",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.syntax"
+      ],
+      "source_ref": "wy/css/colors.html",
+      "legacy_url": "wy/css/colors.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.background",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "背景",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.colors"
+      ],
+      "source_ref": "wy/css/background.html",
+      "legacy_url": "wy/css/background.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.font",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "字体",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.syntax"
+      ],
+      "source_ref": "wy/css/font.html",
+      "legacy_url": "wy/css/font.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.text",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "文本",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.font"
+      ],
+      "source_ref": "wy/css/text.html",
+      "legacy_url": "wy/css/text.html",
+      "verified": false
+    },
+    {
+      "id": "web.class.text",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "文本溢出、阴影、缩进与空白",
+      "order": 5,
+      "aliases": [
+        "text-overflow",
+        "text-shadow",
+        "text-indent",
+        "white-space"
+      ],
+      "prereq_ids": [
+        "web.css.text"
+      ],
+      "source_ref": "notes/web.html#text",
+      "legacy_url": "notes/web.html#text",
+      "verified": true
+    },
+    {
+      "id": "web.css.link",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "链接样式",
+      "order": 6,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.pseudo"
+      ],
+      "source_ref": "wy/css/link.html",
+      "legacy_url": "wy/css/link.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.list",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "列表样式",
+      "order": 7,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.lists"
+      ],
+      "source_ref": "wy/css/list.html",
+      "legacy_url": "wy/css/list.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.table",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "表格样式",
+      "order": 8,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.tables"
+      ],
+      "source_ref": "wy/css/table.html",
+      "legacy_url": "wy/css/table.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.form",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_base.s3",
+      "title": "表单样式",
+      "order": 9,
+      "aliases": [],
+      "prereq_ids": [
+        "web.html.forms"
+      ],
+      "source_ref": "wy/css/form.html",
+      "legacy_url": "wy/css/form.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.box",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s1",
+      "title": "盒子模型",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.selectors"
+      ],
+      "source_ref": "wy/css/box.html",
+      "legacy_url": "wy/css/box.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.border",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s1",
+      "title": "边框",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.box"
+      ],
+      "source_ref": "wy/css/border.html",
+      "legacy_url": "wy/css/border.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.padding",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s1",
+      "title": "内边距",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.box"
+      ],
+      "source_ref": "wy/css/padding.html",
+      "legacy_url": "wy/css/padding.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.margin",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s1",
+      "title": "外边距",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.box"
+      ],
+      "source_ref": "wy/css/margin.html",
+      "legacy_url": "wy/css/margin.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.display",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s2",
+      "title": "display",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.box"
+      ],
+      "source_ref": "wy/css/display.html",
+      "legacy_url": "wy/css/display.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.float",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s2",
+      "title": "float",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.display"
+      ],
+      "source_ref": "wy/css/float.html",
+      "legacy_url": "wy/css/float.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.position",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s2",
+      "title": "position",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.box"
+      ],
+      "source_ref": "wy/css/position.html",
+      "legacy_url": "wy/css/position.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.align",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s2",
+      "title": "对齐",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.margin"
+      ],
+      "source_ref": "wy/css/align.html",
+      "legacy_url": "wy/css/align.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.layout",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s2",
+      "title": "网站布局",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.float",
+        "web.css.position"
+      ],
+      "source_ref": "wy/css/layout.html",
+      "legacy_url": "wy/css/layout.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.flexbox",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s3",
+      "title": "弹性盒子",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.layout"
+      ],
+      "source_ref": "wy/css/flexbox.html",
+      "legacy_url": "wy/css/flexbox.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.mediaq",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s3",
+      "title": "媒体查询",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.flexbox"
+      ],
+      "source_ref": "wy/css/mediaq.html",
+      "legacy_url": "wy/css/mediaq.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.navbar",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s3",
+      "title": "导航栏",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.list",
+        "web.css.display"
+      ],
+      "source_ref": "wy/css/navbar.html",
+      "legacy_url": "wy/css/navbar.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.dropdown",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s3",
+      "title": "下拉菜单",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.position"
+      ],
+      "source_ref": "wy/css/dropdown.html",
+      "legacy_url": "wy/css/dropdown.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.tooltip",
+      "subject_id": "web_design",
+      "chapter_id": "web.css_layout.s3",
+      "title": "提示工具",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.position"
+      ],
+      "source_ref": "wy/css/tooltip.html",
+      "legacy_url": "wy/css/tooltip.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.border_radius",
+      "subject_id": "web_design",
+      "chapter_id": "web.css3",
+      "title": "CSS3 圆角",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.border"
+      ],
+      "source_ref": "wy/css/border-radius.html",
+      "legacy_url": "wy/css/border-radius.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.gradients",
+      "subject_id": "web_design",
+      "chapter_id": "web.css3",
+      "title": "CSS3 渐变",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.background"
+      ],
+      "source_ref": "wy/css/gradients.html",
+      "legacy_url": "wy/css/gradients.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.transform",
+      "subject_id": "web_design",
+      "chapter_id": "web.css3",
+      "title": "转换",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.box"
+      ],
+      "source_ref": "wy/css/transform.html",
+      "legacy_url": "wy/css/transform.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.transition",
+      "subject_id": "web_design",
+      "chapter_id": "web.css3",
+      "title": "过渡",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.transform"
+      ],
+      "source_ref": "wy/css/transition.html",
+      "legacy_url": "wy/css/transition.html",
+      "verified": false
+    },
+    {
+      "id": "web.css.animation",
+      "subject_id": "web_design",
+      "chapter_id": "web.css3",
+      "title": "动画",
+      "order": 5,
+      "aliases": [],
+      "prereq_ids": [
+        "web.css.transition"
+      ],
+      "source_ref": "wy/css/animation.html",
+      "legacy_url": "wy/css/animation.html",
+      "verified": false
+    },
+    {
+      "id": "net.s13",
+      "subject_id": "network",
+      "chapter_id": "net.ch1.s1",
+      "title": "1.3 IP 地址的格式与作用",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [],
+      "source_ref": "wl/ch1/s13.html",
+      "legacy_url": "wl/ch1/s13.html",
+      "verified": false
+    },
+    {
+      "id": "net.s14",
+      "subject_id": "network",
+      "chapter_id": "net.ch1.s1",
+      "title": "1.4 IP 协议的传输方式",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s13"
+      ],
+      "source_ref": "wl/ch1/s14.html",
+      "legacy_url": "wl/ch1/s14.html",
+      "verified": false
+    },
+    {
+      "id": "net.s11",
+      "subject_id": "network",
+      "chapter_id": "net.ch1.s1",
+      "title": "1.1 IP 地址的分类与 A/B/C 类范围",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s13"
+      ],
+      "source_ref": "wl/ch1/s11.html",
+      "legacy_url": "wl/ch1/s11.html",
+      "verified": false
+    },
+    {
+      "id": "net.s12",
+      "subject_id": "network",
+      "chapter_id": "net.ch1.s2",
+      "title": "1.2 私有地址与点分十进制",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s11"
+      ],
+      "source_ref": "wl/ch1/s12.html",
+      "legacy_url": "wl/ch1/s12.html",
+      "verified": false
+    },
+    {
+      "id": "net.s15",
+      "subject_id": "network",
+      "chapter_id": "net.ch1.s2",
+      "title": "1.5 私有地址与回送地址（真题）",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s12"
+      ],
+      "source_ref": "wl/ch1/s15.html",
+      "legacy_url": "wl/ch1/s15.html",
+      "verified": false
+    },
+    {
+      "id": "net.s16",
+      "subject_id": "network",
+      "chapter_id": "net.ch1.s2",
+      "title": "1.6 IP 地址填空：长度、组成与特殊地址",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s15"
+      ],
+      "source_ref": "wl/ch1/s16.html",
+      "legacy_url": "wl/ch1/s16.html",
+      "verified": false
+    },
+    {
+      "id": "net.s24",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s1",
+      "title": "2.4 两级、三级结构与网络前缀（斜线记法）",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s11"
+      ],
+      "source_ref": "wl/ch2/s24.html",
+      "legacy_url": "wl/ch2/s24.html",
+      "verified": false
+    },
+    {
+      "id": "net.s21",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s1",
+      "title": "2.1 掩码与网络前缀长度",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s24"
+      ],
+      "source_ref": "wl/ch2/s21.html",
+      "legacy_url": "wl/ch2/s21.html",
+      "verified": false
+    },
+    {
+      "id": "net.s22",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s1",
+      "title": "2.2 判断地址是否与前缀匹配（AND 运算）",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s21"
+      ],
+      "source_ref": "wl/ch2/s22.html",
+      "legacy_url": "wl/ch2/s22.html",
+      "verified": false
+    },
+    {
+      "id": "net.s26",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s1",
+      "title": "2.6 网络地址 = IP 地址 AND 地址掩码（CIDR 例）",
+      "order": 4,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s22"
+      ],
+      "source_ref": "wl/ch2/s26.html",
+      "legacy_url": "wl/ch2/s26.html",
+      "verified": false
+    },
+    {
+      "id": "net.s23",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s2",
+      "title": "2.3 已知地址求地址块",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s26"
+      ],
+      "source_ref": "wl/ch2/s23.html",
+      "legacy_url": "wl/ch2/s23.html",
+      "verified": false
+    },
+    {
+      "id": "net.s25",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s2",
+      "title": "2.5 地址块、最小/最大地址与可指派地址数（板书与讲解版）",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s23"
+      ],
+      "source_ref": "wl/ch2/s25.html",
+      "legacy_url": "wl/ch2/s25.html",
+      "verified": false
+    },
+    {
+      "id": "net.s27",
+      "subject_id": "network",
+      "chapter_id": "net.ch2.s2",
+      "title": "2.7 已知 CIDR 地址求网络掩码、网络地址、广播地址和可用 IP 数",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s25"
+      ],
+      "source_ref": "wl/ch2/s27.html",
+      "legacy_url": "wl/ch2/s27.html",
+      "verified": false
+    },
+    {
+      "id": "net.s35",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s1",
+      "title": "3.5 从两级到三级：子网号、子网掩码与网络地址",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s27"
+      ],
+      "source_ref": "wl/ch3/s35.html",
+      "legacy_url": "wl/ch3/s35.html",
+      "verified": false
+    },
+    {
+      "id": "net.s36",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s1",
+      "title": "3.6 划分子网的步骤",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s35"
+      ],
+      "source_ref": "wl/ch3/s36.html",
+      "legacy_url": "wl/ch3/s36.html",
+      "verified": false
+    },
+    {
+      "id": "net.s34",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s1",
+      "title": "3.4 传统子网划分（2^n−2 规则）作业",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s36"
+      ],
+      "source_ref": "wl/ch3/s34.html",
+      "legacy_url": "wl/ch3/s34.html",
+      "verified": false
+    },
+    {
+      "id": "net.s31",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s2",
+      "title": "3.1 把地址块等分成若干子网",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s36"
+      ],
+      "source_ref": "wl/ch3/s31.html",
+      "legacy_url": "wl/ch3/s31.html",
+      "verified": false
+    },
+    {
+      "id": "net.s32",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s2",
+      "title": "3.2 按主机数不等长分配地址块",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s31"
+      ],
+      "source_ref": "wl/ch3/s32.html",
+      "legacy_url": "wl/ch3/s32.html",
+      "verified": false
+    },
+    {
+      "id": "net.s33",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s2",
+      "title": "3.3 点对点链路与 /31 地址块",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s32"
+      ],
+      "source_ref": "wl/ch3/s33.html",
+      "legacy_url": "wl/ch3/s33.html",
+      "verified": false
+    },
+    {
+      "id": "net.s37",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s3",
+      "title": "3.7 求网络号、子网号、主机号与子网地址（典型习题）",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s31"
+      ],
+      "source_ref": "wl/ch3/s37.html",
+      "legacy_url": "wl/ch3/s37.html",
+      "verified": false
+    },
+    {
+      "id": "net.s38",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s3",
+      "title": "3.8 按系/部门划分子网（真题与课堂板书）",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s32"
+      ],
+      "source_ref": "wl/ch3/s38.html",
+      "legacy_url": "wl/ch3/s38.html",
+      "verified": false
+    },
+    {
+      "id": "net.s39",
+      "subject_id": "network",
+      "chapter_id": "net.ch3.s3",
+      "title": "3.9 典型习题：子网掩码选择与地址计算",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s38"
+      ],
+      "source_ref": "wl/ch3/s39.html",
+      "legacy_url": "wl/ch3/s39.html",
+      "verified": false
+    },
+    {
+      "id": "net.s41",
+      "subject_id": "network",
+      "chapter_id": "net.ch4",
+      "title": "4.1 分片相关字段与 MTU",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s14"
+      ],
+      "source_ref": "wl/ch4/s41.html",
+      "legacy_url": "wl/ch4/s41.html",
+      "verified": false
+    },
+    {
+      "id": "net.s42",
+      "subject_id": "network",
+      "chapter_id": "net.ch4",
+      "title": "4.2 分片计算",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s41"
+      ],
+      "source_ref": "wl/ch4/s42.html",
+      "legacy_url": "wl/ch4/s42.html",
+      "verified": false
+    },
+    {
+      "id": "net.s43",
+      "subject_id": "network",
+      "chapter_id": "net.ch4",
+      "title": "4.3 分片原型题：4000B 数据报，MTU 1500B",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s42"
+      ],
+      "source_ref": "wl/ch4/s43.html",
+      "legacy_url": "wl/ch4/s43.html",
+      "verified": false
+    },
+    {
+      "id": "net.s51",
+      "subject_id": "network",
+      "chapter_id": "net.ch5",
+      "title": "5.1 IPv6 的主要特点",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s11"
+      ],
+      "source_ref": "wl/ch5/s51.html",
+      "legacy_url": "wl/ch5/s51.html",
+      "verified": false
+    },
+    {
+      "id": "net.s52",
+      "subject_id": "network",
+      "chapter_id": "net.ch5",
+      "title": "5.2 IPv6 数据报的组成",
+      "order": 2,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s51"
+      ],
+      "source_ref": "wl/ch5/s52.html",
+      "legacy_url": "wl/ch5/s52.html",
+      "verified": false
+    },
+    {
+      "id": "net.s53",
+      "subject_id": "network",
+      "chapter_id": "net.ch5",
+      "title": "5.3 IPv6 基本首部字段",
+      "order": 3,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s52"
+      ],
+      "source_ref": "wl/ch5/s53.html",
+      "legacy_url": "wl/ch5/s53.html",
+      "verified": false
+    },
+    {
+      "id": "net.s61",
+      "subject_id": "network",
+      "chapter_id": "net.ch6",
+      "title": "6.1 把连续的 C 类网络聚合成一个 CIDR 地址块",
+      "order": 1,
+      "aliases": [],
+      "prereq_ids": [
+        "net.s27"
+      ],
+      "source_ref": "wl/ch6/s61.html",
+      "legacy_url": "wl/ch6/s61.html",
+      "verified": false
+    }
+  ],
+  "merged_topics": {
+    "web.html5_structure": "web.s21",
+    "web.html.intro": "web.s21",
+    "web.html.attributes": "web.s21",
+    "web.html.elements": "web.s21",
+    "web.html.basic": "web.s22",
+    "web.html5.intro": "web.s22",
+    "web.html.head": "web.s23",
+    "net.ip_basics": "net.s11",
+    "net.cidr": "net.s21",
+    "net.subnet": "net.s31",
+    "net.fragments": "net.s41",
+    "net.ipv6": "net.s51",
+    "c.identifier_sample": "c.ch2.identifier"
+  }
+}

@@ -1,0 +1,198 @@
+/* 第八版阅读界面。通用讲义、模拟操作、课程书架共用页头和底部操作。 */
+.exam .room-art {
+  background-image:url(../visuals/subject-books.webp);
+  background-size:312% 312%;background-position:var(--cx) var(--cy);background-repeat:no-repeat;
+  filter:drop-shadow(0 6px 4px #142b5428);transform:rotate(9deg);
+}
+.exam .ex-course .lesson-index {display:flex;align-items:center;justify-content:space-between;gap:8px}
+.exam .lesson-index a {font-size:14px;font-weight:540;letter-spacing:0}
+body[data-room] {--room-gap:14px;--in:18px;--room-pad:18px;--round:24px;--room-radius:24px}
+body[data-room=word] {--room-glow:#ffdbbd;--room-ink:#a23f05;--room-main:#ab4908;--room-light:#c4550d;--room-wash:#fff3e9}
+body[data-room=web] {--room-glow:#ffd4e6;--room-ink:#ad1b5a;--room-main:#b61f58;--room-light:#c32668;--room-wash:#fff0f6}
+body[data-room][data-appearance=dark] {--room-ink:var(--light);--room-glow:color-mix(in srgb,var(--light) 18%,#11151d);--room-wash:color-mix(in srgb,var(--light) 11%,#11151d)}
+#work .study-room {--tone:var(--accent)}
+#work .room-bar {position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);min-height:54px;gap:2px;padding-inline:0;align-items:center}
+#work .room-bar>:last-of-type:not(.room-title) {justify-self:end}
+#work .room-bar>.room-round:first-child {justify-self:start}
+#work .room-bar .room-title {max-width:100%;font-size:16px;line-height:1.4;color:var(--fg);padding-inline:1px}
+#work .room-title i {background:none;color:var(--secondary)}
+#work .room-round,#work .room-capsule {display:flex;align-items:center;justify-content:center;border-radius:32px;background:var(--frost);box-shadow:var(--glass);color:var(--fg)}
+#work .room-round {width:44px;height:44px}
+#work .room-capsule {justify-self:end}
+#work .room-capsule button {color:inherit;width:44px;height:44px;border-radius:50%;display:grid;place-items:center}
+#work .room-capsule [aria-pressed=true] svg {fill:var(--accent);color:var(--accent)}
+#work .room-page {display:contents}
+#work .room-heading {
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+  gap:4px 12px;padding:12px 0 20px;min-height:0;
+}
+#work .room-heading .room-art {
+  grid-area:1/2/3/3;align-self:center;width:clamp(64px,19vw,100px);margin:0 4px;
+  filter:drop-shadow(1px 6px 3px #0f162b25) drop-shadow(2px 10px 9px color-mix(in srgb,var(--accent) 15%,transparent));
+}
+#work .room-meta {display:flex;align-items:center;gap:12px;margin-bottom:6px;line-height:1.4}
+#work .room-kicker,#work .shelf-hero small {font-size:13px;font-weight:650;color:var(--accent);letter-spacing:.01em}
+#work .shelf-hero small {display:block;margin-bottom:6px}
+#work .room-meta [data-hint] {
+  display:flex;align-items:center;justify-content:center;gap:3px;flex:none;padding:0 4px;
+  min-width:48px;margin-block:-12px;min-height:44px;font-size:13px;color:var(--body)
+}
+#work .room-meta [data-hint]:hover {color:var(--accent)}
+#work .room-heading h2 {font-size:clamp(24px,7.45vw,32px);font-weight:740;letter-spacing:-.04em;line-height:1.25;text-wrap:balance}
+#work .room-heading h2.room-compact {font-size:clamp(21px,6.05vw,27px)}
+#work .room-heading p {font-size:15px;line-height:1.5;text-wrap:pretty;margin:0;color:var(--body)}
+#work .room-heading p b {white-space:normal;color:var(--fg)}
+#work .study-room .room-card {box-shadow:var(--shadow)}
+#work .ex-reader-actions>:first-child {background:var(--panel);box-shadow:var(--shadow);color:var(--fg)}
+#work .study-room .ex-reader-actions>.primary,#work .work-result .sheet-go {background:var(--rich);color:white}
+#work .ex-reader-actions::before {content:none}
+#work .practice-help h3 {margin-top:12px;font-size:16px}
+#work :is(.practice-help,.practice-compare) p {color:var(--body);font-size:15px;line-height:1.65}
+#work :is(.practice-help,.practice-compare) a {display:flex;align-items:center;min-height:44px;color:var(--accent);gap:4px}
+#work .practice-compare {background:var(--thin);padding:14px 16px;border-radius:16px;margin:0 0 16px}
+#work .practice-compare h4 {font-size:16px;color:var(--accent)}
+#work .practice-compare p {margin-top:10px}
+#work .practice-compare b {display:block;color:var(--fg)}
+#work .room-dialog-body [data-cache-status]:empty {display:none}
+#work .room-dialog-body [data-cache-status] {font-size:14px;color:var(--secondary)}
+#work .reader-status {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+#work .reader-ui {font-family:var(--text);font-size:15px;color:var(--fg);letter-spacing:-.012em;line-height:1.45;min-width:0;container-type:inline-size;box-sizing:border-box}
+#work .reader-ui :where(*,*:before,*:after) {box-sizing:border-box}
+#work .reader-ui:is(.office-workshop,.interactive) {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--room-gap);background:none;border:0;box-shadow:none;padding:0}
+#work .reader-ui .paper {min-width:0;line-height:1.45;overflow-wrap:normal}
+#work .reader-ui .line h3 {color:var(--fg);font-size:17px}
+#work .reader-ui .line .tool {color:var(--body)}
+#work .reader-ui .seg {min-height:50px}
+#work .reader-ui .seg button {white-space:normal;padding:2px}
+#work .reader-ui .orderSheet {overflow:visible}
+#work .reader-ui .paper .tip {line-height:1.6}
+#work .reader-ui .paper .tip b {color:inherit}
+#work .reader-ui .line>.tool {flex:none}
+#work .study-room .reader-ui .paper .line {margin:0}
+#work .room-lesson .lesson-guide {margin-top:22px}
+#work .lesson-guide .dash-link {display:flex;justify-content:space-between;color:var(--accent);background:transparent;margin:8px 0 0;padding:10px 0;border-top:1px solid var(--rule);border-radius:0}
+#work .lesson-guide .lesson-trap {border-radius:16px}
+#work .room-lesson .lesson-guide .room-line h3 {color:var(--fg);font-weight:700}
+#work .study-room .room-table button {min-height:44px}
+#work .reader-ui .orderSheet td {text-align:center}
+#work .reader-ui .orderSheet .dataCell {min-width:0;height:100%;min-height:44px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#work .reader-ui .orderSheet .dataCell.bigNum {font-size:12px;letter-spacing:-.035em;white-space:normal;overflow-wrap:anywhere}
+#work .reader-ui .knob {touch-action:none;z-index:3}
+#work .reader-ui .knob::before {content:"";position:absolute;inset:-11px;touch-action:none}
+#work .reader-ui .chart {height:170px;flex:none;margin-top:8px}
+#work .reader-ui .colButton {min-width:0}
+#work .reader-ui .sqlKeys {margin-top:12px}
+#work .pk-work .query-preview {background:var(--panel);padding:14px var(--in) 16px}
+#work .pk-work .query-tip {display:block;padding:6px 0 0;line-height:1.5;color:var(--secondary)}
+#work .pk-work .query-scene .recordBand {margin-block:8px}
+#work .pk-work:not(.input-active) .sql-editor {padding:12px var(--in) 14px}
+#work .pk-work.input-active :is(.reader-ui:has(.sqlKeys),.query-tip,.room-bar,.room-heading,.query-preview) {display:none}
+#work .study-room .room-dialog {background:var(--panel);color:var(--fg)}
+#work .work-result {display:grid;gap:14px}
+#work .work-result .sheet-explain {display:flex;gap:10px;line-height:1.7;color:var(--bad);padding:14px;border-radius:18px;background:var(--badSoft)}
+#work .sheet-explain svg {margin-top:3px}
+#work .work-result .sheet-explain.good {color:var(--accent);background:var(--thin)}
+#work .work-result .sheet-go {min-height:54px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:28px;padding:8px 14px;font-weight:640;text-align:center}
+#work .work-result summary {cursor:pointer;padding:8px 0;color:var(--accent)}
+#work .work-result .sheet-options {display:grid;grid-template-columns:1fr 1fr;align-items:center;text-align:center}
+#work .work-result .sheet-options a {display:grid;place-items:center;min-height:44px}
+#work .work-result p {font-size:14px;color:var(--secondary)}
+#work .shelf-hero {display:flex;align-items:center;justify-content:space-between;margin:14px 0 16px}
+#work .shelf-hero h2 {font-size:34px;line-height:1.23;font-weight:730;color:var(--fg)}
+#work .book-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 6px;margin:20px 0 32px}
+#work .book-grid a {display:flex;flex-direction:column;align-items:center;gap:4px;color:var(--fg);text-align:center;font-size:15px;line-height:1.3}
+#work .book-grid b {font-weight:650}
+#work .book-grid small {font-size:13px;font-weight:450;color:var(--secondary)}
+#work .book-grid .room-art {width:clamp(78px,24vw,116px);transform:none;margin:0 0 6px;filter:drop-shadow(1px 5px 5px #17213e2b)}
+#work .lesson-library :is([data-count],[data-saved] h3) {margin:22px 0 12px;color:var(--fg)}
+#work .shelf-fold {background:var(--panel);border-radius:18px;padding:0 16px;box-shadow:var(--shadow);margin:8px 0}
+#work .shelf-fold summary {display:flex;align-items:center;gap:10px;padding:14px 0;cursor:pointer;font-weight:620;color:var(--fg)}
+#work .shelf-fold summary::-webkit-details-marker {display:none}
+#work .shelf-fold summary small {margin-left:auto;color:var(--secondary);font-weight:500}
+#work .shelf-fold[open] summary svg {transform:rotate(180deg)}
+#work .lesson-library [data-saved] .room-links {background:var(--panel);border-radius:18px;padding:0 16px}
+@media screen and (max-width:930px) {
+  html[data-shell-kind] body.exam-body[data-room]:has(.co-rail),body.exam-body[data-room] {background:radial-gradient(ellipse 79% 304px at 92% 1%,var(--room-glow),transparent 92%) top center/100% 420px no-repeat,var(--canvas)}
+  /* 主操作和正文各占一行。小屏、横屏及键盘收起后，都没有悬浮层压住最后一行。 */
+  .exam-body[data-room] #sources {display:none}
+  .exam-body[data-room] main.exam {
+    display:flex;flex-direction:column;height:100vh;height:100dvh;padding:0;
+    --edge-l:max(var(--room-pad),env(safe-area-inset-left,0px));
+    --edge-r:max(var(--room-pad),env(safe-area-inset-right,0px));
+  }
+  .exam-body[data-room] .exam :is(#ex-offline,#save-warning,#practice-warning):not([hidden]) {
+    flex:none;margin:4px var(--edge-r) 0 var(--edge-l);padding:7px 12px;
+  }
+  .exam-body[data-room] .exam .ex-grid,.exam-body[data-room] .exam #work {
+    display:flex;flex:1;align-items:stretch;min-height:0;width:100%;min-width:0;padding:0;margin:0;
+  }
+  #work .study-room:not(.input-active) {display:flex;flex-direction:column;min-height:0;width:100%}
+  #work .study-room:not(.input-active) .room-page {
+    display:block;min-height:0;flex:1;overflow:auto;overscroll-behavior-y:contain;
+    padding:calc(5px + env(safe-area-inset-top,0px)) var(--edge-r) 18px var(--edge-l);
+    scroll-padding-block:8px;scrollbar-width:thin;
+  }
+  #work .room-page :is(a,button,select,summary,input,textarea) {scroll-margin-block:8px}
+  #work .study-room:not(.input-active) .ex-reader-actions {
+    position:static;flex:none;box-sizing:border-box;max-width:none;width:100%;margin:0;
+    border-top:1px solid var(--line);padding:10px var(--edge-r) calc(12px + env(safe-area-inset-bottom,0px)) var(--edge-l);
+    background:var(--canvas);
+  }
+  #work .room-heading {gap:6px 4px;padding:10px 0 17px;align-items:center}
+  #work .room-heading .room-art {grid-area:1/2;max-width:72px;justify-self:end}
+  #work .room-heading p {grid-column:1/-1}
+  #work .room-heading p br {display:none}
+  #work .room-lesson:not(.reading-guide) .interactive~.lesson-guide,
+  #work .reading-guide :is(.interactive,.lab-hint,[data-live]) {display:none}
+  #work .room-lesson .lesson-guide {margin:0;padding:var(--in)}
+  #work .reading-guide .room-heading {padding-bottom:14px}
+  #work .reader-ui .paper {gap:12px}
+  #work .study-room:not(.input-active) :is(.sql-editor,.room-settings,.lesson-answer,.fx-options,.expense-controls) {border-radius:var(--room-radius)}
+  #work .study-room:not(.input-active) :is(.room-settings,.lesson-answer,.fx-options,.expense-controls) {padding:var(--in)}
+  #work .pk-work:not(.input-active) .sql-shortcuts {display:none}
+  #work .pk-work .sql-edit-area {margin:9px 0 10px}
+  #work .pk-work .reader-ui .sqlKeys {margin-top:0}
+  #work .pk-work .query-preview:has(.join-net) {padding-inline:var(--in)}
+  #work .query-preview .room-line h3 {font-size:17px}
+  #work .room-settings .field-row {grid-template-columns:90px minmax(0,1fr);gap:6px;padding-block:4px}
+  #work .room-settings .field-row:has([data-option="3"]) {grid-template-columns:minmax(0,1fr)}
+  #work .study-room.input-active {background:var(--canvas)}
+  #work .input-active .ex-reader-actions {padding-bottom:calc(7px + env(safe-area-inset-bottom,0px))}
+  #work .input-active .query-tip {display:none}
+}
+@media screen and (min-width:931px) {
+  #work .study-room .ex-reader-actions {position:relative;bottom:auto;margin-inline:auto}
+  #work .room-heading {padding-inline:0}
+  #work .study-room .room-art {max-width:108px}
+  html[data-shell-kind] body.exam-body[data-room] main.exam {width:var(--content);max-width:none;margin-inline:auto}
+  .exam-body[data-room] #work {max-width:960px}
+  #work .study-room .ex-reader-actions {margin-block:16px}
+  #work .reader-ui .paper {justify-content:center}
+  #work .reader-ui .paper>.line:first-child {margin-block-end:auto}
+  #work .reader-ui .locks {justify-content:space-evenly}
+  #work .reader-ui:is(.interactive,.office-workshop) {grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));align-items:stretch}
+  #work .book-grid {grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  #work .book-grid .room-art {width:98px}
+  #work .lesson-library {max-width:680px;margin:auto}
+}
+@media(max-width:374px){
+  body[data-room] {--in:13px;--room-pad:12px;--round:20px;--room-gap:12px}
+  #work .room-heading {padding:7px 0 14px;gap:6px 2px}
+  #work .room-heading h2 {font-size:24px}
+  #work .room-heading .room-art {width:59px}
+  #work .room-meta {gap:6px}
+  #work .room-meta [data-hint] {padding-inline:0;font-size:12px}
+  #work .room-heading p,#work .room-bar .room-title {font-size:14px}
+  #work .room-title span {gap:2px}
+  #work .room-bar .room-title {font-size:13.5px}
+  #work .room-settings .field-row {grid-template-columns:82px minmax(0,1fr);gap:4px}
+  #work .room-settings .field-label {font-size:13px}
+  #work .reader-ui .chart {height:144px;min-height:144px}
+  #work .reader-ui .seg button {font-size:13px}
+  #work .reader-ui .sqlKeys {gap:6px}
+  #work .book-grid a {font-size:14px}
+  #work .room-kicker {font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  #work .reader-ui :is(*,*:before,*:after){transition:none!important;animation:none!important}
+}

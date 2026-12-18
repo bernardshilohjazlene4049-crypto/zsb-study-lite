@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1174" viewBox="0 0 600 1174" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:n08-switch-learning-vlan" data-source="notes/network-review.html#n08-switch-learning-vlan">
+<title id="svg-title">12 集线器、交换机自学习与VLAN · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/network-review.html</desc>
+<rect width="100%" height="100%" rx="16" fill="#f6f8fb"/>
+<path d="M 36 74 V 80 H 13 V 947" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 13 135 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 811 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 947 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 176 V 182 H 60 V 689" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 229 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 337 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 445 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 567 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 689 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 1002 V 1008 H 60 V 1083" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 1083 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="552" height="54" rx="10" fill="#234b70" stroke="#234b70" stroke-width="1.3"/>
+<text x="39" y="52" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#ffffff">12 集线器、交换机自学习与VLAN</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="45" y="94" width="531" height="82" rx="10" fill="#e6eff8" stroke="#91adc7" stroke-width="1.3"/>
+<text x="60" y="126" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">掌握交换机转发帧的基本规则，</text>
+<text x="60" y="154" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">并区分碰撞域与广播域。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="77" y="188" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="220" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">集线器主要工作在物理层，</text>
+<text x="92" y="248" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">传统共享式连接中的设备共享介质访问资源。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="77" y="282" width="499" height="110" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="314" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">交换机能够按端口独立处理帧，</text>
+<text x="92" y="342" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">在全双工连接下通常不存在传统共享介质碰撞；</text>
+<text x="92" y="370" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">但端到端吞吐量仍会受到链路和端口竞争限制。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="77" y="404" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="436" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">交换机通过进入端口的帧学习源MAC地址及其端口</text>
+<text x="92" y="464" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">映射。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="77" y="498" width="499" height="138" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="530" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">对于已知目的MAC，若出口与入口不同则定向转发</text>
+<text x="92" y="558" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">，若位于同一端口则通常过滤；</text>
+<text x="92" y="586" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">未知单播需要在相应VLAN内向其他允许的端口泛</text>
+<text x="92" y="614" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">洪。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="77" y="648" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="680" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">VLAN将二层广播范围划分为不同广播域，</text>
+<text x="92" y="708" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">跨VLAN通信一般需要三层设备或三层转发功能。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="45" y="742" width="531" height="138" rx="10" fill="#fff4df" stroke="#d8b87c" stroke-width="1.3"/>
+<text x="60" y="774" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">易错点 交换机学习的是源MAC地址，</text>
+<text x="60" y="802" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">而不是仅根据目的MAC学习。</text>
+<text x="60" y="830" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">一个VLAN可以跨多台交换机，</text>
+<text x="60" y="858" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">但不同VLAN不能仅靠普通二层交换直接互通。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="45" y="892" width="531" height="110" rx="10" fill="#e5f3ef" stroke="#87b8ac" stroke-width="1.3"/>
+<text x="60" y="924" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">自测 某交换机从端口1收到一个帧，源MAC为AA，</text>
+<text x="60" y="952" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">目的MAC为BB，转发表中尚无BB的信息。</text>
+<text x="60" y="980" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">它应如何学习和处理？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="77" y="1014" width="499" height="138" rx="10" fill="#ffffff" stroke="#a8c9c0" stroke-width="1.3"/>
+<text x="92" y="1046" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">①记录AA对应端口1。②由于目的BB未知，</text>
+<text x="92" y="1074" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">在所属VLAN中向端口1之外的相关端口泛洪。</text>
+<text x="92" y="1102" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">③以后收到来自BB的帧时，</text>
+<text x="92" y="1130" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">可根据其源MAC学习BB所在端口。</text>
+</g>
+</svg>

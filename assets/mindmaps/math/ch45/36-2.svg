@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="36-2">
+<title id="title">36-2 · 练习可视化讲解</title>
+<desc id="desc">a=(1,1,4), b=(1,-2,2) 夹角余弦
+夹角余弦。点积 7，模 \(3\sqrt2,\ 3\) ⇒ \(\dfrac{7\sqrt2}{18}\)。**答：\(\dfrac{7\sqrt2}{18}\)**
+\(\dfrac{7\sqrt2}{18}\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">36-2  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">a=(1,1,4), b=(1,-2,2) 夹角余弦</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<line x1="270.00" y1="177.00" x2="440.00" y2="177.00" stroke="#235e90" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="270.00" y1="177.00" x2="336.00" y2="76.78" stroke="#18776e" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="270" cy="177" r="4" fill="#233b50" stroke="none" stroke-width="2"/>
+<text x="448" y="184" font-size="22" fill="#233b50" text-anchor="start" font-weight="400">a=(1,1,4)</text>
+<text x="344.99663291074444" y="68.7780241441806" font-size="22" fill="#233b50" text-anchor="start" font-weight="400">b=(1,-2,2)</text>
+<path d="M 310 177 A 40 40 0 0 0 292.00 143.59" fill="none" stroke="#a65a24" stroke-width="3"/>
+<text x="400" y="222" font-size="24" fill="#a65a24" text-anchor="middle" font-weight="400">cos θ=7√2/18</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">夹角/垂直 → 点积；平行/面积 → 叉积或成比例；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">模与方向余弦先求 |a|。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">夹角余弦。点积 7，模 3√(2), 3 ⇒ (7√(2))/(18)。答：</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(7√(2))/(18)</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(7√(2))/(18)</text>
+</g>
+</svg>

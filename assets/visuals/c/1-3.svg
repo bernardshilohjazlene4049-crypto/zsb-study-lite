@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="1140" viewBox="0 0 800 1140" role="img" aria-labelledby="title desc" data-practice-id="1-3">
+  <title id="title">1-3 · 随堂题分步图解</title>
+  <desc id="desc">关于 C 语言程序结构与 main 函数的说法，错误的是（ ）。</desc>
+  <rect width="800" height="1140" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">1-3 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">关于 C 语言程序结构与 main 函数的说法，错误的是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="200" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="222" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="238" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="268" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. 一个 C 程序可以由多个源程序文件组成</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="300" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="330" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. main 函数必须放在所有自定义函数的最前面</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="362" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="392" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. 程序总是从 main 函数开始执行，并在 main 函数结束</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="424" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="454" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. 函数是 C 程序的主要组成部分</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="496" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="518" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="534" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="564" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 正确：一个 C 程序可由一个或多个 .c 源文件组成。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 588 V 602 M 394 596 L 400 602 L 406 596" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="606" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="636" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 错误：main 函数可以写在 C 文件的任意位置（开头、</text>
+    <text x="60" y="664" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">中间或末尾均可）。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 688 V 702 M 394 696 L 400 702 L 406 696" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="706" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="736" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 正确：无论 main 写在哪里，执行起点和终点都是 main 函数。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 760 V 774 M 394 768 L 400 774 L 406 768" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="778" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="808" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 正确：C 程序由一个或多个函数构成，函数是程序的主要组成部分</text>
+    <text x="60" y="836" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="878" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="900" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="916" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="946" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="988" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="1010" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示</text>
+  </g>
+  <g data-part="note">
+    <rect x="40" y="1026" width="720" height="80" rx="12" fill="#fff5e4" stroke="#d9ac63"/>
+    <text x="60" y="1056" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示：main 是宿主环境 C 程序的入口；调用 exit </text>
+    <text x="60" y="1084" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">等也可终止程序，并非一定执行到 main 的末尾。</text>
+  </g>
+</svg>

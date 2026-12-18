@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>高等数学思维导图 · 辽宁专升本</title>
+  <meta name="description" content="思维导图">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="辽宁专升本">
+  <meta property="og:title" content="高等数学思维导图 · 辽宁专升本">
+  <meta property="og:description" content="思维导图">
+  <meta property="og:url" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/gs/mindmap.html">
+  <meta property="og:image" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/assets/og/cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/site-unify.css">
+  
+<link rel="stylesheet" href="../assets/css/gs-hub.css">
+
+<style>
+  .map-switch{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    width:fit-content;
+    max-width:100%;
+    margin-bottom:14px;
+    padding:4px;
+    border:1px solid var(--sg-line);
+    border-radius:12px;
+    background:var(--sg-surface);
+    -webkit-backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+    backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+  }
+  .map-switch .btn{
+    min-height:36px;
+    padding-inline:13px;
+    font-weight:560;
+  }
+  .map-switch .btn[aria-selected="true"]{
+    color:var(--sg-accent);
+    border-color:var(--sg-accent-line);
+    background:var(--sg-accent-soft);
+  }
+  .map-panel[hidden],.map-actions[hidden],.mind-tree[hidden]{display:none!important}
+  .map-board{
+    overflow:hidden;
+    border:1px solid var(--sg-line);
+    border-radius:var(--sg-radius-panel);
+    background:var(--sg-surface);
+    box-shadow:var(--sg-shadow-card);
+    -webkit-backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+    backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+  }
+  .map-toolbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap;
+    padding:12px 14px;
+    border-bottom:1px solid var(--sg-line);
+  }
+  .map-subtabs,.map-actions{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    flex-wrap:wrap;
+  }
+  .map-subtabs .btn[aria-selected="true"]{
+    color:var(--sg-accent);
+    background:var(--sg-accent-soft);
+  }
+  .tree-stage{
+    min-height:430px;
+    padding:22px;
+    overflow:auto;
+    background-color:var(--sg-bg-top);
+    background-image:radial-gradient(var(--sg-line-strong) .7px,transparent .7px);
+    background-size:20px 20px;
+  }
+  .tree-wrap{
+    width:min(100%,920px);
+    margin-inline:auto;
+  }
+  .mind-tree,
+  .mind-tree ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .mind-tree{
+    display:grid;
+    gap:12px;
+  }
+  .mind-tree>li>details>summary.tree-node{margin-inline:auto}
+  .mind-tree>li>details>ul,
+  .mind-tree>li>a.tree-node+ul{
+    display:grid;
+    margin:18px 0 0;
+    padding-left:0;
+    gap:14px;
+  }
+  #tree-function>li>details>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #tree-limit>li>details>ul{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #tree-fortyfive>li>details>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mind-tree>li>details>ul::before,
+  .mind-tree>li>details>ul>li::before,
+  .mind-tree>li>a.tree-node+ul::before,
+  .mind-tree>li>a.tree-node+ul>li::before{display:none}
+  .mind-tree>li>details>ul>li>details>summary.tree-node,
+  .mind-tree>li>details>ul>li>.tree-node,
+  .mind-tree>li>a.tree-node+ul>li>.tree-node{
+    width:100%;
+    font-weight:580;
+  }
+  .mind-tree ul{
+    position:relative;
+    margin:9px 0 0 16px;
+    padding-left:20px;
+    display:grid;
+    gap:8px;
+  }
+  .mind-tree ul::before{
+    content:"";
+    position:absolute;
+    left:6px;
+    top:0;
+    bottom:13px;
+    width:1px;
+    background:var(--sg-line-strong);
+  }
+  .mind-tree li{
+    position:relative;
+    min-width:0;
+  }
+  .mind-tree ul>li::before{
+    content:"";
+    position:absolute;
+    left:-14px;
+    top:20px;
+    width:14px;
+    height:1px;
+    background:var(--sg-line-strong);
+  }
+  .tree-node{
+    position:relative;
+    display:flex;
+    align-items:center;
+    width:fit-content;
+    max-width:min(100%,760px);
+    min-height:40px;
+    padding:9px 12px;
+    border:1px solid var(--sg-line);
+    border-radius:10px;
+    background:var(--sg-surface-strong);
+    color:var(--sg-ink);
+    font-size:14px;
+    line-height:1.55;
+    box-shadow:var(--sg-shadow-xs);
+    overflow-wrap:anywhere;
+  }
+  summary.tree-node{
+    cursor:pointer;
+    list-style:none;
+  }
+  summary.tree-node::-webkit-details-marker{display:none}
+  summary.tree-node::after{
+    content:"+";
+    flex:none;
+    margin-left:10px;
+    color:var(--sg-ink-faint);
+    font-size:15px;
+    line-height:1;
+  }
+  details[open]>summary.tree-node::after{content:"−"}
+  .mind-tree>li>.tree-node,
+  .mind-tree>li>details>.tree-node{
+    min-height:46px;
+    padding:10px 14px;
+    border-color:var(--sg-accent-line);
+    background:var(--sg-accent-soft);
+    color:var(--sg-accent);
+    font-size:17px;
+    font-weight:600;
+  }
+  .mind-tree ul ul>.tree-node,
+  .mind-tree ul ul>details>.tree-node{font-size:13.5px}
+  .map-image{
+    margin-top:16px;
+    overflow:hidden;
+  }
+  .map-image .media-frame{
+    aspect-ratio:auto;
+    min-height:180px;
+    background:var(--sg-surface-soft);
+  }
+  .map-image .media-frame img{
+    width:100%;
+    max-height:760px;
+    object-fit:contain;
+  }
+  .map-image .content-card__footer{
+    margin:0;
+    padding:12px 14px;
+    border-top:1px solid var(--sg-line);
+  }
+  .static-map-title{
+    margin:0;
+    padding:14px 16px;
+    border-bottom:1px solid var(--sg-line);
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:-.01em;
+  }
+  @media(max-width:900px){
+    #tree-limit>li>details>ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  @media(max-width:767px){
+    #tree-function>li>details>ul,
+    #tree-limit>li>details>ul,
+    #tree-fortyfive>li>details>ul{grid-template-columns:minmax(0,1fr)}
+    .tree-stage{min-height:360px;padding:16px 12px}
+    .mind-tree ul{margin-left:9px;padding-left:18px}
+    .mind-tree>li>details>ul{margin-left:0;padding-left:0}
+    .tree-node{font-size:13px}
+    .mind-tree>li>.tree-node,
+    .mind-tree>li>details>.tree-node{font-size:15px}
+  }
+  @media(max-width:430px){
+    .map-switch{width:100%}
+    .map-switch .btn{flex:1}
+    .map-toolbar{align-items:flex-start}
+    .map-subtabs,.map-actions{width:100%}
+    .map-subtabs .btn{flex:1}
+    .map-actions .btn{flex:1}
+    .tree-stage{min-height:330px}
+  }
+</style>
+
+<link rel="manifest" href="../manifest.webmanifest"><script src="../assets/js/sw-register.js" defer></script>
+<link rel="stylesheet" href="../assets/css/site-shell.css"><script src="../assets/js/site-shell.js"></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/gs/mindmap.html">
+  <meta name="zsb-module" content="math">
+  <meta name="zsb-status" content="staging">
+</head>
+<body>
+<div class="site-shell">
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="../index.html">
+      <span class="site-brand__mark" aria-hidden="true">升</span>
+      <span class="site-brand__name">辽宁专升本</span>
+    <span class="sr-only">首页</span></a>
+    <nav class="site-nav" aria-label="高等数学导航">
+      <a class="site-nav__link" href="../index.html">首页</a>
+      <a class="site-nav__link" href="../search.html" data-pagefind-ignore><span class="site-nav__label">搜索</span></a>
+      <a class="site-nav__link" href="index.html"><span class="site-nav__icon" aria-hidden="true">∫</span><span class="site-nav__label">高等数学</span></a>
+      <a class="site-nav__link" href="practice.html">题库</a>
+      <a class="site-nav__link is-active" aria-current="page" href="mindmap.html">导图</a>
+    </nav>
+  </div>
+</header>
+
+<main class="site-main">
+  <div class="site-container">
+    <section class="page-hero page-hero--compact">
+      <h1 class="page-title">数学思维导图</h1>
+      <a class="v9-sub-link" href="practice.html">数学题库</a>
+    </section>
+
+    <div class="map-switch" role="tablist" aria-label="章节导图">
+      <button class="btn" type="button" role="tab" aria-selected="true" data-chapter-tab="panel-first">第一章</button>
+      <button class="btn" type="button" role="tab" aria-selected="false" data-chapter-tab="panel-fortyfive">第四、五章</button>
+    </div>
+
+    <section class="map-panel" id="panel-first" data-chapter-panel>
+      <div class="map-board">
+        <div class="map-toolbar">
+          <div class="map-subtabs" role="tablist" aria-label="第一章导图">
+            <button class="btn btn--sm" type="button" role="tab" aria-selected="true" data-first-tab="tree-function">函数</button>
+            <button class="btn btn--sm" type="button" role="tab" aria-selected="false" data-first-tab="tree-limit">极限</button>
+          </div>
+          <div class="map-actions" data-first-actions="tree-function" data-pagefind-ignore>
+            <button class="btn btn--sm btn--secondary" type="button" data-expand-target="tree-function" data-expand="true" data-pagefind-ignore>全部展开</button>
+            <button class="btn btn--sm btn--ghost" type="button" data-expand-target="tree-function" data-expand="false" data-pagefind-ignore>全部折叠</button>
+          </div>
+          <div class="map-actions" data-first-actions="tree-limit" hidden data-pagefind-ignore>
+            <button class="btn btn--sm btn--secondary" type="button" data-expand-target="tree-limit" data-expand="true" data-pagefind-ignore>全部展开</button>
+            <button class="btn btn--sm btn--ghost" type="button" data-expand-target="tree-limit" data-expand="false" data-pagefind-ignore>全部折叠</button>
+          </div>
+        </div>
+        <div class="tree-stage">
+          <div class="tree-wrap">
+            <ul class="mind-tree" id="tree-function" data-first-tree></ul>
+            <ul class="mind-tree" id="tree-limit" data-first-tree hidden></ul>
+          </div>
+        </div>
+      </div>
+
+      <article class="content-card map-image">
+        <a class="media-frame media-frame--contain" href="gs1/mindmap.jpg" target="_blank" rel="noopener">
+          <img src="gs1/mindmap.jpg" alt="第一章思维导图">
+        </a>
+        <div class="content-card__footer">
+          <a class="btn btn--sm btn--secondary" href="gs1/mindmap.jpg" target="_blank" rel="noopener" data-pagefind-ignore>查看原图</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="map-panel" id="panel-fortyfive" data-chapter-panel hidden>
+      <div class="map-board">
+        <div class="map-toolbar">
+          <div></div>
+          <div class="map-actions" data-pagefind-ignore>
+            <button class="btn btn--sm btn--secondary" type="button" data-expand-target="tree-fortyfive" data-expand="true" data-pagefind-ignore>全部展开</button>
+            <button class="btn btn--sm btn--ghost" type="button" data-expand-target="tree-fortyfive" data-expand="false" data-pagefind-ignore>全部折叠</button>
+          </div>
+        </div>
+        <div class="tree-stage">
+          <div class="tree-wrap">
+            <ul class="mind-tree" id="tree-fortyfive"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span>高等数学</span>
+    <nav class="site-footer__links" aria-label="页脚导航">
+      <a href="index.html">目录</a>
+      <a href="practice.html">题库</a>
+      <a href="mindmap.html">导图</a>
+    </nav>
+  </div>
+</footer>
+
+</div>
+
+<script>
+const trees = {
+  function: {"label": "函数", "children": [{"label": "定义", "href": "gs1.html#point-1", "children": [{"label": "定义域 ★★★", "href": "gs1.html#point-1", "children": [{"label": "判断两函数是否相同 P32第9题", "href": "gs1.html#point-1"}]}, {"label": "对应法则 表达式", "href": "gs1.html#point-1"}]}, {"label": "图像", "children": [{"label": "基本初等函数 反对幂指三"}, {"label": "常函数"}]}, {"label": "形式", "children": [{"label": "初等函数 一个式子"}, {"label": "分段函数 多个式子"}]}, {"label": "性质", "href": "gs1.html#point-2", "children": [{"label": "单调性", "children": [{"label": "看图像"}, {"label": "求导 第二章 f'≥0增 f'≤0减"}]}, {"label": "奇偶性 P2", "href": "gs1.html#point-2", "children": [{"label": "图像 性质 定义", "href": "gs1.html#point-2"}]}, {"label": "周期性", "href": "gs1.html#point-2"}, {"label": "有界性", "href": "gs1.html#point-2"}]}]},
+  limit: {"label": "极限", "children": [{"label": "数列极限 函数极限", "children": [{"label": "未定式 0/0 ∞/∞ ∞-∞ 0·∞ 1^∞ ∞^0 0^0", "href": "gs1.html#point-4"}, {"label": "抓大头 x→∞ 看分子分母最高次 ★", "href": "gs1.html#point-4"}, {"label": "代入 不是未定式直接得数", "href": "gs1.html#point-4"}, {"label": "化简 有理化 公式 通分 约分 0/0", "href": "gs1.html#point-4"}, {"label": "等价替换 0/0 0·∞", "href": "gs1.html#point-6"}, {"label": "重要极限 1^∞ ★★★", "href": "gs1.html#point-7"}, {"label": "洛必达 第二章"}]}, {"label": "无穷大与无穷小 P4", "href": "gs1.html#point-5", "children": [{"label": "定义", "href": "gs1.html#point-5"}, {"label": "无穷小比较", "href": "gs1.html#point-6", "children": [{"label": "高阶", "href": "gs1.html#point-6"}, {"label": "低阶", "href": "gs1.html#point-6"}, {"label": "同阶非等价", "href": "gs1.html#point-6"}, {"label": "等价 等价替换公式 ★★★", "href": "gs1.html#point-6"}]}]}, {"label": "函数的渐近线 ★", "href": "gs1.html#point-8", "children": [{"label": "水平渐近线 x→∞时 lim f(x)=数", "href": "gs1.html#point-8"}, {"label": "垂直渐近线 铅直 x→x0时 lim f(x)=∞", "href": "gs1.html#point-8"}]}]},
+  fortyfive: {"label": "第四五章", "children": [{"label": "向量与空间解析几何", "children": [{"label": "三十六 基本概念计算关系", "href": "gs45.html#point-36", "children": [{"label": "坐标与模", "href": "gs45.html#point-36"}, {"label": "方向余弦", "href": "gs45.html#point-36"}, {"label": "点积叉积", "href": "gs45.html#point-36"}]}, {"label": "三十七 平面方程", "href": "gs45.html#point-37", "children": [{"label": "点法式与十种特例", "href": "gs45.html#point-37"}, {"label": "两平面关系", "href": "gs45.html#point-37"}]}, {"label": "三十八 直线方程", "href": "gs45.html#point-38", "children": [{"label": "参数式与点向式", "href": "gs45.html#point-38"}, {"label": "两直线与线面关系", "href": "gs45.html#point-38"}]}]}, {"label": "多元函数微积分", "children": [{"label": "三十九 定义域", "href": "gs45.html#point-39"}, {"label": "四十 一阶偏导", "href": "gs45.html#point-40"}, {"label": "四十一 高阶偏导", "href": "gs45.html#point-41"}, {"label": "四十二 全微分", "href": "gs45.html#point-42", "children": [{"label": "连续可微偏导关系", "href": "gs45.html#point-42"}]}, {"label": "四十三 极值", "href": "gs45.html#point-43", "children": [{"label": "驻点与二阶判别", "href": "gs45.html#point-43"}]}, {"label": "四十四 最值应用", "href": "gs45.html#point-44", "children": [{"label": "边界与条件极值", "href": "gs45.html#point-44"}]}, {"label": "四十五 复合函数偏导", "href": "gs45.html#point-45", "children": [{"label": "连线相乘分线相加", "href": "gs45.html#point-45"}]}, {"label": "四十六 积分性质", "href": "gs45.html#point-46", "children": [{"label": "性质一至八", "href": "gs45.html#point-46"}, {"label": "对称估值中值", "href": "gs45.html#point-46"}]}, {"label": "四十七 直角坐标积分", "href": "gs45.html#point-47", "children": [{"label": "X型先y后x", "href": "gs45.html#point-47"}]}]}]}
+};
+
+function nodeLabel(node) {
+  if (node.href) {
+    const a = document.createElement('a');
+    a.className = 'tree-node';
+    a.href = node.href;
+    a.textContent = node.label;
+    return a;
+  }
+  const span = document.createElement('span');
+  span.className = 'tree-node';
+  span.textContent = node.label;
+  return span;
+}
+
+function buildTree(node) {
+  const li = document.createElement('li');
+  const kids = node.children && node.children.length;
+  if (kids && !node.href) {
+    const details = document.createElement('details');
+    details.open = true;
+    const summary = document.createElement('summary');
+    summary.className = 'tree-node';
+    summary.textContent = node.label;
+    details.appendChild(summary);
+    const ul = document.createElement('ul');
+    node.children.forEach(child => ul.appendChild(buildTree(child)));
+    details.appendChild(ul);
+    li.appendChild(details);
+  } else if (kids) {
+    li.appendChild(nodeLabel(node));
+    const ul = document.createElement('ul');
+    node.children.forEach(child => ul.appendChild(buildTree(child)));
+    li.appendChild(ul);
+  } else {
+    li.appendChild(nodeLabel(node));
+  }
+  return li;
+}
+
+function mountTree(targetId, tree) {
+  const root = document.getElementById(targetId);
+  root.textContent = '';
+  root.appendChild(buildTree(tree));
+}
+
+mountTree('tree-function', trees.function);
+mountTree('tree-limit', trees.limit);
+mountTree('tree-fortyfive', trees.fortyfive);
+
+function setExpanded(scope, open) {
+  scope.querySelectorAll('details').forEach(d => d.open = open);
+}
+
+document.querySelectorAll('[data-expand-target]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const scope = document.getElementById(btn.dataset.expandTarget);
+    setExpanded(scope, btn.dataset.expand === 'true');
+  });
+});
+
+const chapterTabs = document.querySelectorAll('[data-chapter-tab]');
+const chapterPanels = document.querySelectorAll('[data-chapter-panel]');
+chapterTabs.forEach(btn => btn.addEventListener('click', () => {
+  chapterTabs.forEach(item => item.setAttribute('aria-selected', String(item === btn)));
+  chapterPanels.forEach(panel => panel.hidden = panel.id !== btn.dataset.chapterTab);
+}));
+
+const firstTabs = document.querySelectorAll('[data-first-tab]');
+const firstTrees = document.querySelectorAll('[data-first-tree]');
+firstTabs.forEach(btn => btn.addEventListener('click', () => {
+  firstTabs.forEach(item => item.setAttribute('aria-selected', String(item === btn)));
+  firstTrees.forEach(tree => tree.hidden = tree.id !== btn.dataset.firstTab);
+  document.querySelectorAll('[data-first-actions]').forEach(actions => {
+    actions.hidden = actions.dataset.firstActions !== btn.dataset.firstTab;
+  });
+}));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>学习总览 · 辽宁专升本计算机组</title>
+  <meta name="description" content="学习总览：今日到期复习、各科进度、最近 30 天">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="辽宁专升本">
+  <meta property="og:title" content="学习总览 · 辽宁专升本计算机组">
+  <meta property="og:description" content="学习总览：今日到期复习、各科进度、最近 30 天">
+  <meta property="og:url" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/study/overview.html">
+  <meta property="og:image" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/assets/og/cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/site-unify.css">
+<link rel="manifest" href="../manifest.webmanifest"><script src="../assets/js/sw-register.js" defer></script>
+<link rel="stylesheet" href="../assets/css/site-shell.css"><script src="../assets/js/site-shell.js"></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/study/overview.html">
+  <meta name="zsb-module" content="study">
+  <meta name="zsb-status" content="ready">
+</head>
+<body class="shell-page shell-overview">
+  <div class="site-shell">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="../index.html"><span class="site-brand__name">辽宁专升本 · 计算机类学习站</span></a>
+      <nav class="site-nav" aria-label="全站导航"><a class="site-nav__link" href="../index.html">首页</a><a class="site-nav__link" href="../search.html" data-pagefind-ignore>搜索</a></nav>
+    </div>
+  </header>
+  <main class="site-main ov" id="main"><div class="ov-wrap">
+    <header class="ov-head">
+      <h1 class="ov-title">学习记录</h1>
+      <a href="index.html#/settings" class="ov-settings">备份与设置 ›</a>
+    </header>
+    <section class="ov-practice" aria-label="专项进度">
+      <div class="ov-caption"><h2>专项学习</h2><span>本机记录</span></div>
+      <div class="ov-meters" id="ov-counts">
+        <a href="exam.html#/practice" data-exam-record><strong data-count="done">—</strong>已练</a>
+        <a href="exam.html#/report"><strong data-count="passed">—</strong>答对</a>
+        <a href="exam.html#/book"><strong data-count="pending">—</strong>待重练</a>
+      </div>
+      <p role="status" data-slot="notice" hidden></p>
+      <div data-slot="retry" class="v9-list" hidden></div>
+    </section>
+    <div class="ov-top">
+      <section id="due" aria-labelledby="due-title">
+        <div class="ov-caption"><h2 id="due-title">复习安排</h2><a href="#ov-due">全部到期 ›</a></div>
+        <div class="ov-block">
+          <div class="week" role="group" aria-label="本周学习安排"></div>
+          <div data-slot="due" aria-live="polite"><div class="co-rest"><strong>正在读取复习安排</strong><p>本周的讲义自测会显示在这里。</p></div></div>
+        </div>
+      </section>
+      <section class="ov-aside" aria-labelledby="ov-tools">
+        <div class="ov-caption"><h2 id="ov-tools">常用工具</h2></div>
+        <nav class="ov-actions" aria-label="常用工具">
+          <a href="exam.html#/saved" data-glyph="mark">我的收藏</a>
+          <a href="../notes/index.html" data-glyph="folder">课堂资料</a>
+          <a href="graph.html" data-glyph="trail">知识关系</a>
+          <a href="index.html#/settings" data-glyph="tune">设置备份</a>
+        </nav>
+      </section>
+    </div>
+    <div class="ov-caption"><h2>讲义与章节</h2><a href="index.html#/home">学习工具 ›</a></div>
+    <div class="ov-grid">
+      <div class="ov-col">
+        <section class="sh-card" aria-labelledby="ov-continue"><header class="sh-card__head"><h2 class="sh-card__title" id="ov-continue"><span class="sh-ico" data-icon="playCircle" aria-hidden="true"></span><span>继续学习</span></h2></header><div data-slot="continue"><p class="sh-empty-line">还没有学习记录。</p></div></section>
+        <section class="sh-card" aria-labelledby="ov-subjects"><header class="sh-card__head"><h2 class="sh-card__title" id="ov-subjects"><span class="sh-ico" data-icon="layers" aria-hidden="true"></span><span>各科进度</span></h2></header><div data-slot="subjects"></div></section>
+      </div>
+      <div class="ov-col">
+        <section class="sh-card" aria-labelledby="ov-due"><header class="sh-card__head"><h2 class="sh-card__title" id="ov-due"><span class="sh-ico" data-icon="clock" aria-hidden="true"></span><span>今日到期复习</span><small class="sh-card__sub" data-slot="due-count"></small></h2></header><div data-slot="due-list"><p class="sh-empty-line">今天没有到期的复习。</p></div></section>
+        <section class="sh-card" aria-labelledby="ov-weak"><header class="sh-card__head"><h2 class="sh-card__title" id="ov-weak"><span class="sh-ico" data-icon="alert" aria-hidden="true"></span><span>薄弱点</span></h2></header><div data-slot="weak"><p class="sh-empty-line">还没有错题。</p></div></section>
+        <section class="sh-card" aria-labelledby="ov-rhythm"><div class="ov-range v9-menu" role="group" aria-label="作答日期范围" data-slot="range"></div><header class="sh-card__head"><h2 class="sh-card__title" id="ov-rhythm"><span class="sh-ico" data-icon="calendar" aria-hidden="true"></span><span>学习节奏</span></h2></header><div data-slot="rhythm"><p class="sh-empty-line">还没有学习记录。</p></div></section>
+      </div>
+    </div>
+    <details class="ov-mastery">
+      <summary>查看各科掌握情况与每日目标</summary>
+    </details>
+    <nav class="ov-other v9-list" aria-label="更多学习工具">
+      <a href="index.html#/mistakes">讲义错题与复习</a>
+      <a href="index.html#/practice">章节练习</a>
+      <a href="lab.html">在线代码实操</a>
+      <a href="../tower/index.html">七层指挥塔</a>
+    </nav>
+  </div></main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1186" viewBox="0 0 690 1186" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:form-submit-buttons" data-source="notes/web-review.html#form-submit-buttons">
+<title id="svg-title">14 提交按钮、重置按钮与普通交互按钮 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 981" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 853 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 981 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 725" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 243 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 371 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 499 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 612 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 725 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1038 V 1109" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1109 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">14 提交按钮、重置按钮与普通交互按钮</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">掌握按钮三种常见类型，并理解表单提交的数据流及安</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">全边界。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">button的type=submit表示提交相关表单，t</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">ype=reset表示按表单重置规则恢复控件状态，t</text>
+<text x="138" y="279" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">ype=button表示普通按钮。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="314" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">在关联表单的常见情形下，未明确指定type的butt</text>
+<text x="138" y="377" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">on默认具有提交行为；只需要自定义交互时应写明ty</text>
+<text x="138" y="407" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">pe=button。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="442" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="475" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">input的type=submit可以创建提交控件，显示</text>
+<text x="138" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">文字通常由value指定；button元素可以容纳文</text>
+<text x="138" y="535" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">字及其他允许的内容。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="570" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="603" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">GET方式通常把提交数据编码进请求URL，不适合通</text>
+<text x="138" y="633" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">过查询字符串传输密码等敏感信息。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="668" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="701" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">POST方式把表单数据放入请求体，但POST本身不等</text>
+<text x="138" y="731" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">于加密或安全；真实敏感信息传输仍需要HTTPS及服</text>
+<text x="138" y="761" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">务端安全处理。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="796" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="829" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 button没有指定type时，不能想当然认</text>
+<text x="90" y="859" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">为它只是普通点击按钮；同时也不能把reset解释为</text>
+<text x="90" y="889" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">清空所有字段，它通常是恢复表单控件的默认状态。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="924" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="957" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 一个表单中有两个按钮：甲用于执行页面提示，</text>
+<text x="90" y="987" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">不希望提交表单；乙用于把用户输入交给提交目标。它</text>
+<text x="90" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">们应该分别使用什么type？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="1052" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="1085" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">甲使用type=button，乙使用type=submit</text>
+<text x="138" y="1115" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">。甲负责普通交互，不触发默认提交；乙作为提交控件</text>
+<text x="138" y="1145" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">，在满足表单相关条件时触发表单提交。</text>
+</g>
+</svg>

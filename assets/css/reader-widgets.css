@@ -1,0 +1,365 @@
+/* 以第八版已核对的原型为基础，控件只作用在互动区域。 */
+body[data-room] {--text:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI Variable Display","Segoe UI","PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;--serif:"New York",Georgia,"Times New Roman","Noto Serif SC",serif;--mono:"SF Mono","Cascadia Mono",Consolas,monospace;--fg:#15161b;--body:#373943;--secondary:#606471;--muted:#676b76;--off:#8d929d;--rule:#e4e6eb;--rail:#eceef3;--canvas:#f6f7fa;--panel:#fff;--frost:#ffffffb5;--soft:#f2f4f7;--stack:#f8f9fc;--key:#fff;--line:rgba(26,31,58,.055);--shadow:0 1.5px 4px rgba(27,32,52,.025),0 7px 22px rgba(22,29,54,.036),0 0 0 .6px rgba(28,29,43,.035);--glass:inset 0 0 0 1px #ffffffb0,0 1px 3px rgba(30,33,50,.04),0 5px 15px rgba(30,33,50,.055);--key-shadow:0 2px 5px #23244e0d,0 .5px 1.5px #14152f17;--purple:#7842cb;--purpleSoft:#f2ecff;--ocean:#0860d4;--oceanSoft:#e8f2ff;--green:#087754;--greenSoft:#dff6ed;--amber:#a2520a;--amberSoft:#fff2de;--bad:#c43c29;--badSoft:#ffedea;--hot:#e37623;--space:19px;--in:18px;--round:24px;--gap:14px;--head:55px;--bottom:26px;--thin:color-mix(in srgb,var(--accent) 9%,var(--panel));--pale:color-mix(in srgb,var(--accent) 5%,var(--panel));--text-on:#fff;}
+body[data-room=sql] {--accent:#075edb;--rich:#0469f6;--light:#75b5ff;--cover-tone:#b5d9ff;}
+body[data-room=sheet] {--accent:#006a49;--rich:#00845c;--light:#53e4b4;--cover-tone:#9fe9cf;}
+body[data-room=math] {--accent:#6740c8;--rich:#7344e2;--light:#bea2ff;--cover-tone:#d3bdff;}
+body[data-room=eng] {--accent:#bb3927;--rich:#cb432f;--light:#ff9f88;--cover-tone:#ffcaba;}
+body[data-room=code] {--accent:#3250bc;--rich:#335bd6;--light:#a3bcff;--cover-tone:#c2cfff;}
+body[data-room=net] {--accent:#076e86;--rich:#007e97;--light:#72e0f5;--cover-tone:#9be4ef;}
+body[data-room=bits] {--accent:#006680;--rich:#05768d;--light:#83deed;--cover-tone:#b0e0f5;}
+body[data-room=web] {--accent:#b72665;--rich:#cd3475;--light:#ff95bf;--cover-tone:#ffc0de;}
+body[data-room=word],body[data-room=slides] {--accent:#aa4a0a;--rich:#bc5108;--light:#ffb274;--cover-tone:#ffd3a4;}
+body[data-room][data-appearance=dark] {--fg:#f7f7fa;--body:#e4e4ea;--secondary:#bbbdc9;--muted:#adafba;--off:#91939c;--rule:#393942;--rail:#30303a;--canvas:#101114;--panel:#1f2025;--frost:#26272bc9;--soft:#2a2b32;--stack:#27282d;--key:#494b55;--line:#ffffff0c;--shadow:inset 0 0 0 .65px rgba(255,255,255,.075),0 5px 16px #0002;--glass:inset 0 0 0 1px #ffffff17,0 1px 10px #0002;--key-shadow:0 1px 4px #0003;--purple:#c3a0ff;--purpleSoft:#352849;--ocean:#82baff;--oceanSoft:#1d3350;--green:#5bdcb2;--greenSoft:#11392e;--amber:#ffbd71;--amberSoft:#462e17;--bad:#ff998e;--badSoft:#412524;--hot:#ffac66;--accent:var(--light);--thin:color-mix(in srgb,var(--accent) 15%,var(--panel));--pale:color-mix(in srgb,var(--accent) 7%,var(--panel));--text-on:#11141c;}
+
+#work .reader-ui body,#work .reader-ui h1,#work .reader-ui h3,#work .reader-ui h3,#work .reader-ui p,#work .reader-ui ul,#work .reader-ui ol,#work .reader-ui figure,#work .reader-ui figcaption,#work .reader-ui pre,#work .reader-ui blockquote,#work .reader-ui dl,#work .reader-ui dd,#work .reader-ui fieldset {margin:0;padding:0}
+#work .reader-ui button,#work .reader-ui input,#work .reader-ui select,#work .reader-ui a {font:inherit;letter-spacing:inherit;color:inherit;cursor:pointer;appearance:none;-webkit-appearance:none;touch-action:manipulation}
+#work .reader-ui a {display:inline-flex;align-items:center;color:inherit;text-decoration:none}
+#work .reader-ui button,#work .reader-ui input,#work .reader-ui select {margin:0;padding:0;border:0;background:none}
+#work .reader-ui button {display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;transition:transform .19s cubic-bezier(.25,.9,.3,1.1),opacity .18s;line-height:1.25}
+#work .reader-ui button:disabled {opacity:.45;cursor:default}
+#work .reader-ui button:not(:disabled):active {transform:scale(.965);opacity:.78}
+#work .reader-ui :where(button,input,select,a,textarea,[tabindex]):focus-visible {outline:3px solid #2382ff;outline-offset:2px}
+#work .reader-ui svg {display:block;flex-shrink:0}
+#work .reader-ui b,#work .reader-ui strong,#work .reader-ui h1,#work .reader-ui h3,#work .reader-ui h3 {font-weight:660}
+#work .reader-ui h1,#work .reader-ui h3,#work .reader-ui h3 {text-wrap:balance}
+#work .reader-ui p {text-wrap:pretty}
+#work .reader-ui code,#work .reader-ui kbd,#work .reader-ui pre,#work .reader-ui samp,#work .reader-ui .mono {font-family:var(--mono);font-variant-ligatures:none;font-style:normal;letter-spacing:-.025em}
+#work .reader-ui .tool {width:44px;height:44px;border-radius:50%;flex-shrink:0}
+#work .reader-ui input[type=range] {height:44px;width:100%;min-width:58px;background:none;margin:0;accent-color:var(--rich);touch-action:pan-y}
+#work .reader-ui input[type=range]::-webkit-slider-runnable-track {height:6px;border-radius:8px;background:linear-gradient(to right,var(--accent) 0 var(--f),var(--rail) var(--f) 100%)}
+#work .reader-ui input[type=range]::-webkit-slider-thumb {appearance:none;width:30px;height:30px;background:white;margin-top:-12px;border-radius:50%;box-shadow:0 1px 2px #12152a17,0 2px 9px #15192c24,0 0 1px #25293a3b}
+#work .reader-ui input[type=range]::-moz-range-track {height:6px;border-radius:8px;background:linear-gradient(to right,var(--accent) 0 var(--f),var(--rail) var(--f) 100%)}
+#work .reader-ui input[type=range]::-moz-range-thumb {width:30px;height:30px;border:none;border-radius:50%;background:white;box-shadow:0 2px 9px #15192c24}
+#work .reader-ui .ranger {display:flex;align-items:center;gap:15px;color:var(--secondary);font-size:14px;line-height:1.2}
+#work .reader-ui .ranger>span {white-space:nowrap}
+#work .reader-ui .paper {display:flex;flex-direction:column;position:relative;border-radius:var(--round);padding:var(--in);background:var(--panel);box-shadow:var(--shadow)}
+#work .reader-ui .line {display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:26px}
+#work .reader-ui .line h3,#work .reader-ui h3 {font-size:17px;letter-spacing:-.4px;line-height:1.42}
+#work .reader-ui .line h3,#work .reader-ui .eyeline {display:flex;gap:7px;align-items:center}
+#work .reader-ui .line .link {margin-block:-9px}
+#work .reader-ui .line>.tool {margin:-9px -10px -9px 0}
+#work .reader-ui .link,#work .reader-ui .plain {font-size:14px;font-weight:550;color:var(--accent);gap:3px;border-radius:14px}
+#work .reader-ui .link .i {stroke-width:2}
+#work .reader-ui .line .link .i:first-child:not(:only-child) {margin-right:3px}
+#work .reader-ui .tip {display:flex;align-items:flex-start;gap:7px;color:var(--secondary);font-size:14px;line-height:1.52;letter-spacing:-.13px}
+#work .reader-ui .tip .i {margin-top:2px}
+#work .reader-ui .note {line-height:1.55;color:var(--secondary);font-size:14px}
+#work .reader-ui .border {border-top:1px solid var(--rule)}
+#work .reader-ui .lav {color:var(--purple)}
+#work .reader-ui .sea {color:var(--ocean)}
+#work .reader-ui .act {color:var(--accent)}
+#work .reader-ui .green {color:var(--green)}
+#work .reader-ui .bad {color:var(--bad)}
+#work .reader-ui .dim {color:var(--secondary)}
+#work .reader-ui .warm {color:var(--amber)}
+#work .reader-ui .seg {background:var(--soft);border-radius:17px;padding:3px;display:flex;gap:1px;flex:none;align-items:stretch}
+#work .reader-ui .seg>button {flex:1;min-width:44px;position:relative;font-size:14px;font-weight:560;line-height:1.22;white-space:nowrap;border-radius:14px;letter-spacing:-.18px;color:var(--body)}
+#work .reader-ui .seg>button[aria-pressed=true] {color:var(--accent);box-shadow:var(--key-shadow);background:var(--key);font-weight:660}
+#work .reader-ui .seg.codepick>button {font-family:var(--mono);font-size:15px;letter-spacing:-.35px}
+#work .reader-ui .avgCard,#work .reader-ui .codeCard,#work .reader-ui .orderCard,#work .reader-ui .locks {flex-grow:1}
+#work .reader-ui .avgCard {padding-bottom:14px}
+#work .reader-ui .tableBtn {gap:5px}
+#work .reader-ui .chart {--ref:80%;display:flex;flex:1;min-height:154px;position:relative;margin:12px 0 0;font-variant-numeric:tabular-nums}
+#work .reader-ui .scale {width:29px;position:relative;margin:16px 0 30px}
+#work .reader-ui .scale i {position:absolute;transform:translateY(50%);right:9px;font-size:12px;color:var(--muted);font-style:normal;bottom:0}
+#work .reader-ui .scale i:first-child {bottom:var(--ref);color:var(--accent);font-weight:650}
+#work .reader-ui .scale i:nth-child(2) {bottom:calc(var(--ref) * .5)}
+#work .reader-ui .plot {margin:16px 0 30px;flex:1;display:flex;position:relative;border-bottom:1px solid var(--rule)}
+#work .reader-ui .axis,#work .reader-ui .threshold {position:absolute;left:0;right:0;bottom:calc(var(--ref) * .5);border-bottom:1px solid var(--rule)}
+#work .reader-ui .threshold {bottom:var(--ref);border-bottom:1.2px dashed color-mix(in srgb,var(--accent) 65%,transparent)}
+#work .reader-ui .colButton {position:relative;flex:1;align-items:flex-end;isolation:isolate}
+#work .reader-ui .colButton .xlabel {position:absolute;top:calc(100% + 6px);font-size:14px;color:var(--body);font-weight:550}
+#work .reader-ui .pillar {position:relative;display:block;width:54%;max-width:60px;min-width:42px;border-radius:10px 10px 3px 3px;background:linear-gradient(#368bff,#0968ec 85%,#0661de);box-shadow:inset 0 1px 1px #ffffff44}
+#work .reader-ui .pillar b {position:absolute;bottom:calc(100% + 3px);left:0;right:0;line-height:1.12;font:700 19px/1.16 var(--display);color:var(--accent);letter-spacing:-.3px;text-shadow:0 1px 3px var(--panel),1px 0 3px var(--panel),-1px 0 3px var(--panel)}
+#work .reader-ui .pillar.discard {background:repeating-linear-gradient(135deg,transparent 0 4px,var(--panel) 4.3px 5.6px),color-mix(in srgb,var(--secondary) 23%,var(--panel))}
+#work .reader-ui .pillar.discard>b {color:var(--secondary)}
+#work .reader-ui .chartKey {font-size:13px;color:var(--secondary);display:flex;align-items:center;gap:15px;margin:6px 0 0;line-height:20px}
+#work .reader-ui .chartKey span {display:inline-flex;gap:6px;align-items:center}
+#work .reader-ui .chartKey i {width:9px;height:9px;border-radius:3px;background:var(--rich)}
+#work .reader-ui .chartKey span:nth-child(2) i {background:color-mix(in srgb,var(--secondary) 35%,var(--panel))}
+#work .reader-ui .chartKey .op {margin-left:auto;font-weight:600;color:var(--accent)}
+#work .reader-ui .avgCard .mini {font-size:13px;margin-top:6px}
+#work .reader-ui .scoreTable {margin-top:12px;flex:1;min-height:154px;display:flex;flex-direction:column}
+#work .reader-ui .scoreRow {display:grid;grid-template-columns:repeat(5,1fr);text-align:center;align-items:center;flex:1;font-size:15px;border-bottom:1px solid var(--rule)}
+#work .reader-ui .scoreRow:last-child {border:0}
+#work .reader-ui .scoreRow.head {color:var(--secondary);font-size:13px;background:var(--soft);border:0;border-radius:10px}
+#work .reader-ui .removed {color:var(--muted);text-decoration:line-through;text-decoration-color:var(--bad)}
+#work .reader-ui .codeCard {gap:12px}
+#work .reader-ui .sql {font-size:clamp(14px,4cqw,16.4px);color:var(--body);display:flex;flex:1;flex-direction:column;justify-content:center;white-space:nowrap;font-weight:500}
+#work .reader-ui .sql>div {display:flex;align-items:center;gap:13px;padding:3px 10px 3px 0;line-height:1.42;position:relative}
+#work .reader-ui .sql .activeCode {border-radius:9px;background:var(--thin)}
+#work .reader-ui .sql small {display:block;text-align:right;width:24px;flex:none;font-size:13px;font-weight:500;color:var(--muted)}
+#work .reader-ui .sql em {font-style:normal;color:var(--accent);font-weight:650}
+#work .reader-ui .sql b {color:var(--purple);font-weight:610}
+#work .reader-ui .sql i {color:var(--amber);font-style:normal;font-weight:640}
+#work .reader-ui .sqlKeys {display:grid;grid-template-columns:1.7fr 1fr;gap:12px}
+#work .reader-ui .compare>button {font:590 20px/1.15 var(--display)}
+#work .reader-ui .notice {font-size:13.5px;line-height:1.52;background:var(--badSoft);color:var(--bad);padding:10px 12px;border-radius:14px;gap:6px}
+#work .reader-ui .avgCard .notice,#work .reader-ui .locks .notice {margin-top:8px}
+#work .reader-ui .orderCard {padding-top:9px;padding-bottom:5px;gap:7px}
+#work .reader-ui .fxRow {display:flex;align-items:center;gap:13px;min-height:44px}
+#work .reader-ui .fxRow>strong {font-size:16px;color:var(--accent);min-width:43px;border-right:1px solid var(--rule)}
+#work .reader-ui .fxRow>i {font:italic 19px var(--serif);letter-spacing:-1px;color:var(--secondary)}
+#work .reader-ui .fxRow>button {margin-left:auto;margin-right:-9px}
+#work .reader-ui .formula {font-size:18px;white-space:nowrap;font-weight:560}
+#work .reader-ui .formula>span {margin:0 .09em}
+#work .reader-ui .orderSheet {width:100%;border-collapse:separate;border-spacing:0;text-align:center;font-size:16px;table-layout:fixed;margin:auto 0;border-radius:15px;overflow:hidden;box-shadow:0 0 0 1px var(--rule);color:var(--fg)}
+#work .reader-ui .orderSheet :is(th,td) {padding:0;position:relative;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);background:var(--panel);height:47px;font-weight:510}
+#work .reader-ui .orderSheet th {color:var(--secondary);font-weight:550;background:var(--stack);font-size:13px}
+#work .reader-ui .orderSheet th.sel {color:var(--accent);background:var(--thin)}
+#work .reader-ui .orderSheet thead th {height:30px}
+#work .reader-ui .orderSheet tr>*:first-child {width:30px}
+#work .reader-ui .orderSheet tr>*:last-child {border-right:none}
+#work .reader-ui .orderSheet tbody tr:last-child>* {border-bottom:none}
+#work .reader-ui .orderSheet tbody tr:first-child td {font-size:15px}
+#work .reader-ui .orderSheet tbody tr:first-child td:nth-child(2) {font-size:13px;color:var(--secondary)}
+#work .reader-ui .orderSheet .inrange {color:var(--accent);background:var(--pale);font-weight:590;border-color:color-mix(in srgb,var(--accent) 14%,var(--panel))}
+#work .reader-ui .orderSheet .current {background:color-mix(in srgb,var(--accent) 18%,var(--panel));font-weight:730}
+#work .reader-ui .orderSheet .current::after,#work .reader-ui .orderSheet .inrange::before,#work .reader-ui .orderSheet :is(.sourceA,.sourceB)::after {content:"";position:absolute;inset:-1px;pointer-events:none;border:0 solid var(--rich);z-index:1}
+#work .reader-ui .orderSheet .topBound::before {border-top-width:2px}
+#work .reader-ui .orderSheet .botBound::before {border-bottom-width:2px}
+#work .reader-ui .orderSheet .leftBound::before {border-left-width:2px}
+#work .reader-ui .orderSheet .rightBound::before {border-right-width:2px}
+#work .reader-ui .orderSheet .current::after {border-width:2px}
+#work .reader-ui .orderSheet .sourceA {background:var(--oceanSoft);color:var(--ocean);font-weight:630}
+#work .reader-ui .orderSheet .sourceB {background:var(--purpleSoft);color:var(--purple);font-weight:630}
+#work .reader-ui .orderSheet :is(.sourceA,.sourceB)::after {border-color:currentColor;border-width:1.5px;inset:0}
+#work .reader-ui .orderSheet .wrong {color:var(--bad);background:var(--badSoft)}
+#work .reader-ui .orderSheet .dataCell {width:100%;height:100%;position:relative;display:flex;touch-action:manipulation;border-radius:0}
+#work .reader-ui .dataCell.bigNum {font-size:13px}
+#work .reader-ui .knob {position:absolute;right:-7px;bottom:-6px;width:15px;height:15px;border-radius:50%;background:var(--rich);box-shadow:0 0 0 2px var(--panel),0 3px 5px #0002;z-index:4;touch-action:none}
+#work .reader-ui .knob::before {content:"";position:absolute;inset:-12px}
+#work .reader-ui .rangeHelp {display:flex;align-items:center;justify-content:space-between;color:var(--secondary);font-size:13.5px;min-height:44px}
+#work .reader-ui .rangeHelp span {display:inline-flex;align-items:center;gap:6px;font-weight:550}
+#work .reader-ui .rangeHelp .link {font-size:13.5px}
+#work .reader-ui .locks {gap:13px;padding-bottom:14px}
+#work .reader-ui .lockKeys {display:flex;gap:12px}
+#work .reader-ui .lockBtn {flex:1;padding:11px 10px 10px;flex-direction:column;gap:5px;border-radius:17px;background:var(--soft);color:var(--secondary);box-shadow:inset 0 0 0 1px var(--line)}
+#work .reader-ui .lockBtn span {display:flex;align-items:center;gap:5px;font-size:14px;font-weight:550}
+#work .reader-ui .lockBtn code {font-size:20px;font-weight:660;line-height:1.15}
+#work .reader-ui .lockBtn.isLocked.ocean {background:var(--oceanSoft);color:var(--ocean)}
+#work .reader-ui .lockBtn.isLocked.grape {background:var(--purpleSoft);color:var(--purple)}
+#work .reader-ui .lockBtn.isLocked {box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 28%,transparent)}
+#work .reader-ui .liveEq {display:flex;align-items:center;justify-content:space-between;gap:8px;color:var(--secondary);font-size:14px;min-height:34px}
+#work .reader-ui .liveEq strong {font-size:18px;color:var(--fg);font-weight:525}
+#work .reader-ui .liveEq i {font-style:normal;margin:0 3px;color:var(--muted)}
+#work .reader-ui .liveEq strong b:last-of-type {color:var(--accent);font-size:23px}
+@container(max-width:350px){
+#work .reader-ui .sqlKeys {gap:7px}
+#work .reader-ui .sqlKeys .codepick button {font-size:13px}
+#work .reader-ui .sql>div {gap:8px}
+#work .reader-ui .chartKey {gap:9px;font-size:12.5px}
+#work .reader-ui .rangeHelp .link {font-size:13px}
+#work .reader-ui .orderSheet .dataCell.bigNum {font-size:12px}}
+#work .reader-ui .badge {font-size:13px;font-weight:585;color:var(--accent);background:var(--thin);padding:5px 11px;border-radius:14px}
+#work .reader-ui .tableLite {border-collapse:separate;border-spacing:0;text-align:center;line-height:1.35;font-size:15px;width:100%;border-radius:13px;overflow:hidden}
+#work .reader-ui .tableLite td,#work .reader-ui .tableLite th {height:38px;padding:3px 4px}
+#work .reader-ui .tableLite th {background:var(--soft);color:var(--secondary);font-size:13px;font-weight:540}
+#work .reader-ui .tableLite tr:not(:last-child) td {border-bottom:1px solid var(--rule)}
+#work .reader-ui .tableLite tbody td:first-child {font-weight:610}
+#work .reader-ui :is(.missTable,.copyBox,.copyLocks,.pivotTable,.pivotKeys,.docView,.docControls,.passCard,.deckView,.effectPanel) {flex-grow:1;gap:13px;justify-content:space-between}
+#work .reader-ui .recordBand,#work .reader-ui .shelves,#work .reader-ui .deltaLine,#work .reader-ui .deltaLine span,#work .reader-ui .sequence,#work .reader-ui .sequence span {display:flex;align-items:center;gap:9px}
+#work .reader-ui .recordBand {font-size:14px;min-height:30px;color:var(--secondary)}
+#work .reader-ui .recordBand code {border-radius:7px;background:var(--soft);padding:3px 9px;font-weight:570}
+#work .reader-ui .recordBand>b {color:var(--accent);margin-left:auto}
+#work .reader-ui .transforms {display:flex;flex-direction:column;margin:2px 0;gap:6px}
+#work .reader-ui .transforms>div {display:flex;align-items:center;gap:18px}
+#work .reader-ui .transforms>div:not(.movePath) {padding:15px 18px;background:var(--soft);border-radius:16px;font-size:16px}
+#work .reader-ui .transforms>div:last-child {background:var(--thin)}
+#work .reader-ui .transforms>div>strong {color:var(--accent);font-size:18px;padding-right:18px;border-right:1px solid color-mix(in srgb,var(--secondary) 20%,transparent)}
+#work .reader-ui .transforms code {font-size:20px}
+#work .reader-ui .movePath {height:36px;color:var(--secondary);font-size:14px;padding-left:23px}
+#work .reader-ui .movePath span {font-size:24px;color:var(--accent);width:43px}
+#work .reader-ui .copyLocks {gap:8px}
+#work .reader-ui .optionSwitch {justify-content:flex-start;font-size:16px;min-height:52px;gap:13px;font-weight:540}
+#work .reader-ui .optionSwitch>i:first-child {font:610 17px/32px var(--mono);background:var(--oceanSoft);width:32px;height:32px;border-radius:10px}
+#work .reader-ui .optionSwitch>i.lav:first-child {background:var(--purpleSoft)}
+#work .reader-ui .switcher {width:50px;height:30px;border-radius:20px;margin-left:auto;background:var(--rail);box-shadow:inset 0 0 1px #0002;position:relative}
+#work .reader-ui .switcher::after {content:"";position:absolute;top:2px;left:2px;width:26px;height:26px;background:white;border-radius:50%;box-shadow:0 2px 4px #0002}
+#work .reader-ui [aria-checked=true] .switcher {background:#1aba64}
+#work .reader-ui [aria-checked=true] .switcher::after {transform:translateX(20px)}
+#work .reader-ui .pivotRows {display:flex;flex-direction:column;gap:21px;padding:12px 0}
+#work .reader-ui .pivotRows>div {display:grid;align-items:center;grid-template-columns:40px 1fr 34px;gap:9px}
+#work .reader-ui .pivotRows>div strong {font-weight:535}
+#work .reader-ui .pivotRows b {font-size:20px;text-align:right;color:var(--accent)}
+#work .reader-ui .pivotBar {display:flex;height:24px;overflow:hidden;border-radius:8px;background:var(--soft)}
+#work .reader-ui .pivotBar>span {background:linear-gradient(100deg,#007f5e,#2cc599);border-radius:8px}
+#work .reader-ui .deltaLine {justify-content:space-between;color:var(--secondary);font-size:14px;border-top:1px solid var(--rule);padding-top:9px;min-height:43px;margin-bottom:-6px}
+#work .reader-ui .shelves {gap:12px}
+#work .reader-ui .shelves>span {flex:1;display:flex;align-items:center;gap:13px;border:1px solid var(--rule);border-radius:17px;color:var(--secondary);font-size:14px;padding:12px 14px}
+#work .reader-ui .shelves b {font-size:16px;color:var(--fg)}
+#work .reader-ui .docView,#work .reader-ui .docControls {gap:11px}
+#work .reader-ui .docFlow {display:flex;align-items:center;justify-content:space-evenly;margin:2px -4px 3px}
+#work .reader-ui .docFlow>div {display:flex;flex-direction:column;gap:3px;align-items:center;width:32%}
+#work .reader-ui .docFlow .pageWell {width:100%;height:109px;display:flex;align-items:center;justify-content:center;position:relative}
+#work .reader-ui .miniPage {background:#fff;width:68%;aspect-ratio:.709;box-shadow:0 3px 9px #261d100f,0 1px 2px #181d2221,inset 0 0 0 .7px #18232d1a;position:relative;display:flex;flex-direction:column;gap:4px;padding:10% 8%;border-radius:4px;color:#423731}
+#work .reader-ui .miniPage.horizontal {width:96%;aspect-ratio:1.414;padding:7.5% 8%}
+#work .reader-ui .miniPage.isTarget {box-shadow:0 3px 9px #261d1014,0 0 0 1.6px #e57200}
+#work .reader-ui .reportTitle {font-size:8px;font-weight:765}
+#work .reader-ui .miniPage i {background:#d4d4d6;height:2px;flex:0 1 auto;border-radius:2px}
+#work .reader-ui .miniPage i.short {width:64%}
+#work .reader-ui .docSeal {width:16px;height:16px;margin-top:6px;border:2px solid #d4762d;border-radius:50%;box-shadow:inset 0 0 0 2px white;background:#eaac6f}
+#work .reader-ui .docGrid {flex:1;background:repeating-linear-gradient(0deg,#dbbca430 0 6px,#dbbca4 6px 7px),repeating-linear-gradient(90deg,transparent 0 14px,#dbbca4 14px 15px);border:1px solid #dbbca4;border-top:7px solid #e39e63}
+#work .reader-ui .docFlow span {font-size:13px}
+#work .reader-ui .docFlow b {font-size:15px;font-weight:550}
+#work .reader-ui .docOpt {display:flex;gap:12px;align-items:center;font-size:15px;font-weight:540}
+#work .reader-ui .docOpt>span {width:64px}
+#work .reader-ui .docOpt>.seg {flex:1}
+#work .reader-ui .libraryPass,#work .reader-ui .deckSlide {border-radius:17px;position:relative;isolation:isolate;overflow:hidden}
+#work .reader-ui .libraryPass {background:radial-gradient(ellipse at 110% 150%,#ffdaad,#ffc57d 40%,#f48631 66%,#da5519 95%);min-height:164px;padding:19px 21px;color:white;font-size:12px;font-weight:530;letter-spacing:.14em;box-shadow:0 6px 16px #bf682624;display:flex;flex-direction:column;align-items:flex-start}
+#work .reader-ui .libraryPass>em {position:absolute;right:-19%;width:79%;top:11%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(ellipse at center,transparent 0 4px,#fff6 4.4px 5px);transform:rotate(-25deg) scaleX(.78);z-index:-1}
+#work .reader-ui .libraryPass>b {font-size:24px;margin-top:3px;letter-spacing:.05em}
+#work .reader-ui .passEmblem {position:absolute;right:21px;top:19px}
+#work .reader-ui .passName {font-size:18px;font-weight:650;margin:auto 0 4px}
+#work .reader-ui .passId {font-size:13px;letter-spacing:.1em}
+#work .reader-ui .deckSlide {isolation:isolate;width:100%;aspect-ratio:2.02;background:linear-gradient(160deg,#fdf9ec,#f0eada);color:#563b2b}
+#work .reader-ui .mountainIllustration,#work .reader-ui .mountainIllustration>* {position:absolute;display:block}
+#work .reader-ui .mountainIllustration {inset:0;overflow:hidden;z-index:-1}
+#work .reader-ui .mountainIllustration i {width:65px;height:65px;top:17%;right:15%;background:linear-gradient(#ea641d,#ffb034);border-radius:50%;box-shadow:0 0 42px #ffb84854}
+#work .reader-ui .mountainIllustration b,#work .reader-ui .mountainIllustration em {inset:0;background:linear-gradient(115deg,#f7d68b,#ba4e18);clip-path:polygon(0 96%,22% 88%,41% 80%,60% 53%,67% 59%,81% 45%,93% 30%,100% 35%,100% 100%,0 100%)}
+#work .reader-ui .mountainIllustration em {background:linear-gradient(108deg,#f89c50,#88361e);clip-path:polygon(0 96%,30% 86%,45% 92%,71% 61%,80% 68%,97% 48%,100% 50%,100% 100%,0 100%)}
+#work .reader-ui .deckTitle {display:flex;flex-direction:column;align-items:flex-start;position:absolute;left:8%;top:18%;font-size:11px;letter-spacing:.1em;gap:4px}
+#work .reader-ui .deckTitle>strong {font:700 clamp(19px,6.7cqw,27px)/1.55 "Noto Serif SC",serif}
+#work .reader-ui .deckTitle>small {font-size:10.5px;letter-spacing:.2em}
+#work .reader-ui .sequence {justify-content:space-between;font-size:14px;padding:0 3px;gap:4px}
+#work .reader-ui .sequence span {gap:6px}
+#work .reader-ui .sequence i {font-style:normal;background:var(--thin);width:26px;text-align:center;line-height:26px;border-radius:50%;color:var(--accent);font-weight:680}
+@container(max-width:359px){
+#work .reader-ui .docOpt {gap:4px}
+#work .reader-ui .docOpt>span {width:54px}
+#work .reader-ui .sequence {font-size:13px}
+#work .reader-ui .transforms code {font-size:17px}
+#work .reader-ui .transforms>div {gap:12px}
+#work .reader-ui .recordBand {gap:5px;font-size:13px}
+#work .reader-ui .shelves>span {padding:10px}
+#work .reader-ui .miniPage i {height:1px}
+#work .reader-ui .miniPage {gap:3px}
+#work .reader-ui .reportTitle {font-size:7px}
+#work .reader-ui .libraryPass {min-height:150px}
+#work .reader-ui .docFlow .pageWell {height:92px}}
+#work .reader-ui .mathCard {padding-bottom:12px;flex-grow:1}
+#work .reader-ui .mathf,#work .reader-ui .mathline,#work .reader-ui .eqSteps {font:22px/1.3 var(--serif);letter-spacing:0}
+#work .reader-ui .mathf {color:var(--accent)}
+#work .reader-ui .plotbox {display:flex;align-items:center;flex:1;position:relative;margin:5px 0 0}
+#work .reader-ui .wave {width:100%;height:auto;display:block;overflow:visible}
+#work .reader-ui .mathCard .ranger {padding-inline:1px}
+#work .reader-ui .eqCard {gap:12px;flex-grow:1;justify-content:space-between}
+#work .reader-ui .integral {display:flex;gap:12px;align-items:center;min-height:62px;padding:4px 1px 10px}
+#work .reader-ui .integral>strong {font:680 40px/1 var(--display);letter-spacing:-1.8px;color:var(--accent);margin-left:auto}
+#work .reader-ui .mathline {display:grid;grid-template-columns:auto auto auto;align-items:center}
+#work .reader-ui .mathline>* {grid-row:1/3}
+#work .reader-ui .mathline .intMark {font-size:39px;line-height:1.1;font-family:"Cambria Math",var(--serif)}
+#work .reader-ui .mathline sup,#work .reader-ui .mathline sub {grid-column:2;grid-row:1;font-size:13px;align-self:flex-start;margin-left:-1px;line-height:1.1;padding-right:4px}
+#work .reader-ui .mathline sub {grid-row:2;align-self:end;margin-left:-6px}
+#work .reader-ui .mathline>span:last-child {grid-column:3}
+#work .reader-ui .eqSteps {color:var(--secondary);font-size:20px;letter-spacing:.2px}
+#work .reader-ui .eqCard .note {color:var(--body);border-top:1px solid var(--rule);padding-top:12px;font-size:14.5px}
+@container(max-width:360px){
+#work .reader-ui .integral {gap:8px}
+#work .reader-ui .mathline {font-size:20px}
+#work .reader-ui .integral>strong {font-size:33px}
+#work .reader-ui .eqSteps {font-size:17px}
+#work .reader-ui .eqCard .note {font-size:14px}}
+#work .reader-ui :is(.joinTopCard,.joinBottom,.pieCard,.sumCode,.memoryCard,.traces,.netCard,.netRange,.layoutCard,.cssBox,.englishCard,.grammar,.binaryCard,.binResult,.tanPlot,.tanOut) {justify-content:space-between;flex-grow:1;gap:12px}
+#work .reader-ui .joinScene {display:flex;flex-direction:column;gap:4px}
+#work .reader-ui .joinTop {display:flex;justify-content:space-between;align-items:center;font-size:13px;line-height:18px;color:var(--secondary);font-weight:550}
+#work .reader-ui .joinTop span,#work .reader-ui .personList,#work .reader-ui .loanList {width:30%;text-align:center}
+#work .reader-ui .wires {height:192px;position:relative;display:flex;justify-content:space-between;isolation:isolate}
+#work .reader-ui .wires>svg {position:absolute;left:30%;right:30%;width:40%;height:100%;overflow:visible;z-index:2;pointer-events:none}
+#work .reader-ui .personList,#work .reader-ui .loanList {display:flex;flex-direction:column;justify-content:space-around}
+#work .reader-ui .personList button,#work .reader-ui .loanList span {background:var(--soft);border-radius:13px;display:grid;place-items:center;font-size:15px;font-weight:580}
+#work .reader-ui .personList [aria-pressed=true] {background:var(--accent);color:var(--text-on);box-shadow:0 3px 11px #006de92c}
+#work .reader-ui .loanList span {height:38px;font-size:14px;font-weight:525}
+#work .reader-ui .loanList .hotLoan {color:var(--accent);background:var(--thin);font-weight:680}
+#work .reader-ui .loanList .nullLoan {border:1px dashed currentColor}
+#work .reader-ui .giant {font:675 32px/1.18 var(--display);letter-spacing:-1px;color:var(--accent)}
+#work .reader-ui .giant small {font:600 14px var(--text);letter-spacing:0}
+#work .reader-ui .pieStage {display:flex;align-items:center;justify-content:space-around;gap:22px;padding:3px 0}
+#work .reader-ui .pie {width:45%;max-width:150px;position:relative}
+#work .reader-ui .pie svg {width:100%}
+#work .reader-ui .pie>div {position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:5px;font-size:14px;color:var(--secondary)}
+#work .reader-ui .pie strong {font-size:35px;color:var(--accent);letter-spacing:-1px}
+#work .reader-ui .costList {flex:1;display:flex;flex-direction:column;gap:4px}
+#work .reader-ui .costList>div {padding:6px 12px;display:flex;justify-content:space-between;align-items:center;border-radius:11px;font-size:15px;color:var(--secondary)}
+#work .reader-ui .costList .match {background:var(--thin);color:var(--accent);font-weight:580}
+#work .reader-ui .expression {font-size:clamp(13px,3.91cqw,16px);background:var(--stack);text-align:center;padding:16px 0;border-radius:14px}
+#work .reader-ui .memory {display:grid;grid-template-columns:repeat(4,1fr);align-items:stretch;gap:5px;padding:0 0 8px}
+#work .reader-ui .memory button {flex-direction:column;color:var(--secondary);gap:9px}
+#work .reader-ui .memory .ptr {display:flex;flex-direction:column;align-items:center;font:550 14px/1.45 var(--mono);color:var(--accent);visibility:hidden}
+#work .reader-ui .memory button[aria-pressed=true] .ptr {visibility:visible}
+#work .reader-ui .memory button b {padding:17px 5px;background:var(--soft);border-radius:14px;font-size:22px;width:100%}
+#work .reader-ui .memory [aria-pressed=true] b {background:var(--accent);color:var(--text-on);box-shadow:0 2px 12px #1451c729}
+#work .reader-ui .memory [aria-pressed=true] small {color:var(--accent);font-weight:660}
+#work .reader-ui .memory small {font-size:14px}
+#work .reader-ui .traces .sql {flex:none}
+#work .reader-ui .traces .liveEq {border-block:1px solid var(--rule);padding:8px 0}
+#work .reader-ui .ipOctet {display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-top:8px}
+#work .reader-ui .ipOctet>span {display:flex;align-items:center;justify-content:center;font:610 21px/1 var(--mono);padding:19px 0;border-radius:12px}
+#work .reader-ui .netbit {background:var(--thin);color:var(--accent)}
+#work .reader-ui .hostbit {background:var(--purpleSoft);color:var(--purple)}
+#work .reader-ui .bitKey {display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:550}
+#work .reader-ui .addressRange {display:flex;align-items:center;justify-content:space-between;gap:3px;font:540 clamp(13px,3.8cqw,16px) var(--mono);padding:14px 12px;border-radius:14px;color:var(--body);background:var(--thin)}
+#work .reader-ui .addressRange b {color:var(--accent);font-weight:720}
+#work .reader-ui .netStats {display:flex;align-items:center;padding-block:4px}
+#work .reader-ui .netStats>span {display:flex;flex:1;align-items:center;justify-content:center;gap:9px;font-size:14px;color:var(--secondary)}
+#work .reader-ui .netStats span+span {border-left:1px solid var(--rule)}
+#work .reader-ui .netStats b {font-size:19px;color:var(--fg)}
+#work .reader-ui .webPreview {border-radius:16px;background:var(--stack);box-shadow:inset 0 0 0 1px var(--rule);overflow:hidden}
+#work .reader-ui .topDots {display:flex;gap:5px;padding:10px 12px;background:var(--soft);border-bottom:1px solid var(--rule)}
+#work .reader-ui .topDots i {width:7px;height:7px;border-radius:50%;background:#fc735f}
+#work .reader-ui .topDots i:nth-child(2) {background:#ffbf41}
+#work .reader-ui .topDots i:last-child {background:#37c470}
+#work .reader-ui .flexArea {display:flex;align-items:center;padding:11px 16px;gap:3px;height:147px;background-image:radial-gradient(var(--rule) .9px,transparent .9px);background-size:13px 13px}
+#work .reader-ui .flexArea.vert {flex-direction:column}
+#work .reader-ui .flexArea b {display:grid;place-items:center;height:50px;width:55px;border-radius:14px;background:#cb3377;color:white;font-size:19px;box-shadow:0 4px 9px #b6337427,inset 0 1px 1px #fff5}
+#work .reader-ui .flexArea.vert b {height:32px;width:48px;border-radius:9px;font-size:15px}
+#work .reader-ui .flexArea b:nth-child(2) {background:#884bd9}
+#work .reader-ui .flexArea b:last-child {background:#2b6ae4}
+#work .reader-ui .cssBox .sql {font-size:clamp(12px,3.52cqw,15px)}
+#work .reader-ui .cssBox .sql>div {padding-right:0;gap:8px}
+#work .reader-ui .cssBox .sql small {width:17px}
+#work .reader-ui .foreign>button {font-size:16px}
+#work .reader-ui .badge.correct {color:var(--green);background:var(--greenSoft)}
+#work .reader-ui .badge.incorrect {color:var(--bad);background:var(--badSoft)}
+#work .reader-ui .englishCard blockquote {font:normal clamp(25px,7.65cqw,33px)/1.37 var(--serif);letter-spacing:-.03em;margin:0 0 0 2px}
+#work .reader-ui .englishCard blockquote u {text-decoration-color:var(--hot);text-underline-offset:.16em;text-decoration-thickness:2px}
+#work .reader-ui .englishCard blockquote em {font-weight:600}
+#work .reader-ui .grammar .note,#work .reader-ui .sumCode .note,#work .reader-ui .joinBottom .note {color:var(--body);font-size:15px;line-height:1.58}
+#work .reader-ui .bitGrid {display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#work .reader-ui .bitGrid button {background:var(--soft);border-radius:17px;flex-direction:column;height:103px;gap:4px;color:var(--secondary)}
+#work .reader-ui .bitGrid button[aria-pressed=true] {background:var(--accent);color:var(--text-on)}
+#work .reader-ui .bitGrid strong {font-size:27px;line-height:1.14}
+#work .reader-ui .bitGrid small,#work .reader-ui .bitGrid span {font-size:13.5px;line-height:1.2;font-weight:545}
+#work .reader-ui .bitGrid sup {font-size:10px}
+#work .reader-ui .binResult code {font:600 22px/1.22 var(--mono);letter-spacing:.08em}
+#work .reader-ui .binResult sub {font-size:13px}
+#work .reader-ui .weighted {font-size:17px;font-weight:550;color:var(--body)}
+#work .reader-ui .tanGraph {width:100%;max-width:322px;align-self:center}
+#work .reader-ui .tanPlot {gap:4px;padding-bottom:10px}
+#work .reader-ui .tanOut .mathf {font-size:24px;line-height:1.6;border-top:1px solid var(--rule);padding-top:8px}
+@container(max-width:355px){
+#work .reader-ui .shelf {gap:14px 4px}
+#work .reader-ui .shelfBook b {font-size:14px}
+#work .reader-ui .pieStage {gap:10px}
+#work .reader-ui .ipOctet>span {font-size:17px}
+#work .reader-ui .addressRange {font-size:12px;padding-inline:8px}
+#work .reader-ui .englishCard blockquote {font-size:24px}
+#work .reader-ui .netStats>span {gap:5px;font-size:13px}
+#work .reader-ui .cssBox .sql small {width:11px}
+#work .reader-ui .expression {font-size:12.5px}
+}
+#work .reader-ui .orderSheet {overflow:visible;border-radius:11px}
+#work .reader-ui .orderSheet thead th:first-child {border-radius:11px 0 0 0}
+#work .reader-ui .orderSheet thead th:last-child {border-radius:0 11px 0 0}
+#work .reader-ui .orderSheet tbody tr:last-child th {border-radius:0 0 0 11px}
+#work .reader-ui .orderSheet tbody tr:last-child td:last-child:not(.inrange) {border-radius:0 0 11px 0}
+#work .reader-ui .orderSheet .current::after {inset:0}
+#work .reader-ui .orderSheet tbody .rightBound::before {right:0}
+#work .reader-ui .orderSheet tbody .botBound::before {bottom:0}
+#work .reader-ui .mathCard {padding-block:12px 7px}
+#work .reader-ui .mathCard .plotbox {margin:0 auto;width:min(96%,303px)}
+#work .reader-ui .eqCard {padding-block:14px;gap:9px}
+#work .reader-ui .eqCard .note {padding-top:9px}
+#work .reader-ui .chart .pillar b {background:var(--panel);border-radius:6px;display:inline-block;min-width:28px;max-width:max-content;margin:auto}
+#work .reader-ui .orderSheet .firstError {color:var(--bad);box-shadow:inset 0 0 0 2px var(--bad)}
+#work .reader-ui .orderSheet .firstError::before,#work .reader-ui .orderSheet .firstError::after {border-color:var(--bad)}

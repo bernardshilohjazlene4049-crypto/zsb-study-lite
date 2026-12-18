@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="921" viewBox="0 0 800 921" role="img" aria-labelledby="title desc" data-practice-id="36-10">
+<title id="title">36-10 · 练习可视化讲解</title>
+<desc id="desc">与 a=(2,1,2) 反向的单位向量
+反向单位向量 \(-\dfrac{a}{|a|}\)，\(|a|=3\)。**答：\(\left(-\dfrac23,-\dfrac13,-\dfrac23\right)\)**
+\(\left(-\dfrac23,-\dfrac13,-\dfrac23\right)\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="921" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">36-10  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">与 a=(2,1,2) 反向的单位向量</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<line x1="72.00" y1="118.00" x2="337.00" y2="118.00" stroke="#526c80" stroke-width="2" stroke-dasharray="5 4"/>
+<circle cx="182" cy="118" r="4" fill="#233b50" stroke="none" stroke-width="2"/>
+<line x1="182.00" y1="118.00" x2="320.00" y2="118.00" stroke="#235e90" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="296" y="103" font-size="22" fill="#235e90" text-anchor="start" font-weight="400">a</text>
+<line x1="182.00" y1="130.00" x2="100.00" y2="130.00" stroke="#18776e" stroke-width="4" marker-end="url(#arrow)"/>
+<text x="85" y="158" font-size="22" fill="#18776e" text-anchor="start" font-weight="400">−a/|a|</text>
+<text x="80" y="34" font-size="20" fill="#526c80" text-anchor="start" font-weight="400">共线方向示意</text>
+<rect x="365" y="17" width="375" height="52" rx="10" fill="#edf5fa" stroke="#a9c0d0"/>
+<text x="552" y="42" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">a=(2,1,2)</text>
+<rect x="365" y="87" width="375" height="52" rx="10" fill="#edf5fa" stroke="#a9c0d0"/>
+<text x="552" y="112" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">|a|=3</text>
+<rect x="365" y="157" width="375" height="52" rx="10" fill="#edf5fa" stroke="#a9c0d0"/>
+<text x="552" y="182" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">−a/|a|</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">夹角/垂直 → 点积；平行/面积 → 叉积或成比例；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">模与方向余弦先求 |a|。</text>
+<rect x="36" y="669" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">反向单位向量 -(a)/(|a|)，|a|=3。答：(-(2)/(3),-(1)/(3),-(2)/(3))</text>
+<rect x="36" y="786" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="821" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="853" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(-(2)/(3),-(1)/(3),-(2)/(3))</text>
+</g>
+</svg>

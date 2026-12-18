@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="991" viewBox="0 0 800 991" role="img" aria-labelledby="title desc" data-practice-id="47-3">
+<title id="title">47-3 · 练习可视化讲解</title>
+<desc id="desc">∬(x/y)dxdy，D 由 y=1, y=x², x=2 围成
+区域：\(1\le x\le2,\ 1\le y\le x^2\)（由 \(y=1,y=x^2,x=2\) 围成）。
+\(\displaystyle\int_{1}^{2}\!\int_{1}^{x^2}\dfrac{x}{y}\,dy\,dx=2\ln4-\dfrac32=4\ln2-\dfrac32\)。**答：\(4\ln2-\dfrac32\)**
+\(4\ln2-\dfrac32\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="991" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">47-3  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∬(x/y)dxdy，D 由 y=1, y=x², x=2 围成</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 269)">
+<polygon points="230.00,149.00 230.61,149.00 231.22,149.00 231.83,149.00 232.44,149.00 233.05,149.00 233.66,149.00 234.27,149.00 234.88,149.00 235.48,149.00 236.09,149.00 236.70,149.00 237.31,149.00 237.92,149.00 238.53,149.00 239.14,149.00 239.75,149.00 240.36,149.00 240.97,149.00 241.58,149.00 242.19,149.00 242.80,149.00 243.41,149.00 244.02,149.00 244.62,149.00 245.23,149.00 245.84,149.00 246.45,149.00 247.06,149.00 247.67,149.00 248.28,149.00 248.89,149.00 249.50,149.00 250.11,149.00 250.72,149.00 251.33,149.00 251.94,149.00 252.55,149.00 253.16,149.00 253.77,149.00 254.38,149.00 254.98,149.00 255.59,149.00 256.20,149.00 256.81,149.00 257.42,149.00 258.03,149.00 258.64,149.00 259.25,149.00 259.86,149.00 260.47,149.00 261.08,149.00 261.69,149.00 262.30,149.00 262.91,149.00 263.52,149.00 264.12,149.00 264.73,149.00 265.34,149.00 265.95,149.00 266.56,149.00 267.17,149.00 267.78,149.00 268.39,149.00 269.00,149.00 269.00,32.00 268.39,34.43 267.78,36.84 267.17,39.23 266.56,41.60 265.95,43.95 265.34,46.28 264.73,48.60 264.12,50.89 263.52,53.17 262.91,55.42 262.30,57.66 261.69,59.88 261.08,62.08 260.47,64.26 259.86,66.42 259.25,68.56 258.64,70.69 258.03,72.79 257.42,74.88 256.81,76.94 256.20,78.99 255.59,81.02 254.98,83.03 254.38,85.02 253.77,86.99 253.16,88.94 252.55,90.87 251.94,92.79 251.33,94.68 250.72,96.56 250.11,98.41 249.50,100.25 248.89,102.07 248.28,103.87 247.67,105.65 247.06,107.41 246.45,109.15 245.84,110.88 245.23,112.58 244.62,114.27 244.02,115.93 243.41,117.58 242.80,119.21 242.19,120.82 241.58,122.41 240.97,123.98 240.36,125.53 239.75,127.06 239.14,128.58 238.53,130.07 237.92,131.55 237.31,133.00 236.70,134.44 236.09,135.86 235.48,137.26 234.88,138.64 234.27,140.00 233.66,141.34 233.05,142.67 232.44,143.97 231.83,145.26 231.22,146.52 230.61,147.77 230.00,149.00" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="188.00" x2="394.00" y2="188.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="191.00" y1="201.00" x2="191.00" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="194.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="199.0" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="197.0" y="207.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<line x1="249.50" y1="149.00" x2="249.50" y2="100.25" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">y=1；y=x²；x=2</text>
+<text x="565" y="186" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">橙线：内层积分方向</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">画区域定上下限；被积函数含 y² 的三角等难积时优先换序；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先算内层。</text>
+<rect x="36" y="669" width="728" height="173" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">区域：1≤ x≤2, 1≤ y≤ x²（由 y=1,y=x²,x=2 围成）。</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∫₁²∫₁^(x²)(x)/(y) dy dx=2ln 4-(3)/(2)=4ln 2-(3)/(2)。答：</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">4ln 2-(3)/(2)</text>
+<rect x="36" y="856" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="891" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="923" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">4ln 2-(3)/(2)</text>
+</g>
+</svg>

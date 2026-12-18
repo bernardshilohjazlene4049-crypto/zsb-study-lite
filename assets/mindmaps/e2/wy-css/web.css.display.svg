@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="586" viewBox="0 0 560 586" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.css.display" data-source="wy/css/display.html">
+<title id="svg-title">display · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 wy/css/display.html</desc>
+<rect width="100%" height="100%" rx="14" fill="#f6f8fb"/>
+<path d="M 32 78 H 32 V 117 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 144 H 64 V 238 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 32 78 H 32 V 359 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 386 H 64 V 438 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 386 H 64 V 530 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="24" width="512" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.5"/>
+<text x="280" y="51" text-anchor="middle" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">display</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="44" y="90" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="117" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">重点</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="76" y="156" width="460" height="164" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="182" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">display 控制显示类型： block</text>
+<text x="92" y="210" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">独占一行、 inline 同行、 inline-bloc</text>
+<text x="92" y="238" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">k 可设宽高且不强制换行、 none</text>
+<text x="92" y="266" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">不显示且不占位。对比 visibility:hidde</text>
+<text x="92" y="294" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">n 占位隐藏。</text>
+</g>
+<g data-node="3" data-depth="1">
+<rect x="44" y="332" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="359" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">考试提醒</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="76" y="398" width="460" height="80" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="424" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">display:none 不占空间；</text>
+<text x="92" y="452" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">visibility:hidden 占空间。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="76" y="490" width="460" height="80" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="516" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">导航横排常用把 li 设为 inline-block</text>
+<text x="92" y="544" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">或用 flex。</text>
+</g>
+</svg>

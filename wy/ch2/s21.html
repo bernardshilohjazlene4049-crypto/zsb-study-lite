@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2.1 HTML 简介 · 网页设计 · 辽宁专升本</title>
+<meta name="description" content="网页设计 · 2.1 HTML 简介">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site-unify.css">
+<link rel="stylesheet" href="../../assets/css/site-shell.css">
+<script src="../../assets/js/site-shell.js"></script>
+<link rel="stylesheet" href="../../assets/css/wy-points.css">
+<script src="../../assets/js/wy-points.js" defer></script>
+
+<script src="../playground.js" defer></script>
+<link rel="stylesheet" href="../../assets/css/lecture-player.css">
+<script src="../../assets/js/caption-position.js" defer></script>
+<script src="../../assets/js/lecture-player.js" defer></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/wy/ch2/s21.html">
+  <meta name="zsb-module" content="web_design">
+  <meta name="zsb-status" content="ready">
+<link rel="stylesheet" href="../../assets/css/lab-viz.css">
+<script src="../../assets/js/lab-viz.js" defer></script>
+</head>
+<body class="wy-points-page">
+<header class="site-header"><div class="site-header__inner"><a class="site-brand" href="../../index.html">辽宁专升本</a><nav class="site-nav" aria-label="全站导航"><a href="../../search.html" data-pagefind-ignore>搜索</a></nav></div></header>
+<main class="site-main"><div class="site-container">
+<div class="wy-layout" data-chapter="web.ch2">
+<article class="sh-card wy-sheet"><header class="wy-point-head"><span class="wy-point-no">2.1</span><h1>2.1 HTML 简介</h1></header><!--lab:illus--><div class="wy-illus" data-illus="wy.ch2.s21" hidden></div><!--/lab:illus-->
+<section class="wy-entry" id="s21-entry-1"><div class="wy-entry-top"><h2 id="s21-entry-1-h">引言：HTML 全称</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row wy-source-title"><h3>2.1 HTML 简介</h3></div><div class="wy-source-row"><p>HTML（<u class="wy-ul">Hyper Text Markup Language</u>，<u class="wy-ul">超文本标记语言</u>）是一种用来描述网页结构和内容的标记语言。代码由标记（也称为标签，或者元素）和属性构成。</p><span class="wy-hand">超【看不清】　标记　语言</span></div><div class="wy-source-row"><p>HTML 标签就像是包裹着文字、图片或其他元素的“盒子”，它告诉浏览器如何显示内容。标签通常用尖括号 &lt; &gt; 包围，主要分为两种形式：</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><p><strong>HTML</strong> = Hyper Text Markup Language = <strong>超文本标记语言</strong>，用来描述网页的结构和内容。</p><p>HTML 代码由<strong>标记（标签 / 元素）</strong>和<strong>属性</strong>组成。标签像「盒子」包住文字、图片等，告诉浏览器如何显示。标签写在尖括号 <code>&lt; &gt;</code> 里。</p></div><!--gem:s21-entry-1--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>： HTML 就是给网页搭“骨架”的说明书。你写一段普通文字，浏览器不知道它是标题还是正文；你用尖括号 &lt; &gt; 这种“盒子”把它包起来，浏览器就知道“哦，这是标题、这是段落、这是图片”。整个 HTML 代码拆到最底，就是两大件：<strong>标签</strong>（盒子本身）和<strong>属性</strong>（贴在盒子上的参数标签）。 所谓“超文本”，直观上就是超越纯文字的文本，能包含图片、超链接等跳转与多媒体内容。  </li>
+<li><strong>为什么</strong>： 浏览器本身只是一个按规则渲染画面的程序，看不懂人类自然语言的排版意图。必须有一套统一、规范的“标记”语法，把<strong>内容是什么</strong>（HTML 结构层）、<strong>长得好看不好看</strong>（CSS 样式层）、<strong>点它怎么动</strong>（JavaScript 行为层）分开管理。这样浏览器才能准确解析，开发者也方便分工维护。</li>
+</ul><h4>自测要点解答</h4><ol>
+<li><strong>拆解缩写字母</strong>：  <ul>
+<li><strong>H</strong> = Hyper（超）  </li>
+<li><strong>T</strong> = Text（文本）  </li>
+<li><strong>M</strong> = Markup（标记）  </li>
+<li><strong>L</strong> = Language（语言）  </li>
+</ul>
+</li>
+<li><strong>关联核心职责</strong>：HTML 用来描述网页的<strong>结构和内容</strong>，代码由<strong>标记（标签 / 元素）和属性</strong>构成；样式交给 CSS，交互交给 JavaScript。  </li>
+</ol></div><!--/gem:s21-entry-1--><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">1</span><span>HTML 全称与中文名：超文本标记语言</span></li></ol></div></section>
+<section class="wy-entry" id="s21-entry-2"><div class="wy-entry-top"><h2 id="s21-entry-2-h">1、双标签（成对出现）</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>1、<u class="wy-ul">双标签</u>（成对出现）：由一个“开始标签”和一个“结束标签”组成，中间包裹着具体内容。例如段落标签 <code>&lt;p&gt;这是一个段落&lt;/p&gt;</code>，浏览器看到它就知道要把中间的文字当作一个独立的段落来展示。</p></div></div><!--gem:s21-entry-2--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>：  <ul>
+<li><strong>双标签</strong>像有盖有底的收纳箱：有开头 &lt;p&gt;，有结尾 &lt;/p&gt;（多一个斜杠 /），中间装着你要展示的文字或其他标签。  </li>
+<li><strong>单标签</strong>像一枚独立印章：盖下去就生效，里面装不下东西，比如“在这里换行 &lt;br/&gt;”或者“在这里放一张图 &lt;img/&gt;”。  </li>
+</ul>
+</li>
+<li><strong>为什么</strong>： 段落、标题、分区这类元素需要明确“从哪儿开始、到哪儿结束”，否则浏览器不知道后面哪些字还属于这一段，所以必须成对出现；而换行、图片本身不包裹文字内容（图片显示哪张图是由属性指定的），给它配结束标签没有意义，因此设计成单标签（空元素）。 在 HTML5 规范中，单标签末尾的斜杠 / 可以省略，写成 &lt;br&gt;、&lt;img&gt; 和写成 &lt;br/&gt;、&lt;img/&gt; 都能被浏览器正常识别。</li>
+</ul></div><!--/gem:s21-entry-2--></section>
+<section class="wy-entry" id="s21-entry-3"><div class="wy-entry-top"><h2 id="s21-entry-3-h">2. 单标签（自闭合标签）</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>2. <u class="wy-ul">单标签</u>（自闭合标签）：只有一个标签，不需要包裹内容，因为它本身就是一个独立的元素。例如插入图片的标签 <code>&lt;img/&gt;</code> 或换行标签 <code>&lt;br/&gt;</code>。</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><h3>双标签 vs 单标签</h3><div class="tablewrap"><table><thead><tr><th>类型</th><th>说明</th><th>示例</th></tr></thead><tbody><tr><td><strong>双标签</strong></td><td>开始标签 + 结束标签，中间包内容</td><td><code>&lt;p&gt;这是一个段落&lt;/p&gt;</code></td></tr><tr><td><strong>单标签</strong></td><td>只有一个标签，无包裹内容</td><td><code>&lt;img&gt;</code>、<code>&lt;br/&gt;</code></td></tr></tbody></table></div></div><!--gem:s21-entry-3--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><h4>自测要点解答</h4><ol>
+<li><strong>看有没有“结束标签”</strong>：  <ul>
+<li><strong>双标签（成对出现）</strong>：由“开始标签” + “结束标签（带 /）”组成，中间包裹具体内容。  </li>
+<li><strong>单标签（自闭合标签 / 空元素）</strong>：只有一个标签，不需要包裹内容，自身就是一个独立元素。  </li>
+</ul>
+</li>
+<li><strong>两类各举代表</strong>：  <ul>
+<li>双标签例子：段落标签 &lt;p&gt;这是一个段落&lt;/p&gt;（以及结构里的 &lt;html&gt;、&lt;head&gt;、&lt;title&gt;、&lt;body&gt;、&lt;div&gt;）。  </li>
+<li>单标签例子：图片标签 &lt;img/&gt;（或 &lt;img&gt;）、换行标签 &lt;br/&gt;（或 &lt;br&gt;）（以及 &lt;meta&gt;、&lt;input&gt;）。  </li>
+</ul>
+</li>
+<li><strong>结合属性书写位置做判断</strong>：无论双标签还是单标签，属性都写在<strong>开始标签内部</strong>，格式为 属性="属性值"，例如 &lt;img src="photo.jpg" alt="一张风景照" width="300"/&gt;。  </li>
+</ol></div><!--/gem:s21-entry-3--><!--lab:s21-entry-3--><div class="wy-viz wy-paper" data-pagefind-ignore data-lab-block="1"><h3>可视化讲解</h3><figure class="lab" data-lab="htmldemo" data-demo="single"></figure></div><!--/lab-block--><!--/lab:s21-entry-3--><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">2</span><span>双标签 vs 单标签</span></li></ol></div></section>
+<section class="wy-entry" id="s21-entry-4"><div class="wy-entry-top"><h2 id="s21-entry-4-h">HTML 属性</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>HTML 属性是用来补充说明标签的样式或附加功能的。属性总是以“属性=&quot;属性值&quot;”的形式出现（例如 name=&quot;value&quot;），并且写在标签的开始标签内部。举个例子，在图片标签中：</p></div><div class="wy-source-row"><p><code>&lt;img src=&quot;photo.jpg&quot; alt=&quot;一张风景照&quot; width=&quot;300&quot;/&gt;</code>，src，alt，width 都是属性，具体含义后面章节详细介绍。</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><h3>属性</h3><p>给标签提供额外信息或样式，写法：<code>name="value"</code>，写在开始标签内。</p><pre tabindex="0"><code>&lt;img src="photo.jpg" alt="一张风景照" width="300"/&gt;</code></pre><p><code>src</code>、<code>alt</code>、<code>width</code> 都是属性。</p></div><!--gem:s21-entry-4--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>： 标签只决定了“这是什么东西”，属性决定了“这个东西的具体参数”。就像你喊“放一张图片（&lt;img&gt;）”，浏览器会反问：图片文件在哪（src）？图加载不出来显示什么字（alt）？多宽（width）？这些都以 属性名="属性值" 的键值对写在<strong>开始标签</strong>里面。  </li>
+<li><strong>为什么</strong>： 如果每种宽度、每张图片都单独造一个新标签，标签数量会爆炸。把共性抽象成标签、把个性抽离成属性，就能用有限的标签组合出无穷的页面效果。属性必须写在<strong>开始标签</strong>里（不能写在结束标签里），是因为浏览器是从上往下流式解析代码的，遇到开始标签就要立刻知道怎么初始化和渲染这个元素。</li>
+</ul></div><!--/gem:s21-entry-4--></section><section id="extension" class="wy-unit wy-extension"><h2 id="extension-h">延伸</h2><div class="wy-ext-block" id="ext-html-intro"><div class="page-hero page-hero--compact">
+  <h3>HTML 简介</h3>
+
+  <p class="lead">HTML（Hyper Text Markup Language）是<strong>超文本标记语言</strong>，用来描述网页的结构和内容。辽宁专升本网页设计科目，多数题目从「标签含义、属性写法、文档结构」切入。</p>
+</div>
+<h4>它做什么</h4>
+<ul>
+<li>用标签把文字、图片、链接等「框」起来，告诉浏览器这是标题、段落还是列表。</li>
+<li>本身不负责华丽外观（那是 CSS），也不负责复杂交互（那是 JavaScript）。</li>
+</ul>
+<h4>和三层结构的关系</h4>
+<p>回顾第1章：结构层 HTML、样式层 CSS、行为层 JavaScript。学 HTML 时先把骨架写对，再谈美化和交互。</p>
+<h4>最小认识</h4>
+<pre tabindex="0"><code>&lt;p&gt;这是一个段落&lt;/p&gt;</code></pre>
+<p><code>&lt;p&gt;</code> 是开始标签，<code>&lt;/p&gt;</code> 是结束标签，中间是内容。</p>
+<div class="tryit">
+  <div class="tryit-bar"><strong>试一试</strong>
+    <div class="tryit-actions" data-pagefind-ignore>
+      <button type="button" class="btn btn-primary tryit-run" data-pagefind-ignore>运行</button>
+      <button type="button" class="btn btn-secondary tryit-reset" data-pagefind-ignore>重置</button>
+    </div>
+  </div>
+  <div class="tryit-grid">
+    <textarea aria-label="试一试" class="tryit-code" spellcheck="false">&lt;!doctype html&gt;
+&lt;html&gt;
+&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;你好 HTML&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;辽宁专升本 · 网页设计&lt;/h1&gt;
+  &lt;p&gt;我正在学习 HTML。&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+    <iframe class="tryit-preview" sandbox="allow-scripts" title="预览"></iframe>
+  </div>
+</div></div><!--gem:ext-html-attributes--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><h4>实操题解答</h4><ol>
+<li><strong>定位控制文字颜色的属性</strong>：在第一个 &lt;p&gt; 的开始标签中，有 4 个属性：id（唯一标识）、class（样式分类名）、title（鼠标悬停提示）、style（行内样式）。决定颜色的是 style 里的 color:#245444;。  </li>
+<li><strong>修改属性值</strong>：将 color:#245444 改为 color:orange（或十六进制橙色如 #ff8800）。  </li>
+<li><strong>核对英文标点与引号</strong>：确保 style="..." 保持英文双引号，两条样式之间保留英文分号 ;：</li>
+</ol>
+<pre tabindex="0"><code>&lt;p id=&quot;p1&quot; class=&quot;note&quot; title=&quot;悬停看看&quot; style=&quot;color:orange;font-weight:700&quot;&gt;
+  带属性的段落
+&lt;/p&gt;</code></pre></div><!--/gem:ext-html-attributes--><div class="wy-ext-block" id="ext-html-attributes"><div class="page-hero page-hero--compact">
+  <h3>HTML 属性</h3>
+
+  <p class="lead">属性写在<strong>开始标签</strong>里，格式 <code>名字="值"</code>，给元素补充信息。</p>
+</div>
+<ul>
+<li><code>id</code>：页面内唯一标识</li>
+<li><code>class</code>：样式分类名（可重复）</li>
+<li><code>title</code>：鼠标悬停提示</li>
+<li><code>style</code>：行内样式（能用外链 CSS 时少用）</li>
+</ul>
+<div class="tryit">
+  <div class="tryit-bar"><strong>试一试</strong>
+    <div class="tryit-actions" data-pagefind-ignore>
+      <button type="button" class="btn btn-primary tryit-run" data-pagefind-ignore>运行</button>
+      <button type="button" class="btn btn-secondary tryit-reset" data-pagefind-ignore>重置</button>
+    </div>
+  </div>
+  <div class="tryit-grid">
+    <textarea aria-label="试一试" class="tryit-code" spellcheck="false">&lt;p id=&quot;p1&quot; class=&quot;note&quot; title=&quot;悬停看看&quot; style=&quot;color:#245444;font-weight:700&quot;&gt;
+  带属性的段落
+&lt;/p&gt;
+&lt;p&gt;把上面的颜色改成橙色试试。&lt;/p&gt;</textarea>
+    <iframe class="tryit-preview" sandbox="allow-scripts" title="预览"></iframe>
+  </div>
+</div></div><div id="ext-html-elements-lead"><h3>HTML 元素</h3><p class="lead">元素 ≈ 开始标签 + 内容 + 结束标签。没有内容的叫空元素（单标签），如 <code>&lt;br&gt;</code>、<code>&lt;img&gt;</code>。</p></div></section><div id="mindmap" class="wy-unit"><div class="wy-section-head"><h2>思维导图</h2><div class="wy-mm-controls" data-pagefind-ignore><button type="button" class="sh-btn" data-mm-zoom="out" aria-label="缩小思维导图" data-pagefind-ignore>−</button><button type="button" class="sh-btn" data-mm-zoom="in" aria-label="放大思维导图">+</button><button type="button" class="sh-btn" data-mm-zoom="reset" aria-label="重置思维导图" data-pagefind-ignore>重置</button></div></div><div class="wy-mm-frame" tabindex="0" aria-label="思维导图"><div class="wy-mm-space"><ul class="wy-mm-src"><li><span>2.1 HTML 简介</span><ul><li><span>Hyper Text Markup Language，超文本标记语言</span></li><li><span>代码由标记（也称为标签，或者元素）和属性构成</span></li><li><span>双标签（成对出现）</span><ul><li><span>一个“开始标签”和一个“结束标签”</span></li><li><span><code>&lt;p&gt;这是一个段落&lt;/p&gt;</code></span></li></ul></li><li><span>单标签（自闭合标签）</span><ul><li><span>只有一个标签，不需要包裹内容</span></li><li><span><code>&lt;img/&gt;</code></span></li><li><span><code>&lt;br/&gt;</code></span></li></ul></li><li><span>HTML 属性</span><ul><li><span>属性=&quot;属性值&quot;</span></li><li><span>写在标签的开始标签内部</span></li><li><span>src，alt，width 都是属性</span></li></ul></li></ul></li></ul></div></div></div><section id="video" class="wy-unit"><h2 id="video-h">视频</h2><h3>第2章 HTML5 文档结构</h3><div class="card-grid card-grid--2 video-grid"><article class="card vcard content-card video-card"><div class="vthumb"><video controls playsinline preload="none" poster="../posters/ch2.jpg?v=1" src="../videos/ch2.mp4?v=1" aria-label="第2章 HTML5 文档结构 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" src="../videos/ch2.vtt"></video><span class="dur">6:51</span></div><div class="vbody"><span class="vnum">2</span><div><h3>讲解视频：HTML5 文档结构</h3><p>HTML 简介 · 文档结构 · meta · body 属性 · 含字幕</p></div></div></article></div></section><section id="practice" class="wy-unit"><h2 id="practice-h">习题</h2><ul class="wy-practice-links"><li><a href="#s21-entry-1">HTML 全称与中文名：超文本标记语言</a></li><li><a href="#s21-entry-3">双标签 vs 单标签</a></li></ul></section></article>
+</div></div></main>
+<dialog class="wy-photo" aria-labelledby="wy-photo-title" data-pagefind-ignore><header><strong id="wy-photo-title">第2章 · 原图 1</strong><div><button type="button" class="sh-btn" data-photo-zoom aria-pressed="false" data-pagefind-ignore>放大</button><button type="button" class="sh-btn" data-photo-close data-pagefind-ignore>关闭</button></div></header><div class="wy-photo-tabs" aria-label="原图" data-pagefind-ignore><button type="button" class="sh-btn" data-photo-number="1" data-photo="../原图/01M6NNXP4W98VHZ3243W11M55Z.jpg" data-width="3072" data-height="4096">第2章 · 原图 1</button></div><div class="wy-photo-scroll" tabindex="0" data-pagefind-ignore><img alt="第2章 · 原图 1" width="3072" height="4096"></div></dialog>
+<script src="../../assets/js/page-study.js" data-page="wy-s21" data-subject="web_design"></script>
+</body></html>

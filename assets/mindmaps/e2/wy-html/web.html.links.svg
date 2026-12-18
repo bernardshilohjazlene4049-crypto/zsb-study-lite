@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="670" viewBox="0 0 640 670" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.html.links" data-source="wy/html/links.html">
+  <title id="svg-title">HTML 链接 · 思维导图</title>
+  <desc id="svg-desc">节点逐字摘自 wy/html/links.html</desc>
+  <rect width="100%" height="100%" rx="18" fill="#f6f8fb"/>
+  <path d="M 40 74 V 82 H 20 V 283" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 20 117 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 283 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 144 V 152 H 72 V 200" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 200 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 310 V 318 H 72 V 590" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 353 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 423 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 493 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 590 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <g data-node="0" data-depth="0">
+    <rect x="28" y="20" width="584" height="54" rx="12" fill="#173e62" stroke="#173e62" stroke-width="1.5"/>
+    <text x="320" y="55.2" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">HTML 链接</text>
+  </g>
+  <g data-node="1" data-depth="1">
+    <rect x="52" y="90" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="123.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">重点</text>
+  </g>
+  <g data-node="2" data-depth="2">
+    <rect x="94" y="160" width="518" height="80" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="192.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&lt;a href="地址"&gt;文字&lt;/a&gt; 创建超链接。</text>
+    <text x="110" y="220.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">href 是核心属性。</text>
+  </g>
+  <g data-node="3" data-depth="1">
+    <rect x="52" y="256" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="289.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">常用属性</text>
+  </g>
+  <g data-node="4" data-depth="2">
+    <rect x="94" y="326" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="359.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">href ：目标地址（绝对 URL 或相对路径）</text>
+  </g>
+  <g data-node="5" data-depth="2">
+    <rect x="94" y="396" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="429.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">target="_blank" ：新标签页打开</text>
+  </g>
+  <g data-node="6" data-depth="2">
+    <rect x="94" y="466" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="499.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">title ：悬停提示</text>
+  </g>
+  <g data-node="7" data-depth="2">
+    <rect x="94" y="536" width="518" height="108" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="568.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">回顾第1章：未访问 / 正点击 /</text>
+    <text x="110" y="596.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">已访问链接颜色，旧式可用 body 的 link、</text>
+    <text x="110" y="624.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">alink、vlink（现代多用 CSS）。</text>
+  </g>
+</svg>

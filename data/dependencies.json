@@ -1,0 +1,1134 @@
+{
+  "schema_version": 1,
+  "disclaimer": "独立的先修边表，与 data/topics.json 中各知识点的 prereq_ids 保持一致。 strength 为 hard（需先掌握）或 soft（建议先学）。 高数先修边已按核对意见修订；英语专题之间的边仍为草稿，待核对。 组织方式参考了 https://github.com/xiaoyang111222/cn-math-taxonomy 的结构思路，未复制其文本或数据。该项目采用 CC BY-NC 4.0 许可证。",
+  "edges": [
+    {
+      "topicId": "math.function_properties",
+      "prerequisiteId": "math.domain",
+      "strength": "hard",
+      "reason": "函数性质建立在定义域之上。"
+    },
+    {
+      "topicId": "math.sequence_limit",
+      "prerequisiteId": "math.function_properties",
+      "strength": "soft",
+      "reason": "数列极限不依赖函数的奇偶性或周期性，只是学习顺序上常排在函数性质之后。"
+    },
+    {
+      "topicId": "math.function_limit",
+      "prerequisiteId": "math.sequence_limit",
+      "strength": "soft",
+      "reason": "函数极限有独立定义，不必先掌握数列极限，二者可以对照着学。"
+    },
+    {
+      "topicId": "math.infinitesimal",
+      "prerequisiteId": "math.function_limit",
+      "strength": "hard",
+      "reason": "无穷小与无穷大以函数极限为基础。"
+    },
+    {
+      "topicId": "math.equivalent",
+      "prerequisiteId": "math.infinitesimal",
+      "strength": "hard",
+      "reason": "无穷小的比较以无穷小概念为基础。"
+    },
+    {
+      "topicId": "math.equivalent",
+      "prerequisiteId": "math.important_limits",
+      "strength": "soft",
+      "reason": "等价无穷小常用来简化两个重要极限的计算，建议在学过两个重要极限后再作比较。"
+    },
+    {
+      "topicId": "math.important_limits",
+      "prerequisiteId": "math.function_limit",
+      "strength": "hard",
+      "reason": "两个重要极限是函数极限的具体形式，需先掌握函数极限。"
+    },
+    {
+      "topicId": "math.asymptote",
+      "prerequisiteId": "math.infinitesimal",
+      "strength": "hard",
+      "reason": "水平与垂直渐近线由函数趋于无穷或无穷小的性态来判定。"
+    },
+    {
+      "topicId": "math.continuity",
+      "prerequisiteId": "math.function_limit",
+      "strength": "hard",
+      "reason": "连续定义建立在函数极限之上。"
+    },
+    {
+      "topicId": "math.continuity",
+      "prerequisiteId": "math.equivalent",
+      "strength": "soft",
+      "reason": "判断连续时有时会用到等价无穷小，建议对照着学。"
+    },
+    {
+      "topicId": "math.continuity",
+      "prerequisiteId": "math.important_limits",
+      "strength": "soft",
+      "reason": "用两个重要极限判断连续时，可以对照着学。"
+    },
+    {
+      "topicId": "math.discontinuity",
+      "prerequisiteId": "math.infinitesimal",
+      "strength": "soft",
+      "reason": "无穷间断等类型需要用到无穷大的概念，可与间断点分类对照着学。"
+    },
+    {
+      "topicId": "math.discontinuity",
+      "prerequisiteId": "math.continuity",
+      "strength": "hard",
+      "reason": "间断点类型以连续定义为前提。"
+    },
+    {
+      "topicId": "math.continuous_properties",
+      "prerequisiteId": "math.continuity",
+      "strength": "hard",
+      "reason": "闭区间上连续函数性质以连续定义为前提。"
+    },
+    {
+      "topicId": "math.p37",
+      "prerequisiteId": "math.p36",
+      "strength": "hard",
+      "reason": "求平面方程要用到法向量和向量运算。"
+    },
+    {
+      "topicId": "math.p38",
+      "prerequisiteId": "math.p36",
+      "strength": "hard",
+      "reason": "求直线方程要用到方向向量和向量运算。"
+    },
+    {
+      "topicId": "math.p38",
+      "prerequisiteId": "math.p37",
+      "strength": "soft",
+      "reason": "直线也可看成两平面之交。"
+    },
+    {
+      "topicId": "math.p39",
+      "prerequisiteId": "math.domain",
+      "strength": "hard",
+      "reason": "二元函数定义域是一元定义域在两个自变量上的推广，需先掌握定义域。"
+    },
+    {
+      "topicId": "math.p40",
+      "prerequisiteId": "math.p39",
+      "strength": "soft",
+      "reason": "求偏导数不一定要先完整求出定义域，二者可以对照着学。"
+    },
+    {
+      "topicId": "math.p41",
+      "prerequisiteId": "math.p40",
+      "strength": "hard",
+      "reason": "高阶偏导数建立在一阶偏导数之上。"
+    },
+    {
+      "topicId": "math.p42",
+      "prerequisiteId": "math.p40",
+      "strength": "hard",
+      "reason": "全微分由一阶偏导数构成。"
+    },
+    {
+      "topicId": "math.p43",
+      "prerequisiteId": "math.p41",
+      "strength": "hard",
+      "reason": "二元函数极值判别常用二阶偏导数。"
+    },
+    {
+      "topicId": "math.p44",
+      "prerequisiteId": "math.continuous_properties",
+      "strength": "soft",
+      "reason": "有界闭区域上的最值存在性，可对照闭区间上连续函数的性质。"
+    },
+    {
+      "topicId": "math.p44",
+      "prerequisiteId": "math.p43",
+      "strength": "hard",
+      "reason": "最值应用建立在极值判定之上。"
+    },
+    {
+      "topicId": "math.p45",
+      "prerequisiteId": "math.p40",
+      "strength": "hard",
+      "reason": "复合函数求一阶偏导数以偏导数为基础。"
+    },
+    {
+      "topicId": "math.p46",
+      "prerequisiteId": "math.p39",
+      "strength": "soft",
+      "reason": "理解二重积分的性质前需熟悉二元函数的定义域。"
+    },
+    {
+      "topicId": "math.p47",
+      "prerequisiteId": "math.p39",
+      "strength": "soft",
+      "reason": "在直角坐标系下确定积分区域，需要二元函数的定义域。"
+    },
+    {
+      "topicId": "math.p47",
+      "prerequisiteId": "math.p46",
+      "strength": "soft",
+      "reason": "计算二重积分时常会用到性质，但不是必须先单独掌握全部性质。"
+    },
+    {
+      "topicId": "math.p48",
+      "prerequisiteId": "math.p47",
+      "strength": "hard",
+      "reason": "交换积分次序建立在直角坐标系下二重积分计算之上。"
+    },
+    {
+      "topicId": "english.nonfinite.object",
+      "prerequisiteId": "english.nonfinite.basics",
+      "strength": "hard",
+      "reason": "非谓语作宾语建立在非谓语基本形式之上。"
+    },
+    {
+      "topicId": "english.nonfinite.advanced",
+      "prerequisiteId": "english.nonfinite.object",
+      "strength": "hard",
+      "reason": "非谓语完成式、被动式与独立主格需先掌握基础非谓语。"
+    },
+    {
+      "topicId": "english.noun.basics",
+      "prerequisiteId": "english.attributive.basics",
+      "strength": "soft",
+      "reason": "对照定语从句连接词有助于区分同位语从句与名词性从句。"
+    },
+    {
+      "topicId": "english.adverbial.basics",
+      "prerequisiteId": "english.noun.basics",
+      "strength": "soft",
+      "reason": "掌握从句引导词基本机制后再梳理九类状语逻辑连词。"
+    },
+    {
+      "topicId": "english.special.basics",
+      "prerequisiteId": "english.agreement.basics",
+      "strength": "soft",
+      "reason": "倒装句与强调句常结合主谓一致综合考查。"
+    },
+    {
+      "topicId": "english.yy5.guide",
+      "prerequisiteId": "english.attributive.basics",
+      "strength": "soft",
+      "reason": "五专题串讲汇总定语、名词性、状语、主谓一致与特殊句型。"
+    },
+    {
+      "topicId": "english.yy5.guide",
+      "prerequisiteId": "english.agreement.basics",
+      "strength": "soft",
+      "reason": "建议学完各单项语法后进行综合真题复盘。"
+    },
+    {
+      "topicId": "cb.ch1.12",
+      "prerequisiteId": "cb.ch1.11",
+      "strength": "soft",
+      "reason": "了解计算机发展阶段后再归纳特点、分类与应用领域。"
+    },
+    {
+      "topicId": "cb.ch1.13",
+      "prerequisiteId": "cb.ch1.11",
+      "strength": "soft",
+      "reason": "存储程序原理由发展史引出冯·诺依曼体系。"
+    },
+    {
+      "topicId": "cb.ch1.14",
+      "prerequisiteId": "cb.ch1.13",
+      "strength": "hard",
+      "reason": "五大硬件部件剖析建立在计算机系统组成与工作原理之上。"
+    },
+    {
+      "topicId": "cb.excel.42",
+      "prerequisiteId": "cb.excel.41",
+      "strength": "hard",
+      "reason": "工作表与单元格操作需先熟悉工作簿与单元格引用概念。"
+    },
+    {
+      "topicId": "cb.excel.43",
+      "prerequisiteId": "cb.excel.42",
+      "strength": "soft",
+      "reason": "完成基本录入与选区操作后再设置数字格式、边框与条件格式。"
+    },
+    {
+      "topicId": "cb.excel.44",
+      "prerequisiteId": "cb.excel.42",
+      "strength": "hard",
+      "reason": "公式与函数计算依赖相对/绝对单元格引用基础。"
+    },
+    {
+      "topicId": "cb.excel.45",
+      "prerequisiteId": "cb.excel.44",
+      "strength": "soft",
+      "reason": "排序、筛选与分类汇总常配合统计函数一起考查。"
+    },
+    {
+      "topicId": "cb.excel.46",
+      "prerequisiteId": "cb.excel.45",
+      "strength": "soft",
+      "reason": "图表数据源通常来自汇总或筛选后的统计数据区域。"
+    },
+    {
+      "topicId": "cb.excel.47",
+      "prerequisiteId": "cb.excel.43",
+      "strength": "soft",
+      "reason": "页面设置与打印区域建立在表格排版完成之后。"
+    },
+    {
+      "topicId": "cb.ppt.52",
+      "prerequisiteId": "cb.ppt.51",
+      "strength": "hard",
+      "reason": "演示文稿与幻灯片增删移动需先掌握视图模式与基本概念。"
+    },
+    {
+      "topicId": "cb.ppt.53",
+      "prerequisiteId": "cb.ppt.52",
+      "strength": "hard",
+      "reason": "文本、图片、形状与音视频插入建立在幻灯片基本操作之上。"
+    },
+    {
+      "topicId": "cb.ppt.54",
+      "prerequisiteId": "cb.ppt.53",
+      "strength": "soft",
+      "reason": "母版、主题与背景统一美化用于规范已编辑的幻灯片。"
+    },
+    {
+      "topicId": "cb.ppt.55",
+      "prerequisiteId": "cb.ppt.53",
+      "strength": "hard",
+      "reason": "自定义动画、切换效果与超链接动作依赖幻灯片对象基础。"
+    },
+    {
+      "topicId": "cb.ppt.56",
+      "prerequisiteId": "cb.ppt.55",
+      "strength": "soft",
+      "reason": "完成动画交互设计后配置排练计时与放映方式。"
+    },
+    {
+      "topicId": "c.ch1.structure",
+      "prerequisiteId": "c.ch1.intro",
+      "strength": "hard",
+      "reason": "先认识 C 语言特点，再掌握 main 主函数结构与注释规则。"
+    },
+    {
+      "topicId": "c.ch1.compile",
+      "prerequisiteId": "c.ch1.structure",
+      "strength": "hard",
+      "reason": "理解源程序组成后掌握编辑、编译、链接与执行四步流程。"
+    },
+    {
+      "topicId": "c.ch2.identifier",
+      "prerequisiteId": "c.ch1.structure",
+      "strength": "hard",
+      "reason": "标识符命名规则与 32 个关键字建立在基本程序语法之上。"
+    },
+    {
+      "topicId": "c.ch2.constants",
+      "prerequisiteId": "c.ch2.identifier",
+      "strength": "hard",
+      "reason": "先区分合法标识符，再学习五类常量与转义字符。"
+    },
+    {
+      "topicId": "c.ch2.datatypes",
+      "prerequisiteId": "c.ch2.constants",
+      "strength": "hard",
+      "reason": "变量定义与基本数据类型长度建立在常量表示之上。"
+    },
+    {
+      "topicId": "c.ch3.priority",
+      "prerequisiteId": "c.ch2.datatypes",
+      "strength": "hard",
+      "reason": "表达式类型转换与单目自增自减依赖基本数据类型基础。"
+    },
+    {
+      "topicId": "c.ch3.arith_logic",
+      "prerequisiteId": "c.ch3.priority",
+      "strength": "hard",
+      "reason": "整除取余与逻辑短路求值需先掌握优先级与结合性。"
+    },
+    {
+      "topicId": "c.ch3.assign_comma",
+      "prerequisiteId": "c.ch3.arith_logic",
+      "strength": "hard",
+      "reason": "条件、复合赋值与逗号表达式综合运用算术与逻辑运算。"
+    },
+    {
+      "topicId": "c.ch4.io_concept",
+      "prerequisiteId": "c.ch3.assign_comma",
+      "strength": "soft",
+      "reason": "五类语句建立在表达式语句基础上。"
+    },
+    {
+      "topicId": "c.ch4.printf",
+      "prerequisiteId": "c.ch4.io_concept",
+      "strength": "hard",
+      "reason": "printf 格式控制符依赖数据类型与标准库概念。"
+    },
+    {
+      "topicId": "c.ch4.scanf_char_str",
+      "prerequisiteId": "c.ch4.printf",
+      "strength": "hard",
+      "reason": "对照 printf 格式符理解 scanf 取地址与字符/字符串 I/O。"
+    },
+    {
+      "topicId": "c.ch5.truth_if",
+      "prerequisiteId": "c.ch3.arith_logic",
+      "strength": "hard",
+      "reason": "if 分支真假判定直接依赖关系与逻辑运算符规则。"
+    },
+    {
+      "topicId": "c.ch5.nested_ternary",
+      "prerequisiteId": "c.ch5.truth_if",
+      "strength": "hard",
+      "reason": "if 嵌套悬空 else 配对建立在基本 if-else 结构之上。"
+    },
+    {
+      "topicId": "c.ch5.switch",
+      "prerequisiteId": "c.ch5.truth_if",
+      "strength": "soft",
+      "reason": "switch 多分支与 if-else 互为选择结构核心语法。"
+    },
+    {
+      "topicId": "c.ch6.while_dowhile",
+      "prerequisiteId": "c.ch5.truth_if",
+      "strength": "hard",
+      "reason": "循环控制条件判定沿用非 0 即真规则。"
+    },
+    {
+      "topicId": "c.ch6.for_loop",
+      "prerequisiteId": "c.ch6.while_dowhile",
+      "strength": "hard",
+      "reason": "理解循环三要素后掌握最常用的 for 循环与省略变体。"
+    },
+    {
+      "topicId": "c.ch6.control_coding",
+      "prerequisiteId": "c.ch6.for_loop",
+      "strength": "hard",
+      "reason": "break 与 continue 流程跳转建立在嵌套循环之上。"
+    },
+    {
+      "topicId": "c.ch7.array1d",
+      "prerequisiteId": "c.ch6.for_loop",
+      "strength": "hard",
+      "reason": "一维数组遍历、求和与极值查找依赖 for 循环。"
+    },
+    {
+      "topicId": "c.ch7.array2d",
+      "prerequisiteId": "c.ch7.array1d",
+      "strength": "hard",
+      "reason": "二维数组按行连续存储是一维数组的扩展。"
+    },
+    {
+      "topicId": "c.ch7.char_array",
+      "prerequisiteId": "c.ch7.array1d",
+      "strength": "hard",
+      "reason": "字符数组与字符串结束符 \\0 建立在一维数组与字符类型之上。"
+    },
+    {
+      "topicId": "c.ch8.def_call",
+      "prerequisiteId": "c.ch6.control_coding",
+      "strength": "hard",
+      "reason": "函数体内部实现依赖顺序、选择与循环控制结构。"
+    },
+    {
+      "topicId": "c.ch8.decl_pass",
+      "prerequisiteId": "c.ch8.def_call",
+      "strength": "hard",
+      "reason": "函数向前声明与形参实参传递建立在函数定义调用之上。"
+    },
+    {
+      "topicId": "c.ch8.scope_static",
+      "prerequisiteId": "c.ch8.def_call",
+      "strength": "hard",
+      "reason": "局部变量、全局变量与 static 生存期围绕函数作用域展开。"
+    },
+    {
+      "topicId": "c.ch9.ptr_basics",
+      "prerequisiteId": "c.ch2.datatypes",
+      "strength": "hard",
+      "reason": "指针指向类型与内存字节数依赖基本数据类型概念。"
+    },
+    {
+      "topicId": "c.ch9.ptr_basics",
+      "prerequisiteId": "c.ch8.decl_pass",
+      "strength": "soft",
+      "reason": "理解值传递局限后更容易理解指针间接访问。"
+    },
+    {
+      "topicId": "c.ch9.ptr_array1d",
+      "prerequisiteId": "c.ch9.ptr_basics",
+      "strength": "hard",
+      "reason": "指针算术偏移与解引用建立在指针基础语法之上。"
+    },
+    {
+      "topicId": "c.ch9.ptr_array1d",
+      "prerequisiteId": "c.ch7.array1d",
+      "strength": "hard",
+      "reason": "数组名首元素地址性质依赖一维数组基础。"
+    },
+    {
+      "topicId": "c.ch9.ptr_array2d_param",
+      "prerequisiteId": "c.ch9.ptr_array1d",
+      "strength": "hard",
+      "reason": "二维数组 8 大等价指针公式是一维数组指针偏移的进阶。"
+    },
+    {
+      "topicId": "c.ch9.ptr_array2d_param",
+      "prerequisiteId": "c.ch7.array2d",
+      "strength": "hard",
+      "reason": "需先掌握二维数组行列下标结构。"
+    },
+    {
+      "topicId": "c.demo_page",
+      "prerequisiteId": "c.ch6.for_loop",
+      "strength": "soft",
+      "reason": "综合读程序题涵盖循环迭代轨迹。"
+    },
+    {
+      "topicId": "c.demo_page",
+      "prerequisiteId": "c.ch8.decl_pass",
+      "strength": "soft",
+      "reason": "综合题考查函数调用与参数传递。"
+    },
+    {
+      "topicId": "c.demo_page",
+      "prerequisiteId": "c.ch9.ptr_basics",
+      "strength": "soft",
+      "reason": "综合题考查指针间接修改变量。"
+    },
+    {
+      "topicId": "web.process",
+      "prerequisiteId": "web.concepts",
+      "strength": "soft",
+      "reason": "理解网站与网页概念后梳理规划制作流程。"
+    },
+    {
+      "topicId": "web.layers",
+      "prerequisiteId": "web.concepts",
+      "strength": "hard",
+      "reason": "结构层 HTML 与表现层 CSS 分离是网页设计核心思想。"
+    },
+    {
+      "topicId": "web.tools",
+      "prerequisiteId": "web.process",
+      "strength": "soft",
+      "reason": "结合开发流程了解常用代码编辑器与浏览器调试工具。"
+    },
+    {
+      "topicId": "web.s21",
+      "prerequisiteId": "web.concepts",
+      "strength": "hard",
+      "reason": "HTML 标记语法建立在网页基本概念之上。"
+    },
+    {
+      "topicId": "web.s22",
+      "prerequisiteId": "web.s21",
+      "strength": "hard",
+      "reason": "认识标签与属性后掌握 !DOCTYPE html 骨架结构。"
+    },
+    {
+      "topicId": "web.s22b",
+      "prerequisiteId": "web.s22",
+      "strength": "hard",
+      "reason": "围绕文档骨架总结标签闭合、小写与嵌套规范。"
+    },
+    {
+      "topicId": "web.s23",
+      "prerequisiteId": "web.s22",
+      "strength": "hard",
+      "reason": "meta 字符集与自动刷新位于 head 头部区域内。"
+    },
+    {
+      "topicId": "web.s24",
+      "prerequisiteId": "web.s22",
+      "strength": "hard",
+      "reason": "body 主体属性与块级/行内分类承接后续正文标签。"
+    },
+    {
+      "topicId": "web.html.editors",
+      "prerequisiteId": "web.s24",
+      "strength": "soft",
+      "reason": "掌握 HTML5 基本骨架后动手创建并预览 .html 文件。"
+    },
+    {
+      "topicId": "web.html.headings",
+      "prerequisiteId": "web.s24",
+      "strength": "hard",
+      "reason": "h1~h6 六级标题是 body 正文最基础的语义标签。"
+    },
+    {
+      "topicId": "web.html.paragraphs",
+      "prerequisiteId": "web.html.headings",
+      "strength": "hard",
+      "reason": "段落 p、换行 br 与水平线 hr 与标题共同构成正文流。"
+    },
+    {
+      "topicId": "web.html.formatting",
+      "prerequisiteId": "web.html.paragraphs",
+      "strength": "soft",
+      "reason": "strong、em、sub、sup 等行内格式化用于修饰段落文字。"
+    },
+    {
+      "topicId": "web.html.colors",
+      "prerequisiteId": "web.s24",
+      "strength": "soft",
+      "reason": "掌握十六进制与 RGB 颜色表示法供 HTML 与 CSS 共用。"
+    },
+    {
+      "topicId": "web.html.entities",
+      "prerequisiteId": "web.html.paragraphs",
+      "strength": "hard",
+      "reason": "&lt;、&gt;、&nbsp; 等字符实体解决特殊符号转义显示。"
+    },
+    {
+      "topicId": "web.html.url",
+      "prerequisiteId": "web.s21",
+      "strength": "hard",
+      "reason": "绝对路径与相对路径规则是超链接和图像引用的前提。"
+    },
+    {
+      "topicId": "web.html.links",
+      "prerequisiteId": "web.html.url",
+      "strength": "hard",
+      "reason": "a 标签 href 与锚点跳转依赖 URL 相对/绝对路径规则。"
+    },
+    {
+      "topicId": "web.html.images",
+      "prerequisiteId": "web.html.url",
+      "strength": "hard",
+      "reason": "img 标签 src/alt/宽高属性同样依赖路径解析规则。"
+    },
+    {
+      "topicId": "web.html.lists",
+      "prerequisiteId": "web.html.paragraphs",
+      "strength": "soft",
+      "reason": "无序 ul、有序 ol 与自定义列表 dl 用于组织条目化内容。"
+    },
+    {
+      "topicId": "web.html.blocks",
+      "prerequisiteId": "web.s24",
+      "strength": "hard",
+      "reason": "div 块级容器与 span 行内容器是 CSS 布局的骨架基础。"
+    },
+    {
+      "topicId": "web.html.iframes",
+      "prerequisiteId": "web.html.links",
+      "strength": "soft",
+      "reason": "iframe 内嵌框架可配合 a 标签 target=name 实现联动跳转。"
+    },
+    {
+      "topicId": "web.html.layouts",
+      "prerequisiteId": "web.html.blocks",
+      "strength": "hard",
+      "reason": "理解 div 分区布局思想以衔接 HTML5 语义标签与 CSS 布局。"
+    },
+    {
+      "topicId": "web.html.tables",
+      "prerequisiteId": "web.html.blocks",
+      "strength": "soft",
+      "reason": "table/tr/th/td 及 rowspan/colspan 跨行跨列合并是高频大题考点。"
+    },
+    {
+      "topicId": "web.html.forms",
+      "prerequisiteId": "web.html.blocks",
+      "strength": "hard",
+      "reason": "form action/method 与 input/select/textarea/label 是交互采集核心。"
+    },
+    {
+      "topicId": "web.class.forms",
+      "prerequisiteId": "web.html.tables",
+      "strength": "hard",
+      "reason": "综合运用表格对齐与 form 属性跨区域归属控件。"
+    },
+    {
+      "topicId": "web.class.forms",
+      "prerequisiteId": "web.html.forms",
+      "strength": "hard",
+      "reason": "深入辨析课堂重点 form 属性 ID 引用规范。"
+    },
+    {
+      "topicId": "web.html5.input_types",
+      "prerequisiteId": "web.html.forms",
+      "strength": "hard",
+      "reason": "email、url、number、range、date、color 等是 input 的 HTML5 扩展。"
+    },
+    {
+      "topicId": "web.html5.form_elements",
+      "prerequisiteId": "web.html.forms",
+      "strength": "hard",
+      "reason": "datalist 候选列表等是 HTML5 新增表单配套元素。"
+    },
+    {
+      "topicId": "web.class.widgets",
+      "prerequisiteId": "web.html5.form_elements",
+      "strength": "hard",
+      "reason": "重点掌握 input list 绑定 datalist id 与 range 滑块课堂真题。"
+    },
+    {
+      "topicId": "web.html5.form_attrs",
+      "prerequisiteId": "web.html5.input_types",
+      "strength": "hard",
+      "reason": "placeholder、required、autofocus、pattern 等原生校验属性配合新型表单使用。"
+    },
+    {
+      "topicId": "web.html5.browsers",
+      "prerequisiteId": "web.s22",
+      "strength": "soft",
+      "reason": "了解现代浏览器对 HTML5 语义元素的块级默认兼容方式。"
+    },
+    {
+      "topicId": "web.html5.new_elements",
+      "prerequisiteId": "web.s22",
+      "strength": "hard",
+      "reason": "总览 HTML5 新增结构、表单与媒体标签分类。"
+    },
+    {
+      "topicId": "web.html5.semantic",
+      "prerequisiteId": "web.html.layouts",
+      "strength": "hard",
+      "reason": "用 header/nav/main/article/section/aside/footer 替代纯 div 分区。"
+    },
+    {
+      "topicId": "web.html5.media",
+      "prerequisiteId": "web.html.images",
+      "strength": "soft",
+      "reason": "从静态图像延伸到网页原生多媒体格式支持。"
+    },
+    {
+      "topicId": "web.html5.video",
+      "prerequisiteId": "web.html5.media",
+      "strength": "hard",
+      "reason": "掌握 video 标签 controls/autoplay/muted/poster 与 source 多源回退。"
+    },
+    {
+      "topicId": "web.html5.audio",
+      "prerequisiteId": "web.html5.media",
+      "strength": "hard",
+      "reason": "掌握 audio 标签属性及与 video 一致的媒体结构。"
+    },
+    {
+      "topicId": "web.html.cheatsheet",
+      "prerequisiteId": "web.html.forms",
+      "strength": "soft",
+      "reason": "汇总 HTML 核心结构、文本、表格与表单属性速查。"
+    },
+    {
+      "topicId": "web.html.summary",
+      "prerequisiteId": "web.html.cheatsheet",
+      "strength": "soft",
+      "reason": "串联 HTML 阶段必背考点与易混单双标签。"
+    },
+    {
+      "topicId": "web.html.quiz",
+      "prerequisiteId": "web.html.summary",
+      "strength": "soft",
+      "reason": "完成 HTML 阶段核心单选闯关自测。"
+    },
+    {
+      "topicId": "web.html.css_inline",
+      "prerequisiteId": "web.layers",
+      "strength": "hard",
+      "reason": "从 HTML 过渡到行内、内嵌 style 与外链 link 三种样式引入。"
+    },
+    {
+      "topicId": "web.css.intro",
+      "prerequisiteId": "web.layers",
+      "strength": "hard",
+      "reason": "理解层叠样式表 CSS 实现内容与表现分离的作用。"
+    },
+    {
+      "topicId": "web.css.syntax",
+      "prerequisiteId": "web.css.intro",
+      "strength": "hard",
+      "reason": "掌握“选择器 { 属性: 值; }”规则结构与 /* */ 注释写法。"
+    },
+    {
+      "topicId": "web.css.howto",
+      "prerequisiteId": "web.css.syntax",
+      "strength": "hard",
+      "reason": "掌握行内、内嵌、外部样式表的引入语法与就近/权重优先级。"
+    },
+    {
+      "topicId": "web.class.css",
+      "prerequisiteId": "web.css.howto",
+      "strength": "hard",
+      "reason": "结合课堂板书强化 CSS 引入方式、颜色表示与 LVHA 链接伪类。"
+    },
+    {
+      "topicId": "web.css.selectors",
+      "prerequisiteId": "web.css.syntax",
+      "strength": "hard",
+      "reason": "掌握通配符、标签、类 .class、ID #id 选择器及权重（1000>100>10>1）。"
+    },
+    {
+      "topicId": "web.css.combinators",
+      "prerequisiteId": "web.css.selectors",
+      "strength": "hard",
+      "reason": "区分后代空格、子元素 >、相邻兄弟 + 与普通兄弟 ~ 四种组合选择符。"
+    },
+    {
+      "topicId": "web.css.pseudo",
+      "prerequisiteId": "web.css.selectors",
+      "strength": "hard",
+      "reason": "掌握动态伪类 LVHA 与结构伪类 :first-child / :nth-child。"
+    },
+    {
+      "topicId": "web.css.attr_sel",
+      "prerequisiteId": "web.css.selectors",
+      "strength": "hard",
+      "reason": "掌握 [attr]、[attr=val]、^=、$=、*= 属性匹配选择器。"
+    },
+    {
+      "topicId": "web.class.selectors",
+      "prerequisiteId": "web.css.pseudo",
+      "strength": "hard",
+      "reason": "精析课堂常考 :root 根伪类与 :not() 否定伪类排除匹配。"
+    },
+    {
+      "topicId": "web.css.colors",
+      "prerequisiteId": "web.css.syntax",
+      "strength": "soft",
+      "reason": "掌握十六进制、rgb/rgba 与颜色关键字在 CSS 中的应用。"
+    },
+    {
+      "topicId": "web.css.background",
+      "prerequisiteId": "web.css.colors",
+      "strength": "hard",
+      "reason": "掌握 background-color/image/repeat/position/size 及复合简写顺序。"
+    },
+    {
+      "topicId": "web.css.font",
+      "prerequisiteId": "web.css.syntax",
+      "strength": "hard",
+      "reason": "掌握 font-family/size/weight/style 及 font 简写属性必写项。"
+    },
+    {
+      "topicId": "web.css.text",
+      "prerequisiteId": "web.css.font",
+      "strength": "hard",
+      "reason": "掌握 text-align、text-indent、line-height 垂直居中与 text-decoration。"
+    },
+    {
+      "topicId": "web.class.text",
+      "prerequisiteId": "web.css.text",
+      "strength": "hard",
+      "reason": "掌握课堂必考单行省略号三件套 text-overflow:ellipsis、text-shadow 与 white-space。"
+    },
+    {
+      "topicId": "web.css.link",
+      "prerequisiteId": "web.css.pseudo",
+      "strength": "hard",
+      "reason": "按 a:link → :visited → :hover → :active 顺序定制链接状态样式。"
+    },
+    {
+      "topicId": "web.css.list",
+      "prerequisiteId": "web.html.lists",
+      "strength": "soft",
+      "reason": "用 list-style: none 清除默认项目符号制作干净菜单。"
+    },
+    {
+      "topicId": "web.css.table",
+      "prerequisiteId": "web.html.tables",
+      "strength": "hard",
+      "reason": "用 border-collapse: collapse 合并细线表格边框与隔行变色。"
+    },
+    {
+      "topicId": "web.css.form",
+      "prerequisiteId": "web.html.forms",
+      "strength": "hard",
+      "reason": "定制输入框圆角、:focus 聚焦高亮与按钮交互视觉。"
+    },
+    {
+      "topicId": "web.css.box",
+      "prerequisiteId": "web.css.selectors",
+      "strength": "hard",
+      "reason": "理解 content + padding + border + margin 及 box-sizing: border-box 尺寸计算。"
+    },
+    {
+      "topicId": "web.css.border",
+      "prerequisiteId": "web.css.box",
+      "strength": "hard",
+      "reason": "掌握 border-width/style/color 三要素及单边边框设置。"
+    },
+    {
+      "topicId": "web.css.padding",
+      "prerequisiteId": "web.css.box",
+      "strength": "hard",
+      "reason": "掌握 padding 1~4 值顺时针简写规则与对盒子尺寸的影响。"
+    },
+    {
+      "topicId": "web.css.margin",
+      "prerequisiteId": "web.css.box",
+      "strength": "hard",
+      "reason": "掌握 margin: 0 auto 水平居中与外边距合并（塌陷）解决手段。"
+    },
+    {
+      "topicId": "web.css.display",
+      "prerequisiteId": "web.css.box",
+      "strength": "hard",
+      "reason": "掌握 block / inline / inline-block / none 转换及与 visibility:hidden 的区别。"
+    },
+    {
+      "topicId": "web.css.float",
+      "prerequisiteId": "web.css.display",
+      "strength": "hard",
+      "reason": "掌握浮动脱离标准流特性与 clear:both / clearfix 清除浮动坍塌。"
+    },
+    {
+      "topicId": "web.css.position",
+      "prerequisiteId": "web.css.box",
+      "strength": "hard",
+      "reason": "掌握 static / relative / absolute（子绝父相）/ fixed 与 z-index 层叠。"
+    },
+    {
+      "topicId": "web.css.align",
+      "prerequisiteId": "web.css.margin",
+      "strength": "hard",
+      "reason": "汇总块级居中、文本行高居中与绝对定位居中常见考法。"
+    },
+    {
+      "topicId": "web.css.layout",
+      "prerequisiteId": "web.css.float",
+      "strength": "hard",
+      "reason": "综合盒模型、浮动与定位搭建多栏网页经典版式。"
+    },
+    {
+      "topicId": "web.css.layout",
+      "prerequisiteId": "web.css.position",
+      "strength": "hard",
+      "reason": "结合定位与标准流完成头部、侧栏、主体与页脚布局。"
+    },
+    {
+      "topicId": "web.css.flexbox",
+      "prerequisiteId": "web.css.layout",
+      "strength": "hard",
+      "reason": "在传统多栏布局基础上掌握主轴 justify-content 与交叉轴 align-items 弹性布局。"
+    },
+    {
+      "topicId": "web.css.mediaq",
+      "prerequisiteId": "web.css.flexbox",
+      "strength": "soft",
+      "reason": "利用 @media (max-width) 配合弹性布局适配手机与桌面端。"
+    },
+    {
+      "topicId": "web.css.navbar",
+      "prerequisiteId": "web.css.list",
+      "strength": "soft",
+      "reason": "综合 ul 清除默认圆点与浮动/Flex 制作水平与垂直导航栏。"
+    },
+    {
+      "topicId": "web.css.navbar",
+      "prerequisiteId": "web.css.display",
+      "strength": "soft",
+      "reason": "利用块级化 a 标签扩大导航点击热区。"
+    },
+    {
+      "topicId": "web.css.dropdown",
+      "prerequisiteId": "web.css.position",
+      "strength": "hard",
+      "reason": "利用子绝父相与 :hover display:block 实现纯 CSS 下拉菜单。"
+    },
+    {
+      "topicId": "web.css.tooltip",
+      "prerequisiteId": "web.css.position",
+      "strength": "hard",
+      "reason": "利用相对/绝对定位与伪元素制作纯 CSS 悬浮提示框。"
+    },
+    {
+      "topicId": "web.css.border_radius",
+      "prerequisiteId": "web.css.border",
+      "strength": "soft",
+      "reason": "用 border-radius 制作圆角卡片与 50% 正圆头像。"
+    },
+    {
+      "topicId": "web.css.gradients",
+      "prerequisiteId": "web.css.background",
+      "strength": "soft",
+      "reason": "掌握 linear-gradient 线性渐变与 radial-gradient 径向渐变背景。"
+    },
+    {
+      "topicId": "web.css.transform",
+      "prerequisiteId": "web.css.box",
+      "strength": "soft",
+      "reason": "掌握 translate 位移、rotate 旋转、scale 缩放与 skew 倾斜变换。"
+    },
+    {
+      "topicId": "web.css.transition",
+      "prerequisiteId": "web.css.transform",
+      "strength": "soft",
+      "reason": "用 transition 平滑衔接 :hover 状态下的属性过渡动画。"
+    },
+    {
+      "topicId": "web.css.animation",
+      "prerequisiteId": "web.css.transition",
+      "strength": "soft",
+      "reason": "用 @keyframes 关键帧与 animation 实现自动循环动画。"
+    },
+    {
+      "topicId": "net.s14",
+      "prerequisiteId": "net.s13",
+      "strength": "soft",
+      "reason": "了解 IP 地址作用后认识无连接不可靠尽最大努力交付特点。"
+    },
+    {
+      "topicId": "net.s11",
+      "prerequisiteId": "net.s13",
+      "strength": "hard",
+      "reason": "掌握 32 位 IPv4 结构后熟记 A/B/C/D/E 五类首字节范围与默认网络号。"
+    },
+    {
+      "topicId": "net.s12",
+      "prerequisiteId": "net.s11",
+      "strength": "hard",
+      "reason": "在 A/B/C 分类基础上背准三大私有地址段与点分十进制换算。"
+    },
+    {
+      "topicId": "net.s15",
+      "prerequisiteId": "net.s12",
+      "strength": "hard",
+      "reason": "辨析 127.x.x.x 本地回送地址与三类内网私有地址真题。"
+    },
+    {
+      "topicId": "net.s16",
+      "prerequisiteId": "net.s15",
+      "strength": "soft",
+      "reason": "综合全 0、全 1、受限广播与直接广播特殊地址完成填空总结。"
+    },
+    {
+      "topicId": "net.s24",
+      "prerequisiteId": "net.s11",
+      "strength": "hard",
+      "reason": "从分类两级编址演进到无分类 CIDR 网络前缀斜线记法 /n。"
+    },
+    {
+      "topicId": "net.s21",
+      "prerequisiteId": "net.s24",
+      "strength": "hard",
+      "reason": "掌握 /n 连续 1 子网掩码与点分十进制（128/192/224/240/248/252）互转。"
+    },
+    {
+      "topicId": "net.s22",
+      "prerequisiteId": "net.s21",
+      "strength": "hard",
+      "reason": "利用 IP 与掩码逐位 AND 运算判断是否匹配目标网络前缀。"
+    },
+    {
+      "topicId": "net.s26",
+      "prerequisiteId": "net.s22",
+      "strength": "hard",
+      "reason": "通过课堂 CIDR 实例强化“网络地址 = IP AND 掩码”计算。"
+    },
+    {
+      "topicId": "net.s23",
+      "prerequisiteId": "net.s26",
+      "strength": "hard",
+      "reason": "由网络地址进一步求整个 CIDR 地址块的起止范围。"
+    },
+    {
+      "topicId": "net.s25",
+      "prerequisiteId": "net.s23",
+      "strength": "hard",
+      "reason": "区分地址块总地址数 2^(32-n) 与传统可指派主机数 2^(32-n)-2。"
+    },
+    {
+      "topicId": "net.s27",
+      "prerequisiteId": "net.s25",
+      "strength": "hard",
+      "reason": "综合给定 CIDR 地址一次性写出掩码、网络地址、广播地址与可用主机数。"
+    },
+    {
+      "topicId": "net.s35",
+      "prerequisiteId": "net.s27",
+      "strength": "hard",
+      "reason": "理解借用主机位产生〈网络号, 子网号, 主机号〉三级编址结构。"
+    },
+    {
+      "topicId": "net.s36",
+      "prerequisiteId": "net.s35",
+      "strength": "hard",
+      "reason": "掌握确定借位数、新子网掩码与各子网起止范围的标准步骤。"
+    },
+    {
+      "topicId": "net.s34",
+      "prerequisiteId": "net.s36",
+      "strength": "hard",
+      "reason": "应用传统 2^n-2 可用主机数规则完成标准子网划分作业。"
+    },
+    {
+      "topicId": "net.s31",
+      "prerequisiteId": "net.s36",
+      "strength": "hard",
+      "reason": "将一个 CIDR 地址块按 2^k 等分成若干等长子网。"
+    },
+    {
+      "topicId": "net.s32",
+      "prerequisiteId": "net.s31",
+      "strength": "hard",
+      "reason": "按由大到小顺序进行变长子网掩码（VLSM）无重叠地址块分配。"
+    },
+    {
+      "topicId": "net.s33",
+      "prerequisiteId": "net.s32",
+      "strength": "soft",
+      "reason": "掌握点对点路由器直连链路使用 /30 或特殊 /31 前缀的工程规范。"
+    },
+    {
+      "topicId": "net.s37",
+      "prerequisiteId": "net.s31",
+      "strength": "hard",
+      "reason": "给定主机 IP 与子网掩码逆向拆解网络号、子网号与主机号。"
+    },
+    {
+      "topicId": "net.s38",
+      "prerequisiteId": "net.s32",
+      "strength": "hard",
+      "reason": "结合高校院系/企业部门主机规模完成子网规划大题。"
+    },
+    {
+      "topicId": "net.s39",
+      "prerequisiteId": "net.s38",
+      "strength": "soft",
+      "reason": "汇总子网掩码选型与跨网段通信判定的高频综合真题。"
+    },
+    {
+      "topicId": "net.s41",
+      "prerequisiteId": "net.s14",
+      "strength": "hard",
+      "reason": "理解链路 MTU 限制及 IP 首部标识、DF/MF 标志、片偏移（以 8B 为单位）三字段。"
+    },
+    {
+      "topicId": "net.s42",
+      "prerequisiteId": "net.s41",
+      "strength": "hard",
+      "reason": "掌握总长减 20B 首部、数据载荷取 8 字节最大整数倍的分片算法。"
+    },
+    {
+      "topicId": "net.s43",
+      "prerequisiteId": "net.s42",
+      "strength": "hard",
+      "reason": "演练 4000B 数据报经过 MTU=1500B 链路的经典三片计算原型题。"
+    },
+    {
+      "topicId": "net.s51",
+      "prerequisiteId": "net.s11",
+      "strength": "soft",
+      "reason": "对比 IPv4 地址耗尽背景掌握 IPv6 128 位冒号十六进制与零压缩表示。"
+    },
+    {
+      "topicId": "net.s52",
+      "prerequisiteId": "net.s51",
+      "strength": "hard",
+      "reason": "掌握 IPv6 基本首部（固定 40B）+ 扩展首部 + 数据部分的两段式组成。"
+    },
+    {
+      "topicId": "net.s53",
+      "prerequisiteId": "net.s52",
+      "strength": "hard",
+      "reason": "熟记 IPv6 基本首部 8 个字段及跳数限制等与 IPv4 的差异。"
+    },
+    {
+      "topicId": "net.s61",
+      "prerequisiteId": "net.s27",
+      "strength": "hard",
+      "reason": "将多个连续 C 类网络求最长公共二进制前缀聚合成超网 CIDR 地址块。"
+    }
+  ]
+}

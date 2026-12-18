@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="48-3">
+<title id="title">48-3 · 练习可视化讲解</title>
+<desc id="desc">∫_0^2 dx ∫_{-√(2x-x²)}^{√(2x-x²)} f dy
+圆盘 \((x-1)^2+y^2\le1\)。
+**答：\(\displaystyle\int_{-1}^{1}\!\int_{1-\sqrt{1-y^2}}^{1+\sqrt{1-y^2}}f\,dx\,dy\)**
+\(\displaystyle\int_{-1}^{1}\!\int_{1-\sqrt{1-y^2}}^{1+\sqrt{1-y^2}}f\,dx\,dy\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">48-3  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∫_0^2 dx ∫_{-√(2x-x²)}^{√(2x-x²)} f dy</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 269)">
+<polygon points="308.00,110.00 307.83,104.90 307.33,99.82 306.50,94.78 305.34,89.81 303.86,84.93 302.06,80.15 299.96,75.50 297.55,71.00 294.85,66.67 291.88,62.52 288.64,58.57 285.15,54.85 281.43,51.36 277.48,48.12 273.33,45.15 269.00,42.45 264.50,40.04 259.85,37.94 255.07,36.14 250.19,34.66 245.22,33.50 240.18,32.67 235.10,32.17 230.00,32.00 224.90,32.17 219.82,32.67 214.78,33.50 209.81,34.66 204.93,36.14 200.15,37.94 195.50,40.04 191.00,42.45 186.67,45.15 182.52,48.12 178.57,51.36 174.85,54.85 171.36,58.57 168.12,62.52 165.15,66.67 162.45,71.00 160.04,75.50 157.94,80.15 156.14,84.93 154.66,89.81 153.50,94.78 152.67,99.82 152.17,104.90 152.00,110.00 152.17,115.10 152.67,120.18 153.50,125.22 154.66,130.19 156.14,135.07 157.94,139.85 160.04,144.50 162.45,149.00 165.15,153.33 168.12,157.48 171.36,161.43 174.85,165.15 178.57,168.64 182.52,171.88 186.67,174.85 191.00,177.55 195.50,179.96 200.15,182.06 204.93,183.86 209.81,185.34 214.78,186.50 219.82,187.33 224.90,187.83 230.00,188.00 235.10,187.83 240.18,187.33 245.22,186.50 250.19,185.34 255.07,183.86 259.85,182.06 264.50,179.96 269.00,177.55 273.33,174.85 277.48,171.88 281.43,168.64 285.15,165.15 288.64,161.43 291.88,157.48 294.85,153.33 297.55,149.00 299.96,144.50 302.06,139.85 303.86,135.07 305.34,130.19 306.50,125.22 307.33,120.18 307.83,115.10" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="110.00" x2="394.00" y2="110.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="152.00" y1="201.00" x2="152.00" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="116.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="160.0" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="158.0" y="129.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<line x1="162.45" y1="71.00" x2="297.55" y2="71.00" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">圆心 (1,0)，半径 1</text>
+<text x="565" y="186" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">橙线：内层积分方向</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先根据原累次积分画出区域，再换成“先 x 后</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">y”或反过来重新读边界。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">圆盘 (x-1)²+y²≤1。</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">答：∫₋₁¹∫_(1-√(1-y²))^(1+√(1-y²))f dx dy</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∫₋₁¹∫_(1-√(1-y²))^(1+√(1-y²))f dx dy</text>
+</g>
+</svg>

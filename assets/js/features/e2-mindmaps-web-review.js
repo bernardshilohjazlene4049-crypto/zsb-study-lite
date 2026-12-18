@@ -1,0 +1,22 @@
+// E2 逐点导图（web-review）：节点逐字摘自原稿。由统一接线包接入齐套条。
+export const E2_MINDMAPS_WEB_REVIEW = Object.freeze({
+  "review:html-meta-refresh": {"href": "assets/mindmaps/e2/web-review/review-html-meta-refresh.svg", "thin": false, "disputed": false},
+  "review:html-nested-lists": {"href": "assets/mindmaps/e2/web-review/review-html-nested-lists.svg", "thin": false, "disputed": false},
+  "review:html-links-paths": {"href": "assets/mindmaps/e2/web-review/review-html-links-paths.svg", "thin": false, "disputed": false},
+  "review:html-table-structure": {"href": "assets/mindmaps/e2/web-review/review-html-table-structure.svg", "thin": false, "disputed": false},
+  "review:html-table-borders": {"href": "assets/mindmaps/e2/web-review/review-html-table-borders.svg", "thin": false, "disputed": false},
+  "review:css-syntax-stylesheets": {"href": "assets/mindmaps/e2/web-review/review-css-syntax-stylesheets.svg", "thin": false, "disputed": false},
+  "review:css-pseudo-classes": {"href": "assets/mindmaps/e2/web-review/review-css-pseudo-classes.svg", "thin": false, "disputed": false},
+  "review:css-text-formatting": {"href": "assets/mindmaps/e2/web-review/review-css-text-formatting.svg", "thin": false, "disputed": false},
+  "review:css-alignment-layout": {"href": "assets/mindmaps/e2/web-review/review-css-alignment-layout.svg", "thin": false, "disputed": false},
+  "review:form-structure-ownership": {"href": "assets/mindmaps/e2/web-review/review-form-structure-ownership.svg", "thin": false, "disputed": false},
+  "review:form-label-name-id": {"href": "assets/mindmaps/e2/web-review/review-form-label-name-id.svg", "thin": false, "disputed": false},
+  "review:form-select-optgroup": {"href": "assets/mindmaps/e2/web-review/review-form-select-optgroup.svg", "thin": false, "disputed": false},
+  "review:form-input-controls": {"href": "assets/mindmaps/e2/web-review/review-form-input-controls.svg", "thin": false, "disputed": false},
+  "review:form-submit-buttons": {"href": "assets/mindmaps/e2/web-review/review-form-submit-buttons.svg", "thin": false, "disputed": false},
+  "web.class.css": {"href": "assets/mindmaps/e2/web-review/web.class.css.svg", "thin": false, "disputed": false},
+  "web.class.text": {"href": "assets/mindmaps/e2/web-review/web.class.text.svg", "thin": false, "disputed": false},
+  "web.class.selectors": {"href": "assets/mindmaps/e2/web-review/web.class.selectors.svg", "thin": false, "disputed": false},
+  "web.class.forms": {"href": "assets/mindmaps/e2/web-review/web.class.forms.svg", "thin": false, "disputed": false},
+  "web.class.widgets": {"href": "assets/mindmaps/e2/web-review/web.class.widgets.svg", "thin": false, "disputed": false},
+});

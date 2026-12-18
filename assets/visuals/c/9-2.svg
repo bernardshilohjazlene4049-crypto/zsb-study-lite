@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="952" viewBox="0 0 800 952" role="img" aria-labelledby="title desc" data-practice-id="9-2">
+  <title id="title">9-2 · 随堂题分步图解</title>
+  <desc id="desc">若要定义一个函数指针变量 p4，用于存储“参数为 char 类型、返回值为 int 类型”的函数地址，正确的定义语句是（ ）。</desc>
+  <rect width="800" height="952" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">9-2 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="80" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">若要定义一个函数指针变量 p4，用于存储“参数为 char 类型、</text>
+    <text x="60" y="186" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">返回值为 int 类型”的函数地址，正确的定义语句是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="228" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="250" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="266" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="296" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. int *p4(char);</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="326" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="356" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. int (*p4)(char);</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="386" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="416" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. char (*p4)(int);</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="446" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="476" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. int *(p4)(char);</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="518" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="540" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="556" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="586" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A、D 错：() 优先级高于 *，int *p4(char); 定义的是“返回 int* </text>
+    <text x="60" y="614" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">的函数”，不是指针。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 638 V 652 M 394 646 L 400 652 L 406 646" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="656" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="686" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 对：(*p4) 先结合表示 p4 是指针，指向参数为 char、返回值为 </text>
+    <text x="60" y="714" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">int 的函数。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 738 V 752 M 394 746 L 400 752 L 406 746" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="756" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="786" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 错：参数类型和返回值类型写反了。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="828" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="850" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="866" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="896" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B。</text>
+  </g>
+</svg>

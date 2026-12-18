@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <title>高等数学 · 辽宁专升本</title>
+  <meta name="description" content="高等数学：函数、极限、连续、向量代数与空间解析几何、多元函数微积分、第一章视频、函数：定义域与基本性质、极限基础：存在条件、未定式、抓大头与化简、无穷小、无穷大与等价替换、两个重要极限、洛必达衔接与渐近线、连续：定义、间…">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="辽宁专升本">
+  <meta property="og:title" content="高等数学 · 辽宁专升本">
+  <meta property="og:description" content="高等数学：函数、极限、连续、向量代数与空间解析几何、多元函数微积分、第一章视频、函数：定义域与基本性质、极限基础：存在条件、未定式、抓大头与化简、无穷小、无穷大与等价替换、两个重要极限、洛必达衔接与渐近线、连续：定义、间…">
+  <meta property="og:url" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/gs/index.html">
+  <meta property="og:image" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/assets/og/cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/site-unify.css">
+  
+<link rel="stylesheet" href="../assets/css/gs-hub.css">
+
+<style>
+  .chapter-grid{
+    display:grid;
+    grid-template-columns:repeat(12,minmax(0,1fr));
+    gap:13px;
+  }
+  .chapter-card{
+    grid-column:span 3;
+    min-height:154px;
+    background:var(--sg-surface);
+    -webkit-backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+    backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+  }
+  .chapter-card--lead{grid-column:span 6}
+  .chapter-card--wide{grid-column:span 6}
+  .chapter-card .content-card__body{padding:20px}
+  .chapter-number{
+    margin:0;
+    color:var(--sg-ink-muted);
+    font-size:13px;
+    line-height:1.4;
+  }
+  .chapter-title{
+    margin:2px 0 0;
+    font-size:clamp(18px,2.1vw,22px);
+    font-weight:590;
+    line-height:1.42;
+    letter-spacing:-.012em;
+  }
+  .chapter-card__action{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-top:auto;
+    padding-top:16px;
+    border-top:1px solid var(--sg-line);
+    color:var(--sg-ink-secondary);
+    font-size:13px;
+  }
+  .chapter-card[href]:hover .chapter-card__action{color:var(--sg-accent)}
+  .chapter-card.is-pending{
+    background:var(--sg-surface-soft);
+    box-shadow:none;
+    -webkit-backdrop-filter:none;
+    backdrop-filter:none;
+  }
+  .chapter-card.is-pending .chapter-title{color:var(--sg-ink-secondary)}
+  .video-grid{
+    display:grid;
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:13px;
+  }
+  .video-grid--five .video-card{grid-column:span 2}
+  .video-grid--five .video-card:nth-last-child(-n+2){grid-column:span 3}
+  .video-grid--four .video-card{grid-column:span 3}
+  .video-card .content-card__body{gap:6px}
+  .video-meta{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    color:var(--sg-ink-muted);
+    font-size:12px;
+  }
+  .review-line{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    flex-wrap:wrap;
+    padding:18px 20px;
+    border:1px solid var(--sg-line);
+    border-radius:var(--sg-radius-panel);
+    background:var(--sg-surface);
+    box-shadow:var(--sg-shadow-sm);
+    -webkit-backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+    backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+  }
+  .review-line a{
+    font-size:15px;
+    font-weight:570;
+  }
+  .review-line a:hover{color:var(--sg-accent)}
+  .review-arrow{color:var(--sg-ink-faint)}
+  @media(max-width:1023px){
+    .video-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .video-grid--five .video-card,
+    .video-grid--five .video-card:nth-last-child(-n+2),
+    .video-grid--four .video-card{grid-column:auto}
+    .video-grid--five .video-card:last-child{grid-column:1/-1}
+  }
+  @media(max-width:1023px){
+    .chapter-card{grid-column:span 6}
+    .chapter-card--lead{grid-column:span 12}
+    .chapter-card--wide{grid-column:span 6}
+  }
+  @media(max-width:767px){
+    .chapter-card,.chapter-card--lead,.chapter-card--wide{grid-column:span 12;min-height:128px}
+    .chapter-card .content-card__body{padding:16px}
+  }
+  @media(max-width:430px){
+    .video-grid{grid-template-columns:minmax(0,1fr)}
+    .video-grid--five .video-card:last-child{grid-column:auto}
+    .review-line{align-items:flex-start}
+  }
+</style>
+
+<link rel="stylesheet" href="../assets/css/video-facade.css">
+<link rel="stylesheet" href="../assets/css/lecture-player.css">
+<link rel="manifest" href="../manifest.webmanifest"><script src="../assets/js/sw-register.js" defer></script>
+<link rel="stylesheet" href="../assets/css/site-shell.css"><script src="../assets/js/site-shell.js"></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/gs/index.html">
+  <meta name="zsb-module" content="math">
+  <meta name="zsb-status" content="ready">
+</head>
+<body>
+<div class="site-shell">
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-brand" href="../index.html">
+      <span class="site-brand__mark" aria-hidden="true">升</span>
+      <span class="site-brand__name">辽宁专升本</span>
+    <span class="sr-only">首页</span></a>
+    <nav class="site-nav" aria-label="高等数学导航">
+      <a class="site-nav__link" href="../index.html">首页</a>
+      <a class="site-nav__link" href="../search.html" data-pagefind-ignore>搜索</a>
+      <a class="site-nav__link is-active" aria-current="page" href="index.html"><span class="site-nav__icon" aria-hidden="true">∫</span><span class="site-nav__label">高等数学</span></a>
+      <a class="site-nav__link" href="practice.html">题库</a>
+      <a class="site-nav__link" href="mindmap.html">导图</a>
+    </nav>
+  </div>
+</header>
+
+<main class="site-main">
+  <div class="site-container">
+    <section class="page-hero">
+      <h1 class="page-title">高等数学</h1>
+    </section>
+
+    <section class="section" aria-labelledby="chapters-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="chapters-title">章节</h2>
+      </div>
+      <div class="chapter-grid">
+        <a class="content-card chapter-card chapter-card--lead" href="gs1.html">
+          <div class="content-card__body">
+            <p class="chapter-number">第一章</p>
+            <h3 class="chapter-title">函数、极限、连续</h3>
+            <div class="chapter-card__action" data-pagefind-ignore><span>进入</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+        <article class="content-card chapter-card is-pending" aria-disabled="true">
+          <div class="content-card__body">
+            <p class="chapter-number">第二章</p>
+            <h3 class="chapter-title">即将开放</h3>
+          </div>
+        </article>
+        <article class="content-card chapter-card is-pending" aria-disabled="true">
+          <div class="content-card__body">
+            <p class="chapter-number">第三章</p>
+            <h3 class="chapter-title">即将开放</h3>
+          </div>
+        </article>
+        <a class="content-card chapter-card chapter-card--wide" href="gs45.html">
+          <div class="content-card__body">
+            <p class="chapter-number">第四章</p>
+            <h3 class="chapter-title">向量代数与空间解析几何</h3>
+            <div class="chapter-card__action" data-pagefind-ignore><span>进入</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+        <a class="content-card chapter-card chapter-card--wide" href="gs45.html">
+          <div class="content-card__body">
+            <p class="chapter-number">第五章</p>
+            <h3 class="chapter-title">多元函数微积分</h3>
+            <div class="chapter-card__action" data-pagefind-ignore><span>进入</span><span aria-hidden="true">→</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="video-one-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="video-one-title">第一章视频</h2>
+      </div>
+      <div class="card-grid video-grid video-grid--five">
+        <a class="content-card video-card" href="gs1.html#point-1">
+          <div class="media-frame"><img data-src="posters/1.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">函数：定义域与基本性质</h3>
+            <div class="video-meta"><span>5:02</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs1.html#point-3">
+          <div class="media-frame"><img data-src="posters/2.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">极限基础：存在条件、未定式、抓大头与化简</h3>
+            <div class="video-meta"><span>3:45</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs1.html#point-5">
+          <div class="media-frame"><img data-src="posters/3.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">无穷小、无穷大与等价替换</h3>
+            <div class="video-meta"><span>3:21</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs1.html#point-7">
+          <div class="media-frame"><img data-src="posters/4.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">两个重要极限、洛必达衔接与渐近线</h3>
+            <div class="video-meta"><span>3:04</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs1.html#point-9">
+          <div class="media-frame"><img data-src="posters/5.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">连续：定义、间断点与连续函数性质</h3>
+            <div class="video-meta"><span>3:25</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="video-fortyfive-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="video-fortyfive-title">第四、五章视频</h2>
+      </div>
+      <div class="card-grid video-grid video-grid--four">
+        <a class="content-card video-card" href="gs45.html#point-37">
+          <div class="media-frame"><img data-src="gs45/posters/01-plane-line.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">平面与直线</h3>
+            <div class="video-meta"><span>5:28</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs45.html#point-40">
+          <div class="media-frame"><img data-src="gs45/posters/02-partial-dz.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">偏导与全微分</h3>
+            <div class="video-meta"><span>5:13</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs45.html#point-43">
+          <div class="media-frame"><img data-src="gs45/posters/03-extremum.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">极值</h3>
+            <div class="video-meta"><span>5:04</span></div>
+          </div>
+        </a>
+        <a class="content-card video-card" href="gs45.html#point-47">
+          <div class="media-frame"><img data-src="gs45/posters/04-double-integral.jpg" alt="" width="960" height="540" loading="lazy" decoding="async"></div>
+          <div class="content-card__body">
+            <h3 class="content-card__title">二重积分</h3>
+            <div class="video-meta"><span>4:57</span></div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="review-title">
+      <div class="section-heading">
+        <h2 class="section-title" id="review-title">复习顺序</h2>
+      </div>
+      <div class="review-line">
+        <a href="gs1.html">第一章</a>
+        <span class="review-arrow" aria-hidden="true">→</span>
+        <a href="gs45.html">第四、五章</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <span>高等数学</span>
+    <nav class="site-footer__links" aria-label="页脚导航">
+      <a href="index.html">目录</a>
+      <a href="practice.html">题库</a>
+      <a href="mindmap.html">导图</a>
+    </nav>
+  </div>
+</footer>
+
+</div>
+<script src="../assets/js/video-facade.js"></script>
+<script src="../assets/js/lecture-player.js" defer></script>
+<script type="module" src="../assets/js/features/topic-kit-navigation.js"></script>
+</body>
+</html>

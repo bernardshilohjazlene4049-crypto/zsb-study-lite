@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1006" viewBox="0 0 600 1006" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:n07-ppp-framing" data-source="notes/network-review.html#n07-ppp-framing">
+<title id="svg-title">10 PPP帧结构与透明传输 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/network-review.html</desc>
+<rect width="100%" height="100%" rx="16" fill="#f6f8fb"/>
+<path d="M 36 74 V 80 H 13 V 849" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 13 135 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 755 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 849 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 176 V 182 H 60 V 647" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 229 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 323 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 431 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 539 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 647 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 890 V 896 H 60 V 943" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 943 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="552" height="54" rx="10" fill="#234b70" stroke="#234b70" stroke-width="1.3"/>
+<text x="39" y="52" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#ffffff">10 PPP帧结构与透明传输</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="45" y="94" width="531" height="82" rx="10" fill="#e6eff8" stroke="#91adc7" stroke-width="1.3"/>
+<text x="60" y="126" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">理解PPP帧的基本字段，</text>
+<text x="60" y="154" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">以及异步字节填充和同步零比特填充。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="77" y="188" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="220" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">典型PPP帧包含起始标志、地址、控制、协议、</text>
+<text x="92" y="248" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">信息、FCS和结束标志等部分。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="77" y="282" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="314" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">PPP中的FCS用于差错检测，</text>
+<text x="92" y="342" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">不能将其与可靠交付混为一谈。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="77" y="376" width="499" height="110" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="408" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">在课堂所述异步转义方式中，</text>
+<text x="92" y="436" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">数据字节7E需要转换为7D 5E，</text>
+<text x="92" y="464" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">数据字节7D需要转换为7D 5D。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="77" y="498" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="530" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">接收端按转义规则恢复原来的数据字节，</text>
+<text x="92" y="558" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">从而避免把数据内容误认成帧界限。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="77" y="592" width="499" height="110" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="624" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">采用比特填充的同步PPP链路中，</text>
+<text x="92" y="652" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">发送端遇到连续5个1，就插入一个0；</text>
+<text x="92" y="680" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">接收端再删除相应填充位。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="45" y="714" width="531" height="82" rx="10" fill="#fff4df" stroke="#d8b87c" stroke-width="1.3"/>
+<text x="60" y="746" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">易错点 字节填充与比特填充是不同的透明传输处理</text>
+<text x="60" y="774" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">方式，不能将7D转义规则直接用于比特填充题。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="45" y="808" width="531" height="82" rx="10" fill="#e5f3ef" stroke="#87b8ac" stroke-width="1.3"/>
+<text x="60" y="840" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">自测 某同步PPP帧的数据部分出现连续5个1。</text>
+<text x="60" y="868" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">发送端为了实现透明传输，下一步应插入哪个比特？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="77" y="902" width="499" height="82" rx="10" fill="#ffffff" stroke="#a8c9c0" stroke-width="1.3"/>
+<text x="92" y="934" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">插入0。发送端在连续5个1之后增加一个填充0，</text>
+<text x="92" y="962" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">接收端按照相同规则识别并去除该填充位。</text>
+</g>
+</svg>

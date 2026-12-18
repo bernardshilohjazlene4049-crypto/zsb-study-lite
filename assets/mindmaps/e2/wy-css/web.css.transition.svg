@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="372" viewBox="0 0 560 372" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.css.transition" data-source="wy/css/transition.html">
+<title id="svg-title">过渡 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 wy/css/transition.html</desc>
+<rect width="100%" height="100%" rx="14" fill="#f6f8fb"/>
+<path d="M 32 78 H 32 V 130 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 32 78 H 32 V 209 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 236 H 64 V 288 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="24" width="512" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.5"/>
+<text x="280" y="51" text-anchor="middle" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">过渡</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="44" y="90" width="492" height="80" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="116" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">过渡：属性值变化时平滑动画。 transition:</text>
+<text x="60" y="144" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">属性 时长 速度曲线 延迟 。</text>
+</g>
+<g data-node="2" data-depth="1">
+<rect x="44" y="182" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="209" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">考试提醒</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="76" y="248" width="460" height="80" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="274" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">只有「可计算」的属性才能平滑过渡（如</text>
+<text x="92" y="302" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">color、width）；display 不行。</text>
+</g>
+<text data-mark="thin" x="536" y="352" text-anchor="end" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="16" fill="#80551c">原稿较薄</text>
+</svg>

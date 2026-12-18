@@ -1,0 +1,52 @@
+/* 讲义中的示例、条件和推导。数学图形保留完整负半轴。 */
+.exam .study-room .lesson-answer .lab-note {
+  border-top:1px solid var(--room-line); padding-top:13px; margin-top:13px; text-wrap:pretty;
+}
+.exam .room-lesson .lesson-answer .lesson-extra:empty+[role=status] .lesson-sum:first-child { margin-top:0; padding-top:0; border:0; }
+.exam .study-room .lab-choices:first-child { margin-top:0; }
+.exam .study-room .demo-panel .lesson-stage .lab-choices button { font-size:15px; }
+.exam .study-room .lesson-range input { --track:linear-gradient(90deg,var(--room-light) 0,var(--room-main) var(--pc),var(--room-weak) var(--pc)); }
+.exam .study-room .lesson-guide .lesson-rule { line-height:1.66; }
+.exam .study-room .lesson-stage .demo-code { background:linear-gradient(123deg,var(--wash),var(--room-weak)); color:var(--room-base); }
+.exam .study-room .lesson-stage .demo-label { color:var(--tone); }
+.exam .study-room .lesson-answer .lab-output>strong { display:block; margin-top:8px; }
+.exam .study-room .lesson-answer .lab-output { overflow-wrap:anywhere; }
+.exam .room-lesson[data-topic=calculus] .lesson-answer .lesson-equation { align-items:center; }
+.exam .room-lesson .lesson-expression { font-size:clamp(17px,5vw,23px); }
+.study-room .ref-locks { display:grid; gap:0; margin:6px 0 12px; }
+.exam .study-room .ref-locks .ref-switch { display:grid; grid-template-columns:1fr 1.3fr 44px; min-height:50px; gap:6px; align-items:center; text-align:left; font-weight:560; color:var(--room-base); }
+.exam .study-room .ref-switch+.ref-switch { border-top:1px solid var(--room-line); border-radius:0; }
+.exam .study-room .ref-switch code { font-size:clamp(14px,3.9vw,16px); letter-spacing:-.03em; }
+.ref-switch i { width:44px; height:26px; padding:2px; border-radius:17px; background:#848b996e; display:block; }
+.ref-switch i:before { content:""; display:block; background:white; box-shadow:0 1px 3px #193b553d; width:22px; height:22px; border-radius:50%; }
+.ref-switch[aria-checked=true] i { background:var(--room-main); }
+.ref-switch[aria-checked=true] i:before { transform:translateX(18px); }
+.exam .study-room .lab-body .lab-cells :is(th,td) { text-align:center; }
+.exam .study-room .lab-body .lab-cells td button { min-height:45px; width:100%; color:var(--room-text); }
+.exam .study-room .lab-body .lab-cells td.lab-origin { color:var(--tone); font-weight:660; background:var(--wash); box-shadow:inset 0 0 0 1.7px currentColor; }
+.exam .study-room .lab-body .lab-cells td button[aria-pressed=true] { background:var(--room-main); color:white; }
+.exam .study-room .lab-body .lab-cells td:focus-within { position:relative; z-index:2; }
+.exam .study-room .lab-body .lab-cells td button:focus-visible { outline-offset:-3px; }
+.exam .study-room .lesson-stage .lesson-steps,.exam .study-room .lesson-answer .lesson-steps { gap:6px; }
+@media(max-width:930px) {
+  .exam .room-lesson:is([data-topic=calculus],[data-topic=join],[data-topic=bits],[data-topic=loop],[data-topic=clause],[data-topic=box]) .lesson-stage {
+    background:none; box-shadow:none; padding:2px 5px 4px;
+  }
+  .exam .room-lesson .lesson-stage .lab-choices { margin-bottom:16px; }
+  .exam .room-lesson .visual-demo .lesson-stage .lab-choices { background:var(--room-shine); }
+  .exam .room-lesson .visual-demo .lesson-stage .lab-choices button[aria-pressed=true] { box-shadow:0 2px 9px #0f254715,inset 0 1px 1px #fff6; }
+  .exam .room-lesson .lesson-stage .lesson-range { margin:10px 0 0; }
+  .exam .room-lesson .lesson-stage .loop-source { background:var(--room-glass); border-radius:18px; padding:14px 7px; }
+  .exam .room-lesson .lesson-stage .demo-plot { background:none; }
+  .exam .room-lesson .lesson-stage .bit-controls [aria-pressed=false] b { background:var(--room-glass); }
+  .exam .room-lesson .lesson-stage .word-buttons button[aria-pressed=false] { background:var(--room-glass); }
+}
+@media(max-width:374px) {
+  .exam .study-room .demo-panel .lesson-stage .lab-choices button { font-size:13px; }
+  .exam .study-room .ref-locks .ref-switch { font-size:14px; }
+  .exam .study-room .ref-locks .ref-switch code { font-size:13px; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .ref-switch i:before { transition:transform .19s cubic-bezier(.2,.7,.2,1); }
+  .ref-switch i { transition:background-color .19s; }
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1216" viewBox="0 0 690 1216" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:form-structure-ownership" data-source="notes/web-review.html#form-structure-ownership">
+<title id="svg-title">10 表单结构、提交目标与控件归属 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 1011" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 868 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 1011 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 725" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 243 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 356 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 469 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 597 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 725 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1068 V 1139" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1139 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">10 表单结构、提交目标与控件归属</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">理解form的职责和合法结构，避免将表单布局、字段</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">名称和数据处理混为一谈。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">form用于组织一组具有提交关系的表单控件，acti</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">on指定提交目标，method通常指定GET或POST</text>
+<text x="138" y="279" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">等提交方式。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="314" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">表单中的提示信息、可输入控件及提交按钮各有职责，</text>
+<text x="138" y="377" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">表单结构不等同于接收数据的服务器程序。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="412" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">form内部可以包含合法的布局容器；使用表格进行教</text>
+<text x="138" y="475" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">学演示时，可以让form包住整张table，并把输入</text>
+<text x="138" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">控件放进单元格。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="540" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">不能把form开始或结束标签随意插入table与tr</text>
+<text x="138" y="603" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">或td之间，也不能将一个form嵌套在另一个form</text>
+<text x="138" y="633" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">内部。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="668" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="701" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">具有form属性的表单关联控件可以通过某个表单的i</text>
+<text x="138" y="731" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">d建立归属，即使该控件在DOM结构中不位于表单内</text>
+<text x="138" y="761" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">部；单个控件在同一时刻只有一个表单拥有者。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="796" width="594" height="144" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="829" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 课堂中关于一个控件可从属多个表单的历史表</text>
+<text x="90" y="859" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">述存在歧义。现代HTML应区分一个控件可以重新指</text>
+<text x="90" y="889" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">定表单归属，与同时归属于多个表单这两种不同情况；</text>
+<text x="90" y="919" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">后者不是普通表单控件的规则。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="954" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="987" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 页面有两个表单，id 分别是 f1 和 f2。</text>
+<text x="90" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">一个位于这两个表单元素之外的输入控件设置了 for</text>
+<text x="90" y="1047" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">m=&quot;f1&quot;。它也会归属 f2 吗？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="1082" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="1115" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">不会。该控件通过form=f1明确关联id为f1的表</text>
+<text x="138" y="1145" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">单。仅因为页面存在f2，并不会同时产生第二个表单</text>
+<text x="138" y="1175" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">拥有者。</text>
+</g>
+</svg>

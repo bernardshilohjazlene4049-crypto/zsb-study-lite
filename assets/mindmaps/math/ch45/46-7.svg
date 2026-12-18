@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="46-7">
+<title id="title">46-7 · 练习可视化讲解</title>
+<desc id="desc">I1=∬_D1(x²+y²), I2=∬_D2(x²+y²)，D1:|x|≤1,|y|≤1，D2:|x|≤2,|y|≤2，比较 A.I1&gt;I2 B.I1&lt;I2 C.I1=I2 D.无法确定
+\(D_1\subset D_2\) 且 \(x^2+y^2\ge0\)。**答：B（\(I_1&lt;I_2\)）**
+B（\(I_1&lt;I_2\)）</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">46-7  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">I1=∬_D1(x²+y²), I2=∬_D2(x²+y²)，D1:|x|≤1,|y|≤1，D2:|x|</text>
+<text x="58" y="214" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">≤2,|y|≤2，比较 A.I1&gt;I2 B.I1&lt;I2 C.I1=I2 D.无法确定</text>
+<rect x="36" y="264" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="297" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 304)">
+<polygon points="152.00,188.00 308.00,188.00 308.00,32.00 152.00,32.00" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<polygon points="191.00,149.00 269.00,149.00 269.00,71.00 191.00,71.00" fill="#79b8ad" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="110.00" x2="394.00" y2="110.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="230.00" y1="201.00" x2="230.00" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="116.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="238.0" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="236.0" y="129.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">D₁ ⊂ D₂</text>
+</g>
+<rect x="36" y="552" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="587" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∬1=面积；常系数提出；区域可加；奇函数对称区域积分为 0；</text>
+<text x="58" y="654" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">估值用 m,M 乘面积；比较看被积函数大小。</text>
+<rect x="36" y="704" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="739" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">D₁⊂ D₂ 且 x²+y²≥0。答：B（I₁&lt;I₂）</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">B（I₁&lt;I₂）</text>
+</g>
+</svg>

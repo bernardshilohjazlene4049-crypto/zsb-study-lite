@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1096" viewBox="0 0 690 1096" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:html-table-structure" data-source="notes/web-review.html#html-table-structure">
+<title id="svg-title">04 HTML表格结构、标题与单元格 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 891" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 763 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 891 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 650" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 326 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 424 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 537 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 650 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 948 V 1019" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1019 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">04 HTML表格结构、标题与单元格</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">理解表格的层次结构、表头和数据单元格，并掌握水平</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">和垂直对齐的区别。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">table是表格容器，tr表示行，th通常表示表头单</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">元格，td表示数据单元格。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">caption可为表格提供整体标题，表头单元格应根</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">据数据关系表达正确的语义。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="382" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">一个三行三列表格可以由三个tr组织，每个常规行包</text>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">含三个单元格；跨行、跨列时需要另外计算实际布局。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="480" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="513" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">text-align主要控制单元格内行内内容的水平对</text>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">齐，vertical-align可用于控制表格单元格内</text>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">容的垂直对齐。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="608" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="641" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">样式可以作用于表格、行或单元格，但最终显示效果取</text>
+<text x="138" y="671" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">决于CSS层叠、继承及属性本身的适用规则。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="706" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="739" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 th和td的区别不仅是默认加粗或居中，前者</text>
+<text x="90" y="769" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">还具有表头语义。不能认为表格、行、单元格之间所有</text>
+<text x="90" y="799" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">CSS属性都会自动继承。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="834" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="867" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 需要绘制一个两行两列的数据表格，其中第一行</text>
+<text x="90" y="897" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">是字段名称，第二行是对应数据。应使用几个tr，第</text>
+<text x="90" y="927" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">一行适合使用哪种单元格？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="962" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="995" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">使用2个tr。第一行适合使用2个th表示表头，第二</text>
+<text x="138" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">行使用2个td表示数据。表头与数据的关联还应符合</text>
+<text x="138" y="1055" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">实际内容结构。</text>
+</g>
+</svg>

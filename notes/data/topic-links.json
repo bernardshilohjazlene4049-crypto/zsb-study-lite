@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "disclaimer": "原图与例题只依据当前课堂清单、文件名和已经核对的页面内容建立关联；待补高清资料不推导不可见细节。",
+  "topics": {
+    "net.s11": {
+      "sourceIds": ["net-n34", "net-n35", "net-n39", "net-n40", "net-n41", "net-n43"],
+      "exampleIds": ["eg-ip-1", "eg-ip-2"]
+    },
+    "net.s21": {
+      "sourceIds": ["net-n03", "net-n07", "net-n09", "net-n10", "net-n11", "net-n12", "net-n14", "net-n17", "net-n19", "net-n20", "net-n21"],
+      "exampleIds": ["eg-cidr-1", "eg-cidr-2"]
+    },
+    "net.s31": {
+      "sourceIds": ["net-n05", "net-n06", "net-n08", "net-n13", "net-n15", "net-n16", "net-n22", "net-n23", "net-n24", "net-n25", "net-n26", "net-n27", "net-n28", "net-n29", "net-n30", "net-n31", "net-n32", "net-n33", "net-n37", "net-h01", "net-h02", "net-h03"],
+      "exampleIds": ["eg-subnet-1", "eg-subnet-2"]
+    },
+    "net.s41": {
+      "sourceIds": ["net-n36", "net-n38", "net-n42", "net-n44", "net-h04"],
+      "exampleIds": ["eg-fragments-1"]
+    },
+    "net.s51": {
+      "sourceIds": ["net-n01", "net-n02", "net-n04"],
+      "exampleIds": ["eg-ipv6-1"]
+    },
+    "web.class.css": {
+      "sourceIds": ["web-n01", "web-n02", "web-n03", "web-n04"],
+      "exampleIds": ["eg-css-1", "eg-css-2"]
+    },
+    "web.class.text": {
+      "sourceIds": ["web-n05", "web-n06", "web-n09", "web-n10"],
+      "exampleIds": ["eg-text-1", "eg-text-2"]
+    },
+    "web.class.selectors": {
+      "sourceIds": ["web-n07", "web-n08"],
+      "exampleIds": ["eg-selectors-1"]
+    },
+    "web.class.forms": {
+      "sourceIds": ["web-n11", "web-n12"],
+      "exampleIds": ["eg-forms-1"]
+    },
+    "web.class.widgets": {
+      "sourceIds": ["web-n13", "web-n14"],
+      "exampleIds": ["eg-widgets-1"]
+    }
+  },
+  "examples": [
+    {
+      "id": "eg-ip-1",
+      "topicId": "net.s11",
+      "subjectId": "network",
+      "title": "例 1：IPv4 地址类别判断",
+      "href": "network.html#eg-ip-1",
+      "sourceIds": ["net-n39", "net-n40", "net-n35"]
+    },
+    {
+      "id": "eg-ip-2",
+      "topicId": "net.s11",
+      "subjectId": "network",
+      "title": "例 2：私有地址范围判断",
+      "href": "network.html#eg-ip-2",
+      "sourceIds": ["net-n41", "net-n34"]
+    },
+    {
+      "id": "eg-cidr-1",
+      "topicId": "net.s21",
+      "subjectId": "network",
+      "title": "例 3：140.120.84.24/20 地址块计算",
+      "href": "network.html#eg-cidr-1",
+      "sourceIds": ["net-n10", "net-n12"]
+    },
+    {
+      "id": "eg-cidr-2",
+      "topicId": "net.s21",
+      "subjectId": "network",
+      "title": "例 4：86.32/12 网络前缀匹配",
+      "href": "network.html#eg-cidr-2",
+      "sourceIds": ["net-n09"]
+    },
+    {
+      "id": "eg-subnet-1",
+      "topicId": "net.s31",
+      "subjectId": "network",
+      "title": "例 5：136.23.12.64/26 等分 4 个子网",
+      "href": "network.html#eg-subnet-1",
+      "sourceIds": ["net-n06", "net-n27"]
+    },
+    {
+      "id": "eg-subnet-2",
+      "topicId": "net.s31",
+      "subjectId": "network",
+      "title": "例 6：30.138.118.0/23 多网段地址分配",
+      "href": "network.html#eg-subnet-2",
+      "sourceIds": ["net-n05", "net-n08", "net-h03"]
+    },
+    {
+      "id": "eg-fragments-1",
+      "topicId": "net.s41",
+      "subjectId": "network",
+      "title": "例 7：4000 字节 IPv4 数据报分片",
+      "href": "network.html#eg-fragments-1",
+      "sourceIds": ["net-n38", "net-n44", "net-h04"]
+    },
+    {
+      "id": "eg-ipv6-1",
+      "topicId": "net.s51",
+      "subjectId": "network",
+      "title": "IPv6 基本首部长度与结构自测",
+      "href": "network.html#eg-ipv6-1",
+      "sourceIds": ["net-n01", "net-n02", "net-n04"]
+    },
+    {
+      "id": "eg-css-1",
+      "topicId": "web.class.css",
+      "subjectId": "web_design",
+      "title": "链接悬停状态的字体设置自测",
+      "href": "web.html#eg-css-1",
+      "sourceIds": ["web-n02"]
+    },
+    {
+      "id": "eg-css-2",
+      "topicId": "web.class.css",
+      "subjectId": "web_design",
+      "title": "外部、内部与行内样式的使用场景",
+      "href": "web.html#eg-css-2",
+      "sourceIds": ["web-n01", "web-n03", "web-n04"]
+    },
+    {
+      "id": "eg-text-1",
+      "topicId": "web.class.text",
+      "subjectId": "web_design",
+      "title": "text-overflow 省略号组合条件",
+      "href": "web.html#eg-text-1",
+      "sourceIds": ["web-n05"]
+    },
+    {
+      "id": "eg-text-2",
+      "topicId": "web.class.text",
+      "subjectId": "web_design",
+      "title": "nowrap 与 pre-wrap 的区别",
+      "href": "web.html#eg-text-2",
+      "sourceIds": ["web-n09", "web-n10"]
+    },
+    {
+      "id": "eg-selectors-1",
+      "topicId": "web.class.selectors",
+      "subjectId": "web_design",
+      "title": ":not(.tip) 匹配范围自测",
+      "href": "web.html#eg-selectors-1",
+      "sourceIds": ["web-n07", "web-n08"]
+    },
+    {
+      "id": "eg-forms-1",
+      "topicId": "web.class.forms",
+      "subjectId": "web_design",
+      "title": "表外 input 通过 form 属性关联表单",
+      "href": "web.html#eg-forms-1",
+      "sourceIds": ["web-n11", "web-n12"]
+    },
+    {
+      "id": "eg-widgets-1",
+      "topicId": "web.class.widgets",
+      "subjectId": "web_design",
+      "title": "datalist 的 list 与 id 对应关系",
+      "href": "web.html#eg-widgets-1",
+      "sourceIds": ["web-n13", "web-n14"]
+    }
+  ]
+}

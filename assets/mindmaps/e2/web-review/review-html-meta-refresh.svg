@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1126" viewBox="0 0 690 1126" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:html-meta-refresh" data-source="notes/web-review.html#html-meta-refresh">
+<title id="svg-title">01 HTML文档头部与meta刷新 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 921" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 793 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 921 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 665" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 326 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 424 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 537 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 665 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 978 V 1049" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1049 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">01 HTML文档头部与meta刷新</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">认识meta刷新指令的主要属性及浏览器行为，并了解</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">现代网页对自动跳转的使用限制。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">meta属于文档元数据内容，常放在head中，用来提</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">供页面相关信息或特定处理指令。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">http-equiv设为refresh时，content中的</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">秒数可以指定浏览器刷新当前页面的等待时间。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="382" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">content只包含秒数时表示刷新当前页面；同时提</text>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">供url目标时表示等待指定秒数后跳转。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="480" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="513" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">课堂示例中的content=10表示等待约10秒，co</text>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">ntent=0并指定url表示无需额外等待后进行跳转</text>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="608" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="641" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">现代网站的常规页面迁移更适合使用服务器HTTP重定</text>
+<text x="138" y="671" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">向；自动刷新和延时跳转可能影响阅读、可访问性及用</text>
+<text x="138" y="701" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">户操作。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="736" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="769" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 不能把http-equiv=refresh当作所</text>
+<text x="90" y="799" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">有HTTP重定向的通用实现，也不建议为了展示这一语</text>
+<text x="90" y="829" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">法而让学习页面真实自动跳走。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="864" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="897" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 页面head中的meta配置为http-equiv=</text>
+<text x="90" y="927" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">refresh，content为10且不包含url。浏览</text>
+<text x="90" y="957" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">器通常会执行什么操作？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="992" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">浏览器通常在约 10 秒后重新载入当前页面。请求里</text>
+<text x="138" y="1055" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">未提供新的目标 URL；页面重载后如果仍保留同一配</text>
+<text x="138" y="1085" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">置，计时会再次开始。</text>
+</g>
+</svg>

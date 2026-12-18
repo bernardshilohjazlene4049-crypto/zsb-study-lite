@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="1218" viewBox="0 0 800 1218" role="img" aria-labelledby="title desc" data-practice-id="9-1">
+  <title id="title">9-1 · 随堂题分步图解</title>
+  <desc id="desc">在 32 位系统中，已知 int a = 10; double d = 3.14; int *p1 = &amp;a; double *p2 = &amp;d; void *p3 = &amp;a; 则下列说法错误的是（ ）。</desc>
+  <rect width="800" height="1218" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">9-1 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="108" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">在 32 位系统中，已知 int a = 10; double d = 3.14; int *p1 = </text>
+    <text x="60" y="186" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">&amp;a; double *p2 = &amp;d; void *p3 = &amp;a; 则下列说法错误的是（ </text>
+    <text x="60" y="214" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="256" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="278" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="294" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="324" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. sizeof(p1) 与 sizeof(p2) 的值相等，均为 4 字节</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="354" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="384" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. p1 + 1 跨过 4 字节，p2 + 1 跨过 8 字节</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="414" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="444" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. 可以直接执行 *p3 = 20; 修改变量 a 的值</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="474" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="504" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. p3 使用前必须先强制类型转换为 (int *) 再取内容</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="546" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="568" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="584" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="614" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 对：32 位系统下任何类型指针本身大小均为 4 字节。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 638 V 652 M 394 646 L 400 652 L 406 646" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="656" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="686" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 对：指向什么 +1 就跳过什么：p1 指向 int(4B)，p2 指向 </text>
+    <text x="60" y="714" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">double(8B)。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 738 V 752 M 394 746 L 400 752 L 406 746" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="756" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="786" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 错：p3 是 void* 万能指针，无明确指向宽度，不能直接 *p3。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 810 V 824 M 394 818 L 400 824 L 406 818" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="828" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="858" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 对：需写成 *(int *)p3 = 20; 才合法。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="900" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="922" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="938" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="968" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="1010" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="1032" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示</text>
+  </g>
+  <g data-part="note">
+    <rect x="40" y="1048" width="720" height="136" rx="12" fill="#fff5e4" stroke="#d9ac63"/>
+    <text x="60" y="1078" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示：题目按常见 32 位实现（int 4 字节、double 8 字节、</text>
+    <text x="60" y="1106" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">相应指针 4 字节）作答。void* 不可直接用于本题的解引用，</text>
+    <text x="60" y="1134" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">但也可先隐式转换为 int* 指针变量，不是任何使用都必须强制转换</text>
+    <text x="60" y="1162" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">。原答案不变。</text>
+  </g>
+</svg>

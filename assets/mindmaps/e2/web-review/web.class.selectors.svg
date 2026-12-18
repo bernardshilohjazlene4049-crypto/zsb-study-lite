@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="916" viewBox="0 0 690 916" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.class.selectors" data-source="notes/web.html#selectors">
+<title id="svg-title">`:root` 与 `:not` 选择器 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 756" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 213 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 409 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 756 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 240 V 311" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 311 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 436 V 673" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 507 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 605 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 673 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 798 V 854" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 854 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">`:root` 与 `:not` 选择器</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">`:root` 指向文档根元素，`:not(...)` 匹</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">配参数条件之外的元素。</text>
+</g>
+<g data-node="2" data-depth="1">
+<rect x="72" y="186" width="594" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">`:root`</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="254" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="287" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">匹配文档的根元素，HTML 中就是 `&lt;html&gt;`。</text>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">常用来声明全局 CSS 自定义属性，让变量在整个文</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">档中可继承。</text>
+</g>
+<g data-node="4" data-depth="1">
+<rect x="72" y="382" width="594" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">`:not()`</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="450" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="483" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">否定伪类，排除括号中的选择器。例如 `:not(p)</text>
+<text x="138" y="513" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">` 选择不是段落的元素。它会影响“哪些元素获得样</text>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">式”，并不会删除被排除元素。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="578" width="546" height="54" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="611" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">普通段落：符合选择器，显示绿色强调。</text>
+</g>
+<g data-node="7" data-depth="2">
+<rect x="120" y="646" width="546" height="54" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="679" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">带 .is-excluded：被排除，不显示绿色强调。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="714" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="747" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测：`:not(.tip)` 会不会选择 class 包</text>
+<text x="90" y="777" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">含 `tip` 的元素？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="812" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="845" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">不会。它匹配没有 `.tip` 类的元素。若要给 `</text>
+<text x="138" y="875" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">.tip` 设置样式，应直接使用 `.tip`。</text>
+</g>
+</svg>

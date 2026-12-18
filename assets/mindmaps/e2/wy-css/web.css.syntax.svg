@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="478" viewBox="0 0 560 478" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.css.syntax" data-source="wy/css/syntax.html">
+<title id="svg-title">CSS 语法 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 wy/css/syntax.html</desc>
+<rect width="100%" height="100%" rx="14" fill="#f6f8fb"/>
+<path d="M 32 78 H 32 V 117 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 144 H 64 V 210 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 32 78 H 32 V 303 H 44" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 330 H 64 V 369 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 52 330 H 64 V 435 H 76" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="24" width="512" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.5"/>
+<text x="280" y="51" text-anchor="middle" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">CSS 语法</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="44" y="90" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="117" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">重点</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="76" y="156" width="460" height="108" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="182" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">一条 CSS 规则 = 选择器 + 声明块</text>
+<text x="92" y="210" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">。声明块里是「属性: 值;」，多条用分号隔开</text>
+<text x="92" y="238" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">。</text>
+</g>
+<g data-node="3" data-depth="1">
+<rect x="44" y="276" width="492" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.5"/>
+<text x="60" y="303" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="700" fill="#214765">考试提醒</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="76" y="342" width="460" height="54" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="369" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">语法： 选择器 { 属性: 值; } 。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="76" y="408" width="460" height="54" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.5"/>
+<text x="92" y="435" text-anchor="start" dominant-baseline="middle" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#24384b">属性与值之间用英文冒号，声明以分号结束。</text>
+</g>
+</svg>

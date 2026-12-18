@@ -1,0 +1,71 @@
+/* 辽宁专升本 · shared video controls. Styles are isolated under .zlp. */
+.zlp{--zlp-ink:#f7f8fa;--zlp-slate:#bfc7d4;--zlp-accent:#60a5fa;--zlp-outline:rgba(255, 255, 255, .15);position:relative;width:100%;max-width:100%;min-width:0;isolation:isolate;color:var(--zlp-ink);font-family:inherit}
+.zlp *, .zlp *::before,.zlp *::after{box-sizing:border-box}
+.zlp__screen{position:relative;overflow:hidden;border-radius:12px;background:#11141c;aspect-ratio:16/9;touch-action:manipulation}
+.zlp__screen video{position:absolute!important;inset:0!important;display:block!important;width:100%!important;height:100%!important;max-height:none!important;object-fit:contain!important;aspect-ratio:auto!important;border-radius:0!important;background:#1e3a8a!important;cursor:pointer}
+.zlp__screen video::cue{color:#fff;background:rgba(17, 19, 24, .82);font-size:90%}
+.zlp__screen video:focus-visible{outline:2px solid #60a5fa;outline-offset:-3px}
+.zlp__center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(.95);display:grid;place-items:center;width:56px;height:56px;border:1px solid rgba(255, 255, 255, .34);border-radius:50%;background:rgba(29, 78, 216, .65);color:#fff;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;backdrop-filter:blur(12px)}
+.zlp--show .zlp__center{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+.zlp--playing .zlp__center{opacity:0;pointer-events:none}
+.zlp__center svg,.zlp__icon svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+.zlp__center svg{width:23px;height:23px;fill:currentColor;stroke:none}
+.zlp__controls{position:absolute;z-index:5;left:8px;right:8px;bottom:8px;display:flex;align-items:center;gap:7px;min-height:44px;padding:5px 7px 5px 6px;border:1px solid var(--zlp-outline);border-radius:11px;background:rgba(17, 19, 24, .88);box-shadow:0 6px 25px rgba(17, 19, 24, .14);backdrop-filter:blur(18px);opacity:0;pointer-events:none;transform:translateY(6px);transition:opacity .18s,transform .18s}
+.zlp--show .zlp__controls,.zlp.zlp--keyboard:focus-within .zlp__controls,.zlp--menu .zlp__controls{opacity:1;pointer-events:auto;transform:translateY(0)}
+.zlp__icon{display:inline-grid;place-items:center;flex:none;border:0;border-radius:8px;background:transparent;color:inherit;width:34px;height:34px;padding:0;cursor:pointer}
+.zlp__icon:hover,.zlp__icon[aria-expanded=true]{background:rgba(255, 255, 255, .13)}
+.zlp__icon:focus-visible,.zlp__rate:focus-visible,.zlp__custom:focus-visible,.zlp__seek:focus-visible,.zlp__volume:focus-visible,.zlp__center:focus-visible{outline:2px solid #dbeafe;outline-offset:2px}
+.zlp__time{color:#d8dee6;white-space:nowrap;font:500 11px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.zlp__seek{flex:1;min-width:22px;accent-color:#60a5fa;cursor:pointer;height:24px;margin:0}
+.zlp__volume{width:54px;min-width:30px;accent-color:#60a5fa;cursor:pointer}
+.zlp__speed-button{font-size:12px;white-space:nowrap;font-weight:620;font-variant-numeric:tabular-nums;width:auto;min-width:46px;padding:0 7px}
+.zlp__speed{position:absolute;z-index:8;right:5px;bottom:calc(100% + 9px);width:206px;padding:12px;border:1px solid rgba(29, 78, 216, .95);border-radius:13px;background:#fff;color:#1e3a8a;box-shadow:0 16px 42px rgba(29, 78, 216, .18);display:none}
+.zlp--menu .zlp__speed{display:block}
+.zlp__rates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.zlp__rate{border:1px solid #d8dee6;border-radius:8px;background:#f7f8fa;color:#2d333d;min-height:35px;cursor:pointer;font:600 12px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+.zlp__rate:hover{background:#eef1f6}
+.zlp__rate[aria-pressed=true]{border-color:#bfdbfe;background:#eff4ff;color:#1e3a8a}
+.zlp__rate-label{font-size:12px;font-weight:600;display:block;margin:13px 0 7px;color:#2d333d}
+.zlp__custom-row{display:flex;align-items:center;gap:8px}
+.zlp__custom{width:100%;min-width:0;border:1px solid #bfc7d4;background:#fff;border-radius:8px;padding:9px;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#1e3a8a;font-variant-numeric:tabular-nums}
+.zlp__apply{min-width:46px;border:0;border-radius:8px;background:#1d4ed8;color:#fff;cursor:pointer;min-height:37px;font:600 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.zlp__apply:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+.zlp__captions[aria-pressed=true]{background:rgba(29, 78, 216, .23);color:#dbeafe}
+.zlp__hidden{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important}
+@media(hover:hover){.zlp__screen:hover .zlp__center:not(:disabled){opacity:1;pointer-events:auto}.zlp--playing .zlp__screen:hover .zlp__center{opacity:0;pointer-events:none}}
+@media(max-width:600px){.zlp__screen{border-radius:10px}.zlp__controls{position:relative;left:auto;right:auto;bottom:auto;margin-top:7px;border:1px solid #dbeafe;border-radius:11px;background:#f7f8fa;box-shadow:none;backdrop-filter:none;color:#1e3a8a;padding:5px;gap:4px}.zlp__time{color:#1d4ed8;font-size:10px}.zlp__icon{width:31px;height:35px}.zlp__icon:hover,.zlp__icon[aria-expanded=true]{background:#eff4ff}.zlp__volume{display:none}.zlp__speed{bottom:calc(100% + 8px);right:0}.zlp__seek{min-width:32px}.zlp__speed-button{min-width:41px}.zlp__controls{display:flex}.zlp--idle:not(.zlp--keyboard):not(.zlp--show):not(.zlp--menu) .zlp__controls,.zlp--playing:not(.zlp--keyboard):not(.zlp--show):not(.zlp--menu) .zlp__controls{position:absolute;visibility:hidden}.zlp--show .zlp__controls,.zlp.zlp--keyboard:focus-within .zlp__controls,.zlp--menu .zlp__controls{position:relative;visibility:visible;opacity:1;pointer-events:auto;transform:none}.zlp__center{width:48px;height:48px}.zlp__speed{box-shadow:0 8px 30px rgba(29, 78, 216, .18)}}
+@media(max-width:355px){.zlp__time{display:none}.zlp__controls{gap:2px}}
+@media(prefers-reduced-motion:reduce){.zlp__center,.zlp__controls{transition:none!important;transform:none!important}.zlp__center{transform:translate(-50%,-50%)!important}}
+/* Existing facade containers used to clip custom panels. Activated facades must expand naturally. */
+.zsb-video.zlp--facade-active{overflow:visible!important;aspect-ratio:auto!important;height:auto!important}
+.zsb-video.zlp--facade-active>.zlp{position:relative!important;inset:auto!important;width:100%;height:auto!important}
+.zsb-video.zlp--facade-active .zlp__screen{aspect-ratio:16/9!important;height:auto!important}
+@media(max-width:600px){.zlp__speed{position:relative;right:auto;bottom:auto;width:100%;margin-top:7px;box-shadow:0 8px 20px rgba(29, 78, 216, .1)}.zsb-video.zlp--facade-active .zlp__controls{bottom:auto!important}}
+
+/* 修复：中心按钮同时带有 .zlp__icon，后出现的 34×34 / 圆角 8px 会盖掉设计里的 56px 圆形。 */
+.zlp__center.zlp__icon{width:56px;height:56px;border-radius:50%;background:rgba(29, 78, 216, .65);border:1px solid rgba(255, 255, 255, .34)}
+@media(max-width:600px){.zlp__center.zlp__icon{width:48px;height:48px}}
+/* 与 .zsb-video.zlp--facade-active 相同：带固定比例和 overflow 的容器不要裁切下方控件和倍速面板。 */
+.media-frame:has(.zlp),.vthumb:has(.zlp),.video-frame:has(.zlp){overflow:visible!important;aspect-ratio:auto!important;height:auto!important}
+/* 修复：原稿把倍速面板放在整个播放器上方（bottom:100%），靠近页面顶部时会飞出视口，也被圆角容器 overflow:clip 裁掉。改为落在控制条上方、播放器内侧右侧。手机端仍用下方展开。 */
+@media(min-width:601px){.zlp__speed{bottom:calc(8px + 44px + 9px)}}
+/* 修复：封面 .zsb-video button 是绝对定位铺满容器的大播放键；增强后控件和倍速面板里的 button 也会被这条规则铺满，互相叠在一起。 */
+.zsb-video.zlp--facade-active .zlp button{position:static;inset:auto;width:auto;height:auto;background:transparent;color:inherit;display:inline-grid;box-shadow:none}
+.zsb-video.zlp--facade-active .zlp .zlp__icon{width:34px;height:34px}
+.zsb-video.zlp--facade-active .zlp .zlp__speed-button{width:auto;min-width:46px;height:34px;padding:0 7px}
+.zsb-video.zlp--facade-active .zlp__center,
+.zsb-video.zlp--facade-active .zlp__center.zlp__icon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:56px;height:56px;display:grid;background:rgba(29, 78, 216, .65);border:1px solid rgba(255, 255, 255, .34);border-radius:50%;color:#fff}
+.zsb-video.zlp--facade-active .zlp .zlp__apply{display:inline-flex;align-items:center;justify-content:center;min-width:46px;min-height:37px;background:#1d4ed8;color:#fff}
+.zsb-video.zlp--facade-active .zlp .zlp__rate{display:inline-flex;align-items:center;justify-content:center;min-height:35px;width:auto;background:#f7f8fa;color:#2d333d}
+@media(max-width:600px){
+  .zsb-video.zlp--facade-active .zlp .zlp__icon{width:31px;height:35px}
+  .zsb-video.zlp--facade-active .zlp .zlp__speed-button{width:auto;min-width:41px}
+  .zsb-video.zlp--facade-active .zlp__center,
+  .zsb-video.zlp--facade-active .zlp__center.zlp__icon{width:48px;height:48px}
+  .zsb-video.zlp--facade-active .zlp__icon:hover,
+  .zsb-video.zlp--facade-active .zlp__icon[aria-expanded=true]{background:#eff4ff}
+}
+/* 修复：控件条出现时（≤600px 时控件条落到画面下方，>600px 时叠在画面底部），
+   封面右下角的 .dur 时长标签会压住控件条最右侧的全屏按钮。控件条内已有时长显示，
+   所以控件可见时隐藏封面标签；控件隐藏时标签仍留在封面右下角。 */
+:is(.vthumb,.media-frame,.video-frame):has(.zlp--show,.zlp--menu,.zlp--keyboard:focus-within)>.dur{display:none}

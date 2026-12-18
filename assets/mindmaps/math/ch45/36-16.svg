@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="921" viewBox="0 0 800 921" role="img" aria-labelledby="title desc" data-practice-id="36-16">
+<title id="title">36-16 · 练习可视化讲解</title>
+<desc id="desc">以 a=(1,0,-1), b=(0,1,2) 为邻边的平行四边形面积
+平行四边形面积 \(|a\times b|=\sqrt6\)。**答：\(\sqrt6\)**
+\(\sqrt6\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="921" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">36-16  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">以 a=(1,0,-1), b=(0,1,2) 为邻边的平行四边形面积</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<polygon points="220.00,185.00 450.00,185.00 550.00,60.00 320.00,60.00" fill="#d5eae5" stroke="#18776e" stroke-width="2"/>
+<line x1="220.00" y1="185.00" x2="450.00" y2="185.00" stroke="#235e90" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="220.00" y1="185.00" x2="320.00" y2="60.00" stroke="#235e90" stroke-width="3" marker-end="url(#arrow)"/>
+<line x1="220.00" y1="185.00" x2="220.00" y2="29.00" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="228" y="29" font-size="22" fill="#a65a24" text-anchor="start" font-weight="400">a×b</text>
+<text x="328" y="210" font-size="22" fill="#233b50" text-anchor="start" font-weight="400">a</text>
+<text x="269" y="100" font-size="22" fill="#233b50" text-anchor="start" font-weight="400">b</text>
+<text x="390" y="125" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">平行四边形</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">夹角/垂直 → 点积；平行/面积 → 叉积或成比例；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">模与方向余弦先求 |a|。</text>
+<rect x="36" y="669" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">平行四边形面积 |a× b|=√(6)。答：√(6)</text>
+<rect x="36" y="786" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="821" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="853" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">√(6)</text>
+</g>
+</svg>

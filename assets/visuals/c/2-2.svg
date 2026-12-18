@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="1112" viewBox="0 0 800 1112" role="img" aria-labelledby="title desc" data-practice-id="2-2">
+  <title id="title">2-2 · 随堂题分步图解</title>
+  <desc id="desc">下列各组词中，全部属于 C 语言关键字的是（ ）。</desc>
+  <rect width="800" height="1112" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">2-2 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">下列各组词中，全部属于 C 语言关键字的是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="200" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="222" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="238" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="268" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. int、scanf、if</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="300" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="330" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. sizeof、const、return</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="362" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="392" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. define、void、while</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="424" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="454" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. main、char、break</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="496" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="518" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="534" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="564" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 错：scanf 是标准库函数名，不是关键字。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 588 V 602 M 394 596 L 400 602 L 406 596" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="606" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="636" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 对：sizeof（其他关键字）、const（其他关键字）、</text>
+    <text x="60" y="664" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">return（转向关键字）均在 32 个关键字中。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 688 V 702 M 394 696 L 400 702 L 406 696" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="706" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="736" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 错：define 是预处理指令，不是关键字。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 760 V 774 M 394 768 L 400 774 L 406 768" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="778" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="808" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 错：main 是预定义函数名，不是关键字。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="850" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="872" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="888" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="918" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="960" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="982" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示</text>
+  </g>
+  <g data-part="note">
+    <rect x="40" y="998" width="720" height="80" rx="12" fill="#fff5e4" stroke="#d9ac63"/>
+    <text x="60" y="1028" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示：main 是宿主环境中约定的入口函数名，通常由程序员定</text>
+    <text x="60" y="1056" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">义，不是预先定义的库函数。</text>
+  </g>
+</svg>

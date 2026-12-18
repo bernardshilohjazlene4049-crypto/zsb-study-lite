@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="602" viewBox="0 0 640 602" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.html5.form_attrs" data-source="wy/html5/form-attrs.html">
+  <title id="svg-title">表单属性 · 思维导图</title>
+  <desc id="svg-desc">节点逐字摘自 wy/html5/form-attrs.html</desc>
+  <rect width="100%" height="100%" rx="18" fill="#f6f8fb"/>
+  <path d="M 40 74 V 82 H 20 V 339" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 20 117 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 339 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 144 V 152 H 72 V 228" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 228 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 366 V 374 H 72 V 549" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 409 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 479 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 549 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <g data-node="0" data-depth="0">
+    <rect x="28" y="20" width="584" height="54" rx="12" fill="#173e62" stroke="#173e62" stroke-width="1.5"/>
+    <text x="320" y="55.2" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">表单属性</text>
+  </g>
+  <g data-node="1" data-depth="1">
+    <rect x="52" y="90" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="123.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">重点</text>
+  </g>
+  <g data-node="2" data-depth="2">
+    <rect x="94" y="160" width="518" height="136" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="192.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">HTML5 表单属性增强校验与体验： required</text>
+    <text x="110" y="220.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">、 placeholder 、 autocomplete 、</text>
+    <text x="110" y="248.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">novalidate 、 form （控件放在 form</text>
+    <text x="110" y="276.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">外仍可关联）、 min / max / pattern 等。</text>
+  </g>
+  <g data-node="3" data-depth="1">
+    <rect x="52" y="312" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="345.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">考试提醒</text>
+  </g>
+  <g data-node="4" data-depth="2">
+    <rect x="94" y="382" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="415.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">required 空值无法提交。</text>
+  </g>
+  <g data-node="5" data-depth="2">
+    <rect x="94" y="452" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="485.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">pattern 用正则约束格式。</text>
+  </g>
+  <g data-node="6" data-depth="2">
+    <rect x="94" y="522" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="555.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">需要自定义提示时可配合 JS，但先掌握原生属性。</text>
+  </g>
+</svg>

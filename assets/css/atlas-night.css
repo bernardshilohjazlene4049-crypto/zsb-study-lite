@@ -1,0 +1,104 @@
+/* 深色外观。练习室可单独切换颜色，只在外层课程页接管科目色。 */
+html[data-shell][data-version][data-scheme=dark]{
+  color-scheme:dark;--page:#101216;--panel:#1c1e24;--well:#2b3039;--edge-line:#353b45;
+  --strong:#f5f6fb;--copy:#dce3f0;--muted:#b4bece;--action:#82b6ff;
+  --fog:#1a345b;--success:#6fe2bb;--warning:#ffad82;--solid-blue:#0756c7;
+  --sh-accent-fill:var(--solid-blue);
+  --c-line:var(--edge-line);--c-ink:var(--strong);--c-muted:var(--muted);
+  --c-accent:var(--action);--c-accent-dark:var(--copy);--c-accent-soft:var(--fog);--c-accent-line:#294976;
+  --c-warm:#ffb7a0;--c-warm-soft:#452521;--c-warm-line:#694134;
+  --c-paper:var(--panel);--c-paper-soft:var(--page);--c-paper-head:var(--well);
+  --sg-bg:var(--page);--sg-bg-top:var(--page);--sg-paper:var(--page);--sg-card:var(--panel);
+  --sg-surface:var(--panel);--sg-surface-strong:var(--panel);--sg-surface-soft:var(--well);--sg-surface-hover:var(--fog);
+  --sg-ink:var(--strong);--sg-ink-secondary:var(--copy);--sg-ink-muted:var(--muted);--sg-ink-faint:var(--muted);
+  --sg-line:var(--edge-line);--sg-line-strong:#556178;--sg-accent:var(--action);--sg-accent-soft:var(--fog);
+  --sg-success:var(--success);--sg-success-soft:#15382e;--sg-shadow:none
+}
+html[data-version][data-shell][data-scheme=dark][data-course],
+html[data-version][data-shell][data-scheme=dark] body:not([data-room]) :is([data-course],[data-subject]){
+  --accent:color-mix(in srgb,var(--tone) 72%,white);
+  --tint:color-mix(in srgb,#101620 82%,var(--tone))
+}
+html[data-version][data-scheme=dark] :is(.v9-shortcuts a,.v9-course,.a-practice .a-switch a){
+  background:linear-gradient(123deg,color-mix(in srgb,var(--panel) 91%,var(--tone)),color-mix(in srgb,var(--panel) 76%,var(--tone)))
+}
+html[data-version][data-scheme=dark] .a-books a div{background:linear-gradient(145deg,var(--tint),color-mix(in srgb,var(--panel) 64%,var(--tone)))}
+html[data-version][data-scheme=dark] .v9-hero .folio-art img{filter:brightness(.77)}
+html[data-version][data-scheme=dark] .v9-tile{background:var(--tint);color:var(--tone)}
+html[data-version][data-shell][data-scheme=dark] :is(
+  a.v9-primary,button.v9-primary,.sh-btn--primary,.gs1-hero-primary,.btn.btn-primary,.btn.btn--primary,.tryit-run,
+  .g-node--current,.tw-deck[aria-pressed=true] .tw-deck__label,.tw-enter,.knowledge-nodes__no,
+  .mind-tree>li>details>summary.tree-node,.v9-reading-sheet .read-tools [aria-pressed=true]
+){color:white;background:var(--solid-blue);border-color:transparent}
+html[data-version][data-shell][data-scheme=dark] :is(.v9-reading-actions,.v9-course) .v9-primary{
+  color:white;background:var(--solid-blue)
+}
+html[data-version][data-shell][data-scheme=dark] :is(
+  .lab-select,.home-continue__item,.ms-tab,.g-related summary,.sys-relations>summary,.sys-quiz__qa-sum,.content-card__footer .btn,.method-tab.is-selected,.mk-main .empty,.tw-floor-no,.v9-settings .sh-note,
+  .v9-syllabus .sys-relations,.sys-card,.ms-readout,.sys-quiz__qa,.sys-rate-btn,.g-related,
+  .srch .sh-btn:not(.sh-btn--primary),.sys-heat-row,.content-card__body
+){color:var(--copy);background:var(--panel);border-color:var(--edge-line);box-shadow:none}
+html[data-version][data-shell][data-scheme=dark] :is(.dash-link,.a-mistakes .dash-link,.subject-icon,.ms-tab[aria-selected=true]){
+  background:var(--fog);color:var(--action)
+}
+html[data-version][data-shell][data-scheme=dark] :is(
+ .ms-slider__lbl,.ms-readout,.content-card__text,.sys-heat-row__meta,.sys-heat-key>span,.sys-heatmap__sub,
+ .sys-rate-btn :is(small,strong),.sys-relations>summary,.sys-quiz__qa-sum>span,.lab-between>span
+){color:var(--copy)}
+html[data-version][data-shell][data-scheme=dark] :is(.sys-heat-row__title,.ex-book-links.panel>a){color:var(--strong)}
+html[data-version][data-shell][data-scheme=dark] :is(#home-lab-title,.sys-quiz__qa-hint,.sys-subj-topic__body a,.mm-stage .c>b){color:var(--action)}
+html[data-version][data-shell][data-scheme=dark] .lab-main select{
+  appearance:none;-webkit-appearance:none;color-scheme:dark;color:var(--strong);padding-right:32px;
+  background:var(--well) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='M4 6l4 4 4-4' stroke='%23c7d4ec' stroke-width='1.7' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") right 10px center/16px no-repeat;
+}
+
+/* 保留讲义原有的题目、图解、词义与测验结构，替换纸张底色和深色油墨。 */
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(
+ .index-label,.index-title,.page-subtitle,.page-title,.title-dot,.sys-rate-btn strong,.sys-rate-btn small,
+ .tip-text p,.knowledge-chunk p strong,.method-content p strong,.knowledge-content p,.knowledge-chunk p,.answer-panel p,.knowledge-content li,.knowledge-chunk li,.method-content p,
+ .math-inline,.math-op,.math-vector,.frac-top,.frac-bottom,.root-body,.root-sign,.suji-sheet p,.suji-sheet li,
+ .lx-status__empty,.lx-status__item span,.step-arrow,.branch-toggle,.lesson-side-card__steps li span,.vz-head strong,.reading-column li,.lx-path__none,.lesson-review__source span,
+ .lesson-review__summary,.hero-sep,.minor-separator
+){color:var(--copy)}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(
+ .pvideo-dur,.tree-node,.c-ov-no,.gs1-formula-label,.gs1-hero-links a,.gs1-hero-secondary,.gs1-point-jumps a,.practice-solution>summary,
+ .method-question,.tip-ref,.practice-id,.c-ov-maps__label,.index-number,.download-link,.video-jump
+){color:var(--action)}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(
+ .math-display,.routine-source,.method-content,.lesson-review__check,.pvideo-open,.example-head,.example-title,.question-stem,.video-jump,.download-link,.route-card,
+ .lesson-side-card__steps li,.lx-path__label,.index-tile,.method-note,.method-note>summary,.block-heading,
+ .btn--secondary,.vocab-row,.meaning-button,.quiz-note blockquote,.quiz-grid>*,.answer-reference,
+ .answer-reference summary,[id^=videos-v1-topic-]>summary,.choice,.map-toolbar button
+){background:var(--well);color:var(--copy);border-color:var(--edge-line);box-shadow:none}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(.lx-body,.study-content) :is(th,td){
+  background-color:var(--panel);border-color:var(--edge-line);color:var(--copy)
+}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(.step-value,.wy-hand,.wy-mm-hand,.wy-mm-hand-part){
+  color:#ffb49d;background:#412620
+}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture .choice:is(:hover,:focus-within){background:var(--fog)}
+html[data-version][data-shell][data-scheme=dark] :is(.e1-topic-kit>summary,.e1-topic-kit__link,.lab-actions button){
+  background:var(--fog);color:var(--action)
+}
+
+/* 课堂练习和原始资料注解。自定义预览和示例 iframe 使用自己的配色。 */
+html[data-version][data-shell][data-scheme=dark] .notes-main :is(
+  .demo-box,.link-demo,.note-section th,.table-wrap th,.cross-course-links,.form-map__box,.form-map,.datalist-demo,.lab-sample,.lab-text-s,
+  .note-relation,.note-study-actions,.exam-check-card,.interactive-result,.fragment-result__row,.calculating-bits>span,
+  .source-card__label,.source-difference>div,.selector-demo,.selector-demo>p,.range-demo,.lab-ovf
+){background:var(--well);border-color:var(--edge-line);color:var(--copy)}
+html[data-version][data-shell][data-scheme=dark] .notes-main :is(.form-map__box,.calculating-bits>span,.note-relation a){
+  background:var(--panel);color:var(--strong)
+}
+html[data-version][data-shell][data-scheme=dark] .notes-main .exam-check-card span{color:var(--warning);background:#472a25}
+
+
+html[data-version][data-shell][data-scheme=dark] .notes-main :is(.source-card__state,.source-difference div strong){color:var(--warning)}
+html[data-version][data-shell][data-scheme=dark] .notes-main :is(.link-demo a,.demo-shadow){color:var(--action)}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(.sys-pcard-hint-btn,.chapter-jumps a,.answer-chip,.branch-toggle,.sys-pcard-rate__choices .sh-btn,.c-ov-no){
+  background:var(--fog);color:var(--action);border-color:var(--edge-line)
+}
+html[data-version][data-shell][data-scheme=dark] .shell-lecture :is(.sys-cloze.is-masked,.sys-pcard-rate__choices .sh-btn[aria-pressed=true]){
+  color:white;background:var(--solid-blue)
+}
+

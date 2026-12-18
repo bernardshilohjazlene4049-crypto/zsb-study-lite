@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="1146" viewBox="0 0 600 1146" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:n06-cdma-chip-decoding" data-source="notes/network-review.html#n06-cdma-chip-decoding">
+<title id="svg-title">08 CDMA正交码片与归一化内积 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/network-review.html</desc>
+<rect width="100%" height="100%" rx="16" fill="#f6f8fb"/>
+<path d="M 36 74 V 80 H 13 V 905" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 13 135 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 769 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 13 905 H 45" fill="none" stroke="#9bb2c8" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 176 V 182 H 60 V 661" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 229 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 337 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 445 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 553 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 60 661 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<path d="M 57 974 V 980 H 60 V 1055" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 60 1055 H 77" fill="none" stroke="#b4c4d3" stroke-width="2" stroke-linecap="round"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="552" height="54" rx="10" fill="#234b70" stroke="#234b70" stroke-width="1.3"/>
+<text x="39" y="52" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#ffffff">08 CDMA正交码片与归一化内积</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="45" y="94" width="531" height="82" rx="10" fill="#e6eff8" stroke="#91adc7" stroke-width="1.3"/>
+<text x="60" y="126" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">能够依据码片序列完成信号叠加、</text>
+<text x="60" y="154" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#173c5b">相关计算和用户数据判决。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="77" y="188" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="220" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">按课堂约定，码片可用+1和-1表示，</text>
+<text x="92" y="248" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">二进制符号与正负码片之间的映射应事先确定。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="77" y="282" width="499" height="110" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="314" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">采用发1传原码片向量、</text>
+<text x="92" y="342" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">发0传相反向量的教学模型时，</text>
+<text x="92" y="370" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">未发送信号可表示为零向量。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="77" y="404" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="436" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">各用户发送向量在信道中叠加，</text>
+<text x="92" y="464" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">接收端得到的是合成向量。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="77" y="498" width="499" height="110" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="530" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">用接收向量与指定用户码片向量计算归一化内积，</text>
+<text x="92" y="558" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">在理想正交模型中可得到+1、-1或0，</text>
+<text x="92" y="586" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">分别判断发送1、发送0或未发送。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="77" y="620" width="499" height="82" rx="10" fill="#ffffff" stroke="#c7d6e4" stroke-width="1.3"/>
+<text x="92" y="652" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">两个正交码片向量的归一化内积为0，</text>
+<text x="92" y="680" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#23394c">这是在合成信号中区分用户的重要条件。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="45" y="714" width="531" height="110" rx="10" fill="#fff4df" stroke="#d8b87c" stroke-width="1.3"/>
+<text x="60" y="746" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">易错点 计算时不能直接统计两个码片序列的相同位</text>
+<text x="60" y="774" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">数量。需要先转为正负向量、逐项相乘、求和，</text>
+<text x="60" y="802" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#664414">再除以码片长度。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="45" y="836" width="531" height="138" rx="10" fill="#e5f3ef" stroke="#87b8ac" stroke-width="1.3"/>
+<text x="60" y="868" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">自测 设A用户码片为(+1,+1,-1,-1)，</text>
+<text x="60" y="896" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">B用户码片为(+1,-1,+1,-1)，</text>
+<text x="60" y="924" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">接收到的合成向量为(0,2,-2,0)。</text>
+<text x="60" y="952" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="650" fill="#164c43">按课堂判决约定，两名用户分别发送了什么？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="77" y="986" width="499" height="138" rx="10" fill="#ffffff" stroke="#a8c9c0" stroke-width="1.3"/>
+<text x="92" y="1018" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">①A归一化内积=(0+2+2+0)÷4=+1，</text>
+<text x="92" y="1046" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">所以A发送1。②B归一化内积=(0-2-2+0)÷4=-</text>
+<text x="92" y="1074" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">1，所以B发送0。③结果也可由合成向量=A向量-</text>
+<text x="92" y="1102" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif" font-size="20" font-weight="400" fill="#25443e">B向量验证。</text>
+</g>
+</svg>

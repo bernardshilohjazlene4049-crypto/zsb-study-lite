@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="47-1">
+<title id="title">47-1 · 练习可视化讲解</title>
+<desc id="desc">∬(x²+y)dxdy，D 由 y=x² 与 y=1 围成
+\(D:-1\le x\le1,\ x^2\le y\le1\)。
+\(\displaystyle\int_{-1}^{1}\!\int_{x^2}^{1}(x^2+y)\,dy\,dx=\dfrac{16}{15}\)。**答：\(\dfrac{16}{15}\)**
+\(\dfrac{16}{15}\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">47-1  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∬(x²+y)dxdy，D 由 y=x² 与 y=1 围成</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 269)">
+<polygon points="115.00,52.50 118.59,59.58 122.19,66.43 125.78,73.05 129.38,79.45 132.97,85.63 136.56,91.58 140.16,97.31 143.75,102.81 147.34,108.09 150.94,113.14 154.53,117.97 158.12,122.58 161.72,126.96 165.31,131.11 168.91,135.04 172.50,138.75 176.09,142.23 179.69,145.49 183.28,148.52 186.88,151.33 190.47,153.91 194.06,156.27 197.66,158.40 201.25,160.31 204.84,162.00 208.44,163.46 212.03,164.69 215.62,165.70 219.22,166.49 222.81,167.05 226.41,167.39 230.00,167.50 233.59,167.39 237.19,167.05 240.78,166.49 244.38,165.70 247.97,164.69 251.56,163.46 255.16,162.00 258.75,160.31 262.34,158.40 265.94,156.27 269.53,153.91 273.12,151.33 276.72,148.52 280.31,145.49 283.91,142.23 287.50,138.75 291.09,135.04 294.69,131.11 298.28,126.96 301.88,122.58 305.47,117.97 309.06,113.14 312.66,108.09 316.25,102.81 319.84,97.31 323.44,91.58 327.03,85.63 330.62,79.45 334.22,73.05 337.81,66.43 341.41,59.58 345.00,52.50 345.00,52.50 341.41,52.50 337.81,52.50 334.22,52.50 330.62,52.50 327.03,52.50 323.44,52.50 319.84,52.50 316.25,52.50 312.66,52.50 309.06,52.50 305.47,52.50 301.88,52.50 298.28,52.50 294.69,52.50 291.09,52.50 287.50,52.50 283.91,52.50 280.31,52.50 276.72,52.50 273.12,52.50 269.53,52.50 265.94,52.50 262.34,52.50 258.75,52.50 255.16,52.50 251.56,52.50 247.97,52.50 244.38,52.50 240.78,52.50 237.19,52.50 233.59,52.50 230.00,52.50 226.41,52.50 222.81,52.50 219.22,52.50 215.62,52.50 212.03,52.50 208.44,52.50 204.84,52.50 201.25,52.50 197.66,52.50 194.06,52.50 190.47,52.50 186.88,52.50 183.28,52.50 179.69,52.50 176.09,52.50 172.50,52.50 168.91,52.50 165.31,52.50 161.72,52.50 158.12,52.50 154.53,52.50 150.94,52.50 147.34,52.50 143.75,52.50 140.16,52.50 136.56,52.50 132.97,52.50 129.38,52.50 125.78,52.50 122.19,52.50 118.59,52.50 115.00,52.50" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="167.50" x2="394.00" y2="167.50" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="230.00" y1="201.00" x2="230.00" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="173.5" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="238.0" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="236.0" y="186.5" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<line x1="230.00" y1="167.50" x2="230.00" y2="52.50" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">y=x²；y=1</text>
+<text x="565" y="186" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">橙线：内层积分方向</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">画区域定上下限；被积函数含 y² 的三角等难积时优先换序；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先算内层。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">D:-1≤ x≤1, x²≤ y≤1。</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∫₋₁¹∫_(x²)¹(x²+y) dy dx=(16)/(15)。答：(16)/(15)</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(16)/(15)</text>
+</g>
+</svg>

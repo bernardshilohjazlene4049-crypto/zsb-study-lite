@@ -1,0 +1,55 @@
+/* 高数目录页（首页、思维导图、题库）共用：标题排版与顶栏。 */
+.page-title{
+  font-weight:560;
+  letter-spacing:-.018em;
+  line-height:1.16;
+  overflow-wrap:normal;
+  word-break:keep-all;
+}
+.page-subtitle{max-width:680px}
+.section-title{
+  font-weight:600;
+  letter-spacing:-.012em;
+}
+.content-card__title{
+  font-weight:600;
+  letter-spacing:-.01em;
+}
+.site-brand__mark{
+  font-size:14px;
+  font-weight:650;
+}
+.site-nav__icon{
+  font-size:18px;
+  line-height:1;
+}
+.site-subnav{
+  position:relative;
+  z-index:70;
+  background:rgba(255, 255, 255, .9);
+  -webkit-backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+  backdrop-filter:blur(var(--sg-glass-blur)) saturate(var(--sg-glass-saturation));
+}
+.page-hero{max-width:900px}
+@media (max-width:767px){
+  .site-header__inner{flex-wrap:nowrap}
+  .site-nav{
+    order:initial;
+    flex:1 1 auto;
+    width:auto;
+    justify-content:flex-end;
+  }
+  .site-nav__link{padding-inline:9px}
+  .page-title{font-size:clamp(29px,8vw,34px)}
+}
+@media (max-width:560px){
+  .site-brand__name{display:none}
+  .site-nav{justify-content:flex-start}
+}
+.site-header{border-bottom:1px solid rgba(29, 78, 216, .07);background:rgba(255, 255, 255, .84)}
+.site-header__inner{min-height:64px}
+.site-nav{gap:5px}
+.site-nav__link{min-height:38px;padding:0 11px;border:1px solid transparent;border-radius:11px;color:var(--sg-ink-secondary);font-size:12px;font-weight:600}
+.site-nav__link:hover{background:rgba(255, 255, 255, .72);border-color:var(--sg-line)}
+.site-nav__link.is-active,.site-nav__link[aria-current="page"]{color:var(--sg-ink);background:#fff;border-color:var(--sg-line);box-shadow:0 3px 14px rgba(29, 78, 216, .045)}
+@media (max-width:560px){.site-header__inner{min-height:60px}.site-nav{justify-content:flex-end}.site-nav__link{padding:0 9px}}

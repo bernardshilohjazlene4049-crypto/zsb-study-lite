@@ -1,0 +1,216 @@
+html[data-version] #work .reader-ui .group-note .colButton{position:relative;display:flex;align-items:flex-end;justify-content:center;height:100%;width:100%}
+html[data-version] #work .reader-ui .group-why p{font-size:15.5px;line-height:1.7}
+html[data-version] #work .group-kept{text-align:center;font-size:14px;color:var(--secondary);padding-top:13px;border-top:1px solid var(--rule)}
+/* 身份样卡的文字区维持较深底色，避免白字压在橙色光斑上。 */
+html[data-version] #work .reader-ui .libraryPass{
+  background:radial-gradient(ellipse at 112% 145%,#ffab63,#c9531a 38%,#a13c11 61%,#86300e 95%)
+}
+.v9-hosts{display:grid;grid-template-columns:repeat(var(--per),1fr);gap:4px}
+.v9-hosts i{display:block;aspect-ratio:1.1;max-height:17px;border-radius:3px;background:var(--accent)}
+.v9-hosts i.reserved{background:#f2a637}
+.v9-legend{display:flex;gap:16px;align-items:center;justify-content:center;font-size:12px;color:var(--secondary)}
+.v9-legend span:before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--accent);margin-right:5px}
+.v9-legend span+span:before{background:#f2a637}
+/* 专注阅读。手持设备仅有正文滚动，桌面端保留课程侧栏和原始样表。 */
+html[data-version] .exam-body.ex-lesson-mode {--room-radius:20px;--round:20px;--room-gap:14px;--room-pad:var(--pad);--in:16px;--room-font:var(--f-font);--shadow:none;--glass:none}
+html[data-version] body[data-room=sql]{--rich:#095cde;--room-main:#095cde}
+html[data-version] body[data-room=sheet]{--rich:#007956;--room-main:#007956}
+html[data-version] body[data-room=code]{--rich:#a7570d;--accent:#a0520d;--light:#ffb261;--room-main:#a7570d;--room-ink:#a0520d;--room-wash:#fff1e0}
+html[data-version] body[data-room=net]{--rich:#007476;--accent:#006e72;--room-main:#007476;--room-ink:#006e72;--room-wash:#dff6f6}
+html[data-version] body[data-room=eng]{--rich:#bc3951;--accent:#af324b;--room-main:#bc3951;--room-ink:#af324b;--room-wash:#fff0f2}
+html[data-version] body[data-room=web]{--rich:#b84224;--accent:#af3a27;--light:#ffac8e;--room-main:#b84224;--room-ink:#af3a27;--room-wash:#ffede8}
+html[data-scheme=dark] body[data-room][data-appearance=dark]{--accent:var(--light);--room-ink:var(--light)}
+html[data-version] body.ex-lesson-mode #work .study-room{
+  min-width:0;padding:0;box-shadow:none;border:none;background:none;color:var(--fg);font-family:var(--f-font);
+  --room-radius:20px;--round:20px;--room-gap:14px;--shadow:none;--glass:none;
+}
+html[data-version] body[data-room] #work :is(.room-heading,.room-intro,.room-meta,.pk-content,.pk-stage,.room-card,.interactive,.ex-reader-actions,.room-page,.lab-output,.lab-body,.paper,.pk-feedback){min-width:0}
+html[data-version] body[data-room] #work .room-bar{position:relative;grid-template-columns:44px minmax(0,1fr) 44px;gap:0;min-height:55px;align-items:center;padding:4px 0}
+html[data-version] body[data-room] #work .room-bar .room-title{justify-self:center;font-size:16px;min-height:44px;min-width:0}
+html[data-version] #work .room-title i {display:none}
+html[data-version] #work .room-title span {white-space:normal;max-width:100%;text-align:center;line-height:1.3}
+html[data-version] #work .room-bar .room-capsule{background:none;box-shadow:none;position:relative;width:44px}
+html[data-version] #work .room-bar :is(.room-round,[data-mark]){border:0;box-shadow:0 1px 4px #1d253506;background:var(--panel);color:var(--fg)}
+html[data-version] #work .room-bar [data-room-menu]{position:absolute;right:46px;top:0;min-width:44px;width:44px;height:44px;color:var(--secondary)}
+html[data-version] #work .room-bar .room-title span{font-weight:650}
+html[data-version] #work .room-bar .room-title{padding:0;white-space:normal}
+html[data-version] #work .room-heading{
+ display:block;margin:0;padding:15px 0 18px;min-height:0;max-width:none;color:var(--fg)
+}
+html[data-version] #work .room-meta{margin:0 1px 10px;justify-content:space-between;gap:8px}
+html[data-version] #work .room-kicker{color:var(--accent);font:610 13px/1.48 var(--f-font);overflow-wrap:anywhere}
+html[data-version] #work .room-count{flex:none;color:var(--muted);font:510 13px/1.48 var(--f-font)}
+html[data-version] #work .room-heading h2,html[data-version] #work .room-heading h2.room-compact{
+ color:var(--fg);letter-spacing:-.65px;font:720 clamp(23px,6.8vw,30px)/1.32 var(--f-font);text-wrap:pretty;
+}
+html[data-version] #work .room-heading h2.room-compact{font-size:clamp(22px,6.4vw,28px)}
+html[data-version] #work .room-heading p.lab-hint{margin-top:8px;color:var(--body);font:450 15px/1.6 var(--f-font);overflow-wrap:anywhere;letter-spacing:0}
+html[data-version] #work .study-room:not(.input-active) :is(.room-card,.paper,.ex-reading,.lesson-answer,.fx-options,.room-settings,.expense-controls,.sql-editor){border-radius:20px;box-shadow:none;border:0;background:var(--panel)}
+html[data-version] #work .study-room .room-line h3{font:650 16px/1.4 var(--f-font);letter-spacing:0}
+html[data-version] #work .pk-work .query-preview{padding:16px var(--in)}
+html[data-version] #work .pk-work:not(.input-active) .sql-editor{padding:14px var(--in) 16px}
+html[data-version] #work .study-room .room-tools{gap:0}
+html[data-version] #work .query-preview .room-tools button:not(.room-tool){gap:4px;font-size:13px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+html[data-version] #work .query-preview .room-tools button[data-edge]{color:var(--secondary);padding-inline:8px;font-size:12px}
+html[data-version] #work .query-preview .room-tools button[data-edge][aria-pressed=true]{color:var(--accent)}
+html[data-version] #work .query-preview [data-view-all]:not(.colButton){color:var(--accent)}
+html[data-version] #work .reader-ui .chart{height:144px;min-height:144px;margin:5px 0 0}
+html[data-version] #work .query-preview .reader-ui .pillar{width:min(72%,68px);border-radius:9px 9px 0 0}
+html[data-version] #work .reader-ui .pillar.discard{background:linear-gradient(#e1e7ee,#cdd6e6)}
+html[data-version] #work .reader-ui .chartKey{justify-content:center;gap:15px;min-height:20px}
+html[data-version] #work .reader-ui .chartKey .op{margin-left:auto}
+html[data-version] #work .reader-ui .chartKey span{font-size:12px}
+html[data-version] #work .pk-work .query-tip{font-size:13px;line-height:1.55;min-height:0}
+html[data-version] #work .pk-work .sql-placeholder{color:var(--secondary);font-size:13px;pointer-events:none;letter-spacing:0}
+html[data-version] #work .pk-work .sql-edit-area:focus-within .sql-placeholder{visibility:hidden}
+html[data-version] #work .pk-work .sql-edit-area{margin-top:12px}
+html[data-version] #work .reader-ui .sqlKeys {margin:9px 0 0;gap:9px}
+html[data-version] #work .reader-ui .seg{border-radius:13px;background:var(--rail);box-shadow:none}
+html[data-version] #work .reader-ui .seg button{min-height:40px;border-radius:10px}
+html[data-version] #work .study-room .lab-choices{border-radius:14px}
+html[data-version] #work .study-room .lab-choices button{border-radius:11px}
+html[data-version] #work .pk-work .sqlKeys .seg{background:none;padding:0;gap:6px}
+html[data-version] #work .pk-work .sqlKeys .seg button{background:var(--rail);box-shadow:none;font-size:14px;min-height:44px;min-width:0;padding:6px}
+html[data-version] #work .pk-work .sqlKeys .seg button[aria-pressed=true]{color:var(--accent);background:var(--thin);box-shadow:inset 0 0 0 1px var(--accent)}
+html[data-version] #work .pk-content{gap:var(--room-gap)}
+html[data-version] #work .v9-task-tools{display:flex;align-items:center;justify-content:space-between;gap:15px;margin:3px 2px}
+html[data-version] #work .v9-task-tools button{font:500 14px/1.4 var(--f-font);color:var(--secondary);display:inline-flex;align-items:center;gap:5px;padding:0;min-height:44px}
+html[data-version] #work .study-room:is(.input-active,.has-result) .v9-task-tools{display:none}
+html[data-version] #work .reader-ui .orderCard{padding:11px var(--in) 6px;gap:7px}
+html[data-version] #work .reader-ui .orderSheet{table-layout:fixed}
+html[data-version] #work .reader-ui .orderSheet .dataCell{min-height:46px}
+html[data-version] #work .reader-ui .orderSheet th:first-child{width:30px}
+html[data-version] #work .reader-ui .orderSheet tr:last-child .knob{bottom:1px}
+html[data-version] #work .reader-ui .orderSheet td:last-child .knob{right:0}
+html[data-version] #work .reader-ui .rangeHelp{min-height:42px;font-size:13px}
+html[data-version] #work .reader-ui .locks{padding:16px var(--in) 14px}
+html[data-version] #work .reader-ui .lockBtn{border-radius:13px}
+html[data-version] #work .reader-ui .liveEq{margin-top:1px}
+html[data-version] #work .study-room .ex-reader-actions{
+  background:var(--panel);box-shadow:none;border-radius:0;align-items:center;
+  border-top:1px solid var(--rule);gap:12px;
+}
+html[data-version] #work .study-room:not(.input-active) .ex-reader-actions{
+  display:grid;grid-template-columns:minmax(72px,auto) minmax(0,1fr)
+}
+html[data-version] #work .study-room .ex-reader-actions>:first-child,
+html[data-version] #work .study-room .ex-reader-actions .primary{
+  box-shadow:none;border:0;min-height:50px;padding:9px 14px;margin:0;gap:8px;line-height:1.3;border-radius:29px;font-size:16px
+}
+html[data-version] #work .study-room .ex-reader-actions>:first-child{
+  color:var(--body);font-size:15px;padding-inline:10px;background:none
+}
+html[data-version] #work .study-room .ex-reader-actions .primary{
+  background:var(--rich);color:white;min-width:0;font-weight:640
+}
+html[data-version] #work .room-dialog{border-radius:23px;border:1px solid var(--rule);overscroll-behavior:contain;max-height:85dvh}
+html[data-version] #work .room-dialog :is(a,summary){min-height:44px;overflow-wrap:anywhere}
+html[data-version] #work .room-dialog-top h2 {font-size:20px;line-height:1.4;color:var(--fg)}
+html[data-version] #work .room-links a{min-height:53px}
+html[data-version] #work .pk-feedback{gap:14px;color:var(--fg)}
+html[data-version] #work .pk-feedback :is(h2,h3){color:var(--fg);text-wrap:pretty}
+html[data-version] #work .pk-feedback h2{font:690 24px/1.36 var(--f-font);margin:4px 0 9px}
+html[data-version] #work .pk-feedback p{line-height:1.66;font-size:15.5px;overflow-wrap:anywhere}
+html[data-version] #work .pk-feedback :is(button,summary,a){min-height:44px;line-height:1.5;white-space:normal}
+html[data-version] #work .pk-feedback .room-card{padding:17px}
+html[data-version] #work .v9-correction{display:grid;gap:13px}
+html[data-version] #work .v9-correction>h2{font-size:26px;margin:0}
+html[data-version] #work .v9-correction>small{color:var(--bad);font-weight:580}
+html[data-version] #work .v9-marks,html[data-version] #work .v9-why{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+html[data-version] #work .v9-marks b{display:grid;place-items:center;padding:15px 6px;border-radius:14px;background:var(--rail);font-size:20px}
+html[data-version] #work .v9-why span{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--secondary)}
+html[data-version] #work .v9-why span+span{border-left:1px solid var(--rule);padding-left:12px}
+html[data-version] #work .v9-why strong{color:var(--fg);font-size:14px}
+html[data-version] #work .v9-why span+span strong{color:var(--success)}
+html[data-version] #work .v9-formula-case{margin:14px 0 0;padding:17px;border-radius:15px;display:grid;gap:8px;background:var(--rail);font:540 16px/1.55 var(--mono);overflow-wrap:anywhere}
+html[data-version] #work .v9-formula-case b{color:var(--accent);font:610 15px/1.4 var(--f-font)}
+.v9-check-rows div{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid var(--rule);font-size:15px}
+html[data-version] #work .pk-feedback>small{line-height:1.6}
+html[data-version] #work .pk-feedback .pk-edit{display:none}
+html[data-version] #work .room-meta .room-count{color:var(--secondary)}
+html[data-version] #work .room-lesson .interactive :is(h3,p,.line,button,.tip){overflow-wrap:anywhere}
+html[data-version] #work .room-lesson .interactive :is(.paper,.room-card,.lab-body,.lab-output){min-width:0}
+html[data-version] #work .room-lesson .interactive .paper{padding:17px var(--in)}
+html[data-version] #work .room-lesson .lesson-guide{padding:18px}
+html[data-version] #work .room-lesson .lesson-guide :is(p,li){font-size:16px;line-height:1.8}
+html[data-version] #work .room-lesson .lesson-guide .room-line h3{font-size:19px}
+html[data-version] #work .room-lesson .lesson-guide .dash-link{display:flex;align-items:center;min-height:47px}
+html[data-version] #work :is(.room-dialog,.lesson-guide,.room-card) code{overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:1023px){
+  html[data-version] body.ex-lesson-mode .v9-head.shell-header,
+  html[data-version] body.ex-lesson-mode .v9-tabs,html[data-version] body.ex-lesson-mode .lg-top-fab{display:none}
+  html[data-version][data-shell] body.exam-body.ex-lesson-mode{padding:0;margin:0;min-height:0;background:var(--page)}
+  html[data-version] body.ex-lesson-mode .exam{margin:0 auto}
+}
+@media(max-width:930px){
+  html[data-version] body[data-room] #work .study-room:not(.input-active) .room-page{
+    width:100%;padding:calc(4px + var(--top)) max(var(--pad),env(safe-area-inset-right)) 15px max(var(--pad),env(safe-area-inset-left));scrollbar-gutter:auto
+  }
+  html[data-version] body.ex-lesson-mode .exam{width:100%;max-width:none;padding:0}
+  html[data-version] body[data-room] #work .study-room:not(.input-active) .ex-reader-actions{
+    width:100%;max-width:none;background:var(--panel);border-top:1px solid var(--rule);
+    padding:12px max(var(--pad),env(safe-area-inset-right)) calc(12px + var(--bottom)) max(var(--pad),env(safe-area-inset-left))
+  }
+  html[data-version] #work .pk-work[data-area=database]:not(.input-active) .pk-content{display:contents}
+  html[data-version] #work .pk-work[data-area=database]:not(.input-active) .pk-stage{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+  html[data-version] #work .pk-work[data-area=database] .v9-task-tools{order:2;margin:-4px 2px}
+  html[data-version] #work .pk-work[data-area=database] :is(.query-preview,.sql-editor){order:1}
+  html[data-version] #work .pk-work[data-area=database] :is(.room-hint,.sql-samples,.sql-schema){order:4}
+  html[data-version] #work .pk-work[data-area=database] .pk-notice{order:3}
+  html[data-version] #work .pk-work[data-task=group]:not(.input-active) .query-tip{padding-top:5px;font-size:12px}
+  html[data-version] #work .pk-work[data-task=group]:not(.input-active) .sql-editor{padding-bottom:11px}
+  html[data-version] #work .pk-work[data-task=group]:not(.input-active) .query-preview{padding-top:13px;padding-bottom:12px}
+  html[data-version] #work .pk-work .sql-edit-area textarea{font-size:16px}
+  html[data-version] #work .pk-work .sql-paint{font-size:16px}
+  html[data-version] #work .pk-work.input-active .ex-reader-actions{padding-top:6px;}
+  html[data-version] #work .pk-work.input-active .ex-reader-actions :is(button,.primary){min-height:44px}
+  html[data-version] #work .pk-work.input-active .sql-editor .query-options{display:none}
+  html[data-version] #work .pk-work .v9-task-tools button{flex:none}
+  html[data-version] #work .pk-work .sql-editor .sql-shortcuts{margin-top:0}
+  html[data-version] #work .pk-work .sql-samples{margin-top:2px}
+  html[data-version] #work .pk-work .query-preview{background:var(--panel)}
+}
+@media(min-width:600px) and (max-width:930px){
+ html[data-version] body[data-room] #work .study-room:not(.input-active) .room-page,
+ html[data-version] body[data-room] #work .study-room:not(.input-active) .ex-reader-actions{padding-inline:max(var(--pad),calc((100% - 600px)/2))}
+}
+@media(min-width:931px){
+ html[data-shell][data-version] body.exam-body.ex-lesson-mode main.exam{width:var(--content);padding:10px 0 36px;max-width:none;margin:0 auto;background:none}
+ html[data-version] body.ex-lesson-mode .exam :is(.ex-grid,#work){width:100%;max-width:none;display:block;padding:0;margin:0}
+ html[data-version] body.ex-lesson-mode #work .study-room {width:100%;max-width:1100px;margin:0 auto}
+ html[data-version] body[data-room] #work .room-bar{grid-template-columns:1fr auto 1fr}
+ html[data-version] #work .room-heading{padding:18px 0 26px}
+ html[data-version] #work .room-heading h2, html[data-version] #work .room-heading h2.room-compact{font-size:33px}
+ html[data-version] #work .room-heading p.lab-hint{font-size:17px}
+ html[data-version] #work .pk-work .query-preview{padding:23px 24px}
+ html[data-version] #work .reader-ui .chart{height:213px}
+ html[data-version] #work .pk-work:not(.input-active) .sql-editor{padding:22px 24px}
+ html[data-version] #work .pk-work .pk-content{gap:22px}
+ html[data-version] #work .pk-work[data-area=database] .pk-content{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+ html[data-version] #work .pk-work[data-area=database] .pk-content>:is(.room-hint,.sql-samples,.sql-schema){grid-column:1/-1}
+ html[data-version] #work .pk-work .sql-samples{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px}
+ html[data-version] #work .pk-work .reader-ui.office-workshop{gap:20px}
+ html[data-version] #work .study-room:not(.input-active) .ex-reader-actions{
+   position:sticky;bottom:15px;z-index:15;margin:24px auto 0;
+   background:var(--panel);border-radius:36px;padding:7px;
+   border:1px solid var(--rule);box-shadow:0 10px 34px #10245415;width:min(460px,100%);max-width:none
+ }
+ html[data-version] #work .v9-task-tools {justify-content:flex-start;gap:29px}
+ html[data-version] #work .room-lesson .interactive{gap:20px}
+ html[data-version] #work .room-lesson .interactive.reader-ui{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html[data-version] #work .room-lesson .lesson-guide{margin-top:25px;padding:25px}
+ html[data-version] #work .pk-feedback{max-width:780px;margin-inline:auto}
+ html[data-version] #work .reader-ui .orderSheet .dataCell{min-height:64px}
+}
+@media(max-width:374px){
+ html[data-version] #work .room-heading{padding-top:10px}
+ html[data-version] #work .room-heading h2.room-compact{font-size:22px}
+ html[data-version] body[data-room] #work .room-bar .room-title{font-size:14px}
+ html[data-version] #work .room-title span{max-width:142px}
+ html[data-version] #work .query-preview .room-tools button[data-edge]{padding:0 3px}
+ html[data-version] #work .room-line h3{min-width:0}
+ html[data-version] #work .reader-ui .chartKey{gap:7px}
+ html[data-version] #work .reader-ui .chartKey span{font-size:11px}
+ html[data-version] #work .pk-work .sqlKeys .seg button{font-size:12px}
+ html[data-version] #work .study-room:not(.input-active) .ex-reader-actions{gap:6px}
+}

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1526" viewBox="0 0 640 1526" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.html.entities" data-source="wy/html/entities.html">
+  <title id="svg-title">HTML 字符实体 · 思维导图</title>
+  <desc id="svg-desc">节点逐字摘自 wy/html/entities.html</desc>
+  <rect width="100%" height="100%" rx="18" fill="#f6f8fb"/>
+  <path d="M 40 74 V 82 H 20 V 1333" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 20 117 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 200 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 283 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 493 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 703 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 913 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 1123 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 1333 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 310 V 318 H 72 V 423" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 353 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 423 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 520 V 528 H 72 V 633" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 563 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 633 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 730 V 738 H 72 V 843" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 773 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 843 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 940 V 948 H 72 V 1053" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 983 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 1053 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 1150 V 1158 H 72 V 1263" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 1193 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 1263 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 1360 V 1368 H 72 V 1473" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 1403 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 1473 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <g data-node="0" data-depth="0">
+    <rect x="28" y="20" width="584" height="54" rx="12" fill="#173e62" stroke="#173e62" stroke-width="1.5"/>
+    <text x="320" y="55.2" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">HTML 字符实体</text>
+  </g>
+  <g data-node="1" data-depth="1">
+    <rect x="52" y="90" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="123.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">重点</text>
+  </g>
+  <g data-node="2" data-depth="1">
+    <rect x="52" y="160" width="560" height="80" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="192.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">小于号、和号等在 HTML 中有特殊意义，</text>
+    <text x="68" y="220.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">要用实体写出来才能当「普通字符」显示。</text>
+  </g>
+  <g data-node="3" data-depth="1">
+    <rect x="52" y="256" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="289.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">&lt;</text>
+  </g>
+  <g data-node="4" data-depth="2">
+    <rect x="94" y="326" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="359.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&amp;lt;</text>
+  </g>
+  <g data-node="5" data-depth="2">
+    <rect x="94" y="396" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="429.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">小于号</text>
+  </g>
+  <g data-node="6" data-depth="1">
+    <rect x="52" y="466" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="499.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">&gt;</text>
+  </g>
+  <g data-node="7" data-depth="2">
+    <rect x="94" y="536" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="569.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&amp;gt;</text>
+  </g>
+  <g data-node="8" data-depth="2">
+    <rect x="94" y="606" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="639.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">大于号</text>
+  </g>
+  <g data-node="9" data-depth="1">
+    <rect x="52" y="676" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="709.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">&amp;</text>
+  </g>
+  <g data-node="10" data-depth="2">
+    <rect x="94" y="746" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="779.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&amp;amp;</text>
+  </g>
+  <g data-node="11" data-depth="2">
+    <rect x="94" y="816" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="849.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">和号</text>
+  </g>
+  <g data-node="12" data-depth="1">
+    <rect x="52" y="886" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="919.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">空格</text>
+  </g>
+  <g data-node="13" data-depth="2">
+    <rect x="94" y="956" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="989.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&amp;nbsp;</text>
+  </g>
+  <g data-node="14" data-depth="2">
+    <rect x="94" y="1026" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="1059.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">不间断空格</text>
+  </g>
+  <g data-node="15" data-depth="1">
+    <rect x="52" y="1096" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="1129.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">"</text>
+  </g>
+  <g data-node="16" data-depth="2">
+    <rect x="94" y="1166" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="1199.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&amp;quot;</text>
+  </g>
+  <g data-node="17" data-depth="2">
+    <rect x="94" y="1236" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="1269.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">双引号</text>
+  </g>
+  <g data-node="18" data-depth="1">
+    <rect x="52" y="1306" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="1339.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">©</text>
+  </g>
+  <g data-node="19" data-depth="2">
+    <rect x="94" y="1376" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="1409.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">&amp;copy;</text>
+  </g>
+  <g data-node="20" data-depth="2">
+    <rect x="94" y="1446" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="1479.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">版权</text>
+  </g>
+</svg>

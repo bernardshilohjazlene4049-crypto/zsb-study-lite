@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="902" viewBox="0 0 800 902" role="img" aria-labelledby="title desc" data-practice-id="2-6">
+  <title id="title">2-6 · 随堂题分步图解</title>
+  <desc id="desc">已知 char c = 'B'; 执行 printf("%c,%d", c + 32, c + 1); 的输出结果是（ ）。</desc>
+  <rect width="800" height="902" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">2-6 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="80" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">已知 char c = 'B'; 执行 printf("%c,%d", c + 32, c + 1); </text>
+    <text x="60" y="186" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">的输出结果是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="228" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="250" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="266" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="296" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. b,67</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="328" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="358" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. B,66</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="390" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="420" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. b,66</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="452" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="482" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. C,67</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="524" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="546" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="562" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="592" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">'A' 的 ASCII 码为 65，所以 'B' 为 66。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 616 V 630 M 394 624 L 400 630 L 406 624" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="634" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="664" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">c + 32 = 66 + 32 = 98，对应小写字母 'b'，以 %c 输出得 b。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 688 V 702 M 394 696 L 400 702 L 406 696" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="706" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="736" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">c + 1 = 67，以 %d 输出得 67。故输出 b,67。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="778" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="800" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="816" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="846" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A。</text>
+  </g>
+</svg>

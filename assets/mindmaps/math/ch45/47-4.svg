@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="47-4">
+<title id="title">47-4 · 练习可视化讲解</title>
+<desc id="desc">∬e^{x/y}dxdy，D 由 x=0, y=1, x=y² (y&gt;0) 围成
+\(0\le y\le1,\ 0\le x\le y^2\)：内层 \(\int_0^{y^2}e^{x/y}dx=y(e^y-1)\)，再积得 \(\dfrac12\)。**答：\(\dfrac12\)**
+\(\dfrac12\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">47-4  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∬e^{x/y}dxdy，D 由 x=0, y=1, x=y² (y&gt;0) 围成</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 269)">
+<polygon points="152.00,188.00 152.00,185.56 152.00,183.12 152.00,180.69 152.00,178.25 152.00,175.81 152.00,173.38 152.00,170.94 152.00,168.50 152.00,166.06 152.00,163.62 152.00,161.19 152.00,158.75 152.00,156.31 152.00,153.88 152.00,151.44 152.00,149.00 152.00,146.56 152.00,144.12 152.00,141.69 152.00,139.25 152.00,136.81 152.00,134.38 152.00,131.94 152.00,129.50 152.00,127.06 152.00,124.62 152.00,122.19 152.00,119.75 152.00,117.31 152.00,114.88 152.00,112.44 152.00,110.00 152.00,107.56 152.00,105.12 152.00,102.69 152.00,100.25 152.00,97.81 152.00,95.38 152.00,92.94 152.00,90.50 152.00,88.06 152.00,85.62 152.00,83.19 152.00,80.75 152.00,78.31 152.00,75.88 152.00,73.44 152.00,71.00 152.00,68.56 152.00,66.12 152.00,63.69 152.00,61.25 152.00,58.81 152.00,56.38 152.00,53.94 152.00,51.50 152.00,49.06 152.00,46.62 152.00,44.19 152.00,41.75 152.00,39.31 152.00,36.88 152.00,34.44 152.00,32.00 308.00,32.00 303.16,34.44 298.40,36.88 293.72,39.31 289.11,41.75 284.58,44.19 280.12,46.62 275.74,49.06 271.44,51.50 267.21,53.94 263.06,56.38 258.98,58.81 254.98,61.25 251.06,63.69 247.21,66.12 243.44,68.56 239.75,71.00 236.13,73.44 232.59,75.88 229.12,78.31 225.73,80.75 222.42,83.19 219.18,85.62 216.02,88.06 212.94,90.50 209.93,92.94 207.00,95.38 204.14,97.81 201.36,100.25 198.66,102.69 196.03,105.12 193.48,107.56 191.00,110.00 188.60,112.44 186.28,114.88 184.03,117.31 181.86,119.75 179.76,122.19 177.75,124.62 175.80,127.06 173.94,129.50 172.15,131.94 170.43,134.38 168.80,136.81 167.23,139.25 165.75,141.69 164.34,144.12 163.01,146.56 161.75,149.00 160.57,151.44 159.46,153.88 158.44,156.31 157.48,158.75 156.61,161.19 155.81,163.62 155.08,166.06 154.44,168.50 153.87,170.94 153.37,173.38 152.95,175.81 152.61,178.25 152.34,180.69 152.15,183.12 152.04,185.56 152.00,188.00" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="188.00" x2="394.00" y2="188.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="152.00" y1="201.00" x2="152.00" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="194.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="160.0" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="158.0" y="207.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<line x1="152.00" y1="110.00" x2="191.00" y2="110.00" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">x=0；x=y²；y=1</text>
+<text x="565" y="186" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">橙线：内层积分方向</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">画区域定上下限；被积函数含 y² 的三角等难积时优先换序；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先算内层。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">0≤ y≤1, 0≤ x≤ y²：内层 ∫₀^(y²)e^(x/y)dx=y(e^(y)-1)，</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">再积得 (1)/(2)。答：(1)/(2)</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(1)/(2)</text>
+</g>
+</svg>

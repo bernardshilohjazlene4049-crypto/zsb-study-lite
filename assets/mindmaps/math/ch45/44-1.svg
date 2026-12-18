@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1096" viewBox="0 0 800 1096" role="img" aria-labelledby="title desc" data-practice-id="44-1">
+<title id="title">44-1 · 练习可视化讲解</title>
+<desc id="desc">A 售价 4 万元/件，B 售价 2 万元/件，生产 x 件 A、y 件 B 固定成本 10 万元，可变成本 C0=x²-xy+y²/2（万元），求利润最大的 x,y 和最大利润
+\(P=4x+2y-10-(x^2-xy+\tfrac12 y^2)\)。
+\(P_x=-2x+y+4=0,\ P_y=x-y+2=0\) ⇒ \((x,y)=(6,8)\)；\(\Delta&gt;0,A&lt;0\) 为极大。
+**答：\(x=6,y=8\)，最大利润 10 万元**
+\(x=6,y=8\)，最大利润 10 万元</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="1096" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">44-1  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="173" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">A 售价 4 万元/件，B 售价 2 万元/件，生产 x 件 A、y 件 B</text>
+<text x="58" y="214" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">固定成本 10 万元，可变成本 C0=x²-xy+y²/2（万元），</text>
+<text x="58" y="249" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">求利润最大的 x,y 和最大利润</text>
+<rect x="36" y="299" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="332" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 339)">
+<line x1="61.00" y1="178.00" x2="342.00" y2="178.00" stroke="#526c80" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="157.50" y1="204.00" x2="157.50" y2="12.00" stroke="#526c80" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="345" y="184.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="166.5" y="20" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<line x1="157.50" y1="46.00" x2="256.50" y2="46.00" stroke="#526c80" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="256.50" y1="178.00" x2="256.50" y2="46.00" stroke="#526c80" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="256.5" cy="46.0" r="6" fill="#18776e" stroke="none" stroke-width="2"/>
+<text x="246.5" y="36.0" font-size="20" fill="#233b50" text-anchor="end" font-weight="400">(6,8)</text>
+<rect x="375" y="25" width="356" height="64" rx="10" fill="#e4f2ef" stroke="#9db9cb"/>
+<text x="553" y="51" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">(6,8)：最大利润点</text>
+<text x="553" y="76" font-size="20" fill="#18776e" text-anchor="middle" font-weight="400">Δ&gt;0，A&lt;0</text>
+<text x="553" y="145" font-size="24" fill="#18776e" text-anchor="middle" font-weight="700">最大利润 10 万元</text>
+</g>
+<rect x="36" y="587" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="622" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="654" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">利润 = 售价收入 − 固定成本 − 可变成本；对 x,y 求驻点；</text>
+<text x="58" y="689" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">用二阶判别确认最大。</text>
+<rect x="36" y="739" width="728" height="208" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="774" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">P=4x+2y-10-(x²-xy+(1)/(2) y²)。</text>
+<text x="58" y="841" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">P_(x)=-2x+y+4=0, P_(y)=x-y+2=0 ⇒ (x,y)=(6,8)；Δ&gt;0,A&lt;0</text>
+<text x="58" y="876" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">为极大。</text>
+<text x="58" y="911" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">答：x=6,y=8，最大利润 10 万元</text>
+<rect x="36" y="961" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="996" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="1028" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">x=6,y=8，最大利润 10 万元</text>
+</g>
+</svg>

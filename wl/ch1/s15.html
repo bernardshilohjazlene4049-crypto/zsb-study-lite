@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>1.5 私有地址与回送地址（真题） · 计算机网络 · 辽宁专升本</title>
+<meta name="description" content="计算机网络 · 1.5 私有地址与回送地址（真题）">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site-unify.css">
+<link rel="stylesheet" href="../../assets/css/site-shell.css">
+<script src="../../assets/js/site-shell.js"></script>
+<link rel="stylesheet" href="../../assets/css/wy-points.css">
+<link rel="stylesheet" href="../../assets/css/net-viz.css">
+<script src="../../assets/js/wy-points.js" defer></script>
+<script src="../../assets/js/net-viz.js" defer></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/wl/ch1/s15.html">
+  <meta name="zsb-module" content="network">
+  <meta name="zsb-status" content="ready">
+
+<!-- videos-v1:start -->
+<link rel="stylesheet" href="../../assets/css/videos-v1.css">
+<script defer src="../../assets/js/videos-v1.js" data-download-base="https://github.com/bernardshilohjazlene4049-crypto/zsb-study-lite/releases/download/videos-v1/"></script>
+<!-- videos-v1:end -->
+</head>
+<body class="wy-points-page wl-page">
+<header class="site-header"><div class="site-header__inner"><a class="site-brand" href="../../index.html">辽宁专升本</a><nav class="site-nav" aria-label="全站导航"><a href="../../search.html" data-pagefind-ignore>搜索</a></nav></div></header>
+<main class="site-main"><div class="site-container">
+<div class="wy-layout" data-chapter="net.ch1">
+<article class="sh-card wy-sheet"><header class="wy-point-head"><span class="wy-point-no">1.5</span><h1>1.5 私有地址与回送地址（真题）</h1>
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="net.s15" data-asset="net.s15.mp4" data-duration="106.12" data-bytes="2091694" data-sha256="982cad1c0ec8d910c0eef38d2994ad6834bc8eec7f6e804c7cf7dca54a6e2a0b"><img data-cover="../../assets/videos-v1/posters/net.s15.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">1.5 私有地址与回送地址（真题）</span> <span class="v1-time">1:46</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+</header><!--lab:illus--><div class="wy-illus" data-illus="wl.ch1.s15" hidden></div><!--/lab:illus-->
+<section class="wy-entry" id="e-1-5-1"><div class="wy-entry-top"><h2 id="e-1-5-1-h">第15–16题（2018/2021真题）：私有地址、127.0.0.1，及老师布置的作业提示</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row wl-source-mark"><p>【印刷】</p></div><div class="wy-source-row"><p>15.私有网络地址用于配置本地网络，下面的地址属于私有网络地址的是（ C ）（2018真题）。</p></div><div class="wy-source-row"><p>A.100.0.0.0　B.172.15.0.0　C.192.168.0.0　D.244.0.0.0</p></div><div class="wy-source-row"><p>16.127.0.0.1是（ D ）（2021真题）</p></div><div class="wy-source-row"><p>A.网络地址　B.私有地址　C.广播地址　D.回送地址</p></div><div class="wy-source-row wl-source-mark"><p>【老师手写】</p></div><div class="wy-source-row wl-source-hand"><span class="wy-hand">15 题括号内：C；16 题括号内：D（均为红字）</span></div><div class="wy-source-row wl-source-hand"><span class="wy-hand">右侧红字：P97~98 习【“习”字不确定】17~23题；作业；分片原型题 笔+作【“原型”两字潦草，把握不大；“笔+作”疑为“笔记+作业”】</span></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><p>15 题：私有地址三段是 10.x.x.x、172.16~172.31.x.x、192.168.x.x（老师手写见 1-2-1）。A 的 100 不在三段内；B 的 172.15 不在 16~31 内；C 的 192.168.0.0 是私有地址；D 的 244 也不在三段内。所以选 C。</p><p>16 题：127.0.0.1 是回送地址，选 D（第 9 页第 19 题老师也写了“127.0.0.1 被称作访问/回送地址”，见 1-6-1）。</p><p>右侧手写是老师布置的内容：教材 P97~98 的第 17~23 题当作业；“分片原型题”要做笔记并做作业（“笔+作”按“笔记+作业”解读，为整理者推测，请以原图为准）。</p></div><!--gem:1-5-1--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li>127.0.0.1：代表“本机自己”（环回/回送地址），发给它的数据包不会真正走网卡发到外网，而是直接在本机协议栈绕一圈回来。  </li>
+<li><strong>私有网络地址</strong>：专门留给单位、家庭等内部局域网随便用的地址，不直接在全球公网上路由。</li>
+<li>为什么需要 127.0.0.1？用于测试本机 TCP/IP 协议栈或本地服务是否正常工作，即使拔掉网线也能测通。  </li>
+<li>为什么需要私有地址？为了缓解 IPv4 公网地址不够用的问题，RFC 1918 划出三段私有地址供不同机构内部重复使用，对外访问互联网时再通过 NAT（网络地址转换）共享公网 IP。</li>
+</ul></div><!--/gem:1-5-1--><div class="wy-viz wy-paper" data-pagefind-ignore><h3>可视化讲解</h3><figure class="nv" role="group" aria-label="可视化讲解 1" data-viz="{&quot;m&quot;:&quot;steps&quot;,&quot;f&quot;:[{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;A 100.0.0.0　不在三段内 ✘&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;cd&quot;,&quot;i&quot;:[{&quot;x&quot;:&quot;10.x.x.x&quot;,&quot;s&quot;:&quot;A 类 10 开头&quot;,&quot;c&quot;:&quot;dim&quot;},{&quot;x&quot;:&quot;172.16~31.x.x&quot;,&quot;s&quot;:&quot;B 类 172.16~172.31&quot;,&quot;c&quot;:&quot;dim&quot;},{&quot;x&quot;:&quot;192.168.x.x&quot;,&quot;s&quot;:&quot;C 类 192.168 开头&quot;,&quot;c&quot;:&quot;dim&quot;}]}]},{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;B 172.15.0.0　15 不在 16~31 ✘&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;cd&quot;,&quot;i&quot;:[{&quot;x&quot;:&quot;10.x.x.x&quot;,&quot;s&quot;:&quot;A 类 10 开头&quot;,&quot;c&quot;:&quot;dim&quot;},{&quot;x&quot;:&quot;172.16~31.x.x&quot;,&quot;s&quot;:&quot;B 类 172.16~172.31&quot;,&quot;c&quot;:&quot;dim&quot;},{&quot;x&quot;:&quot;192.168.x.x&quot;,&quot;s&quot;:&quot;C 类 192.168 开头&quot;,&quot;c&quot;:&quot;dim&quot;}]},{&quot;t&quot;:&quot;sc&quot;,&quot;min&quot;:14,&quot;max&quot;:34,&quot;sg&quot;:[{&quot;a&quot;:14,&quot;b&quot;:16,&quot;c&quot;:&quot;g&quot;,&quot;x&quot;:&quot;&quot;},{&quot;a&quot;:16,&quot;b&quot;:32,&quot;c&quot;:&quot;h&quot;,&quot;x&quot;:&quot;16~31&quot;},{&quot;a&quot;:32,&quot;b&quot;:34,&quot;c&quot;:&quot;g&quot;,&quot;x&quot;:&quot;&quot;}],&quot;tk&quot;:[[16,&quot;16&quot;],[32,&quot;31&quot;]],&quot;mk&quot;:[[15.5,&quot;15&quot;,&quot;r&quot;]],&quot;lg&quot;:0}]},{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;C 192.168.0.0　属于 192.168.x.x ✔&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;cd&quot;,&quot;i&quot;:[{&quot;x&quot;:&quot;10.x.x.x&quot;,&quot;s&quot;:&quot;A 类 10 开头&quot;,&quot;c&quot;:&quot;&quot;},{&quot;x&quot;:&quot;172.16~31.x.x&quot;,&quot;s&quot;:&quot;B 类 172.16~172.31&quot;,&quot;c&quot;:&quot;&quot;},{&quot;x&quot;:&quot;192.168.x.x&quot;,&quot;s&quot;:&quot;C 类 192.168 开头&quot;,&quot;c&quot;:&quot;ok&quot;}]}]},{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;D 244.0.0.0　不在三段内 ✘&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;cd&quot;,&quot;i&quot;:[{&quot;x&quot;:&quot;10.x.x.x&quot;,&quot;s&quot;:&quot;A 类 10 开头&quot;,&quot;c&quot;:&quot;dim&quot;},{&quot;x&quot;:&quot;172.16~31.x.x&quot;,&quot;s&quot;:&quot;B 类 172.16~172.31&quot;,&quot;c&quot;:&quot;dim&quot;},{&quot;x&quot;:&quot;192.168.x.x&quot;,&quot;s&quot;:&quot;C 类 192.168 开头&quot;,&quot;c&quot;:&quot;dim&quot;}]}]}]}"></figure><figure class="nv" role="group" aria-label="可视化讲解 2" data-viz="{&quot;m&quot;:&quot;static&quot;,&quot;f&quot;:[{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;sc&quot;,&quot;min&quot;:0,&quot;max&quot;:256,&quot;sg&quot;:[{&quot;a&quot;:1,&quot;b&quot;:127,&quot;c&quot;:&quot;n&quot;,&quot;x&quot;:&quot;A 1~126&quot;},{&quot;a&quot;:128,&quot;b&quot;:192,&quot;c&quot;:&quot;h&quot;,&quot;x&quot;:&quot;B 128~191&quot;},{&quot;a&quot;:192,&quot;b&quot;:224,&quot;c&quot;:&quot;o&quot;,&quot;x&quot;:&quot;C 192~223&quot;},{&quot;a&quot;:224,&quot;b&quot;:256,&quot;c&quot;:&quot;g&quot;,&quot;x&quot;:&quot;D/E&quot;}],&quot;tk&quot;:[[0,&quot;0&quot;],[255,&quot;255&quot;]],&quot;mk&quot;:[[127.5,&quot;127.0.0.1 回送&quot;,&quot;k&quot;]],&quot;lg&quot;:0}]}]}"></figure><figure class="nv" role="group" aria-label="可视化讲解 3" data-viz="{&quot;m&quot;:&quot;static&quot;,&quot;f&quot;:[{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;cd&quot;,&quot;i&quot;:[{&quot;x&quot;:&quot;P97~98 第17~23题&quot;,&quot;s&quot;:&quot;作业&quot;,&quot;c&quot;:&quot;o&quot;},{&quot;x&quot;:&quot;分片原型题&quot;,&quot;s&quot;:&quot;笔+作&quot;,&quot;c&quot;:&quot;o&quot;}]}]}]}"></figure></div><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">1</span><span>三段私有地址分别是什么？</span></li><li class="sh-card"><span class="rn">2</span><span>172.15.0.0 是不是私有地址？为什么？</span></li><li class="sh-card"><span class="rn">3</span><span>127.0.0.1 是什么地址？</span></li></ol></div></section><section id="practice" class="wy-unit"><h2 id="practice-h">习题</h2><ul class="wy-practice-links"><li><a href="#e-1-5-1">三段私有地址分别是什么？</a></li><li><a href="#e-1-5-1">172.15.0.0 是不是私有地址？为什么？</a></li><li><a href="#e-1-5-1">127.0.0.1 是什么地址？</a></li></ul></section></article>
+</div>
+</div></main>
+<dialog class="wy-photo" aria-labelledby="wy-photo-title" data-pagefind-ignore><header><strong id="wy-photo-title">原图 · 笔记 34</strong><div><button type="button" class="sh-btn" data-photo-zoom aria-pressed="false" data-pagefind-ignore>放大</button><button type="button" class="sh-btn" data-photo-close data-pagefind-ignore>关闭</button></div></header><div class="wy-photo-tabs" aria-label="原图" data-pagefind-ignore><button type="button" class="sh-btn" data-photo-number="1" data-photo="../原图/n34.jpg" data-width="1920" data-height="1080">原图 · 笔记 34</button></div><div class="wy-photo-scroll" tabindex="0" data-pagefind-ignore><img alt="" width="1920" height="1080"></div></dialog>
+<script src="../../assets/js/page-study.js" data-page="wl-s15" data-subject="network"></script>
+<script type="module" src="../../assets/js/features/network-mindmaps.js" data-page="wl-s15"></script>
+</body></html>

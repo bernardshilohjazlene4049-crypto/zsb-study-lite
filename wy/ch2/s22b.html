@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2.2 HTML5 编写注意事项（必记） · 网页设计 · 辽宁专升本</title>
+<meta name="description" content="网页设计 · 2.2 HTML5 编写注意事项（必记）">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site-unify.css">
+<link rel="stylesheet" href="../../assets/css/site-shell.css">
+<script src="../../assets/js/site-shell.js"></script>
+<link rel="stylesheet" href="../../assets/css/wy-points.css">
+<script src="../../assets/js/wy-points.js" defer></script>
+
+<script src="../playground.js" defer></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/wy/ch2/s22b.html">
+  <meta name="zsb-module" content="web_design">
+  <meta name="zsb-status" content="ready">
+</head>
+<body class="wy-points-page">
+<header class="site-header"><div class="site-header__inner"><a class="site-brand" href="../../index.html">辽宁专升本</a><nav class="site-nav" aria-label="全站导航"><a href="../../search.html" data-pagefind-ignore>搜索</a></nav></div></header>
+<main class="site-main"><div class="site-container">
+<div class="wy-layout" data-chapter="web.ch2">
+<article class="sh-card wy-sheet"><header class="wy-point-head"><span class="wy-point-no">2.2</span><h1>2.2 HTML5 编写注意事项（必记）</h1></header><!--lab:illus--><div class="wy-illus" data-illus="wy.ch2.s22b" hidden></div><!--/lab:illus-->
+<section class="wy-entry" id="s22b-entry-1"><div class="wy-entry-top"><h2 id="s22b-entry-1-h">1. 标记可以嵌套使用，但不能交叉嵌套</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row wy-source-title"><h3>2.2 HTML5 编写注意事项</h3></div><div class="wy-source-row"><p>1. 标记可以嵌套使用，但不能交叉嵌套</p></div><div class="wy-source-row"><p>正确示例：</p></div><pre tabindex="0"><code>&lt;div&gt;
+    &lt;p&gt;这是一段嵌套的文本/p&gt;
+&lt;/div&gt;</code></pre><div class="wy-source-row"><p>错误示例：</p></div><pre tabindex="0"><code>&lt;div&gt;
+    &lt;p&gt;交叉嵌套的文本&lt;/div&gt;
+&lt;/p&gt;</code></pre></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="1"><li><strong>标记可以嵌套，但不能交叉嵌套</strong><br>正确：<code>&lt;div&gt;&lt;p&gt;这是一段嵌套的文本&lt;/p&gt;&lt;/div&gt;</code><br>错误：<code>&lt;div&gt;&lt;p&gt;交叉嵌套的文本&lt;/div&gt;&lt;/p&gt;</code></li></ol></div><!--gem:s22b-entry-1--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>： 标签嵌套就像俄罗斯套娃，大盒子 &lt;div&gt; 里面可以完整地装一个小盒子 &lt;p&gt;，但不能把小盒子的一半露在大盒子外面——谁后打开的，必须先关上；谁先打开的，必须最后关上。</li>
+<li><strong>为什么</strong>： 浏览器解析 HTML 时会在内存里构造一棵<strong>树形结构（DOM 树）</strong>，树中每个子节点只能严格隶属于一个父节点。一旦出现交叉嵌套（&lt;div&gt;&lt;p&gt;...&lt;/div&gt;&lt;/p&gt;），节点边界互相打架，就无法形成合法的树结构，浏览器只能强行纠错，容易导致样式错乱。</li>
+</ul></div><!--/gem:s22b-entry-1--></section>
+<section class="wy-entry" id="s22b-entry-2"><div class="wy-entry-top"><h2 id="s22b-entry-2-h">2. 不区分大小写，建议用小写</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>2. <u class="wy-ul">不区分大小写</u>，<u class="wy-ul">建议用小写</u></p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="2"><li><strong>不区分大小写，建议用小写</strong></li></ol></div><!--gem:s22b-entry-2--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>： 写 HTML 代码要遵守四条好习惯与铁律：标签名写大写小写浏览器都认，但统一写<strong>小写</strong>最规范；属性值统一套<strong>双引号</strong>；嵌套一层就往里空一格（<strong>缩进</strong>），层次一目了然；所有语法符号（&lt;、&gt;、=、"、/、;）必须切到<strong>英文半角输入法</strong>，绝不能用中文全角标点。  </li>
+<li><strong>为什么</strong>：  <ul>
+<li><strong>为什么建议小写</strong>：可读性强，且与更严格的 XML/XHTML 习惯及现代前端工程规范保持一致。HTML 本身不区分大小写。  </li>
+<li><strong>为什么属性值建议双引号</strong>：一旦属性值里包含空格（例如 alt="a nice photo"），如果不加引号，浏览器会把空格后面的词误认成另一个属性名。  </li>
+<li><strong>为什么标点必须英文半角</strong>：在计算机编码中，中文引号 “ 和英文引号 " 是完全不同的字符编码。浏览器解析器只认 ASCII 英文半角符号作为语法分隔符，遇到中文标点会当成普通文字，导致整个标签失效。</li>
+</ul>
+</li>
+</ul></div><!--/gem:s22b-entry-2--></section>
+<section class="wy-entry" id="s22b-entry-3"><div class="wy-entry-top"><h2 id="s22b-entry-3-h">3. 标记中可以放各种属性，属性值建议用双引号包裹</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>3. 标记中可以放各种属性，属性值建议用双引号包裹</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="3"><li>标记中可以放各种属性，<strong>属性值建议用双引号包裹</strong></li></ol></div></section>
+<section class="wy-entry" id="s22b-entry-4"><div class="wy-entry-top"><h2 id="s22b-entry-4-h">4. 缩进书写，便于阅读</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>4. 缩进书写，便于阅读</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="4"><li><strong>缩进书写</strong>，便于阅读</li></ol></div></section>
+<section class="wy-entry" id="s22b-entry-5"><div class="wy-entry-top"><h2 id="s22b-entry-5-h">5. 标点符号全部使用英文输入法输入</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>5. <u class="wy-ul">标点符号全部使用英文输入法输入</u></p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="5"><li><strong>标点符号全部使用英文输入法输入</strong>（★常考）</li></ol></div></section>
+<section class="wy-entry" id="s22b-entry-6"><div class="wy-entry-top"><h2 id="s22b-entry-6-h">6. 允许部分属性值省略</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>6. 允许部分属性值省略</p></div><div class="wy-source-row"><p><u class="wy-ul">如布尔属性 checked</u>，可以简写为<code>&lt;input type=&quot;checkbox&quot; checked&gt;</code>，无需写 checked=&quot;checked&quot;。</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="6"><li><strong>允许部分属性值省略</strong>（布尔属性）：如 <code>&lt;input type="checkbox" checked&gt;</code>，不必写成 <code>checked="checked"</code></li></ol></div><!--gem:s22b-entry-6--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>：  <ul>
+<li><strong>布尔属性</strong>：就像电灯开关，只有“开/关”两种状态。写了 checked 就代表复选框默认打勾，不用啰嗦地写成 checked="checked"。  </li>
+<li><strong>注释</strong>：写在 &lt;!-- 和 --&gt; 中间的字是留给程序员自己看的备忘录，浏览器渲染网页时会直接跳过，用户页面上看不到。  </li>
+</ul>
+</li>
+<li><strong>为什么</strong>：  <ul>
+<li>布尔属性在 HTML5 中以“属性是否存在”代表真假（存在即为真，不写即为假），省略属性值既减少冗余代码又不容易拼错。  </li>
+<li>注释能解释某块代码的用途，或在调试时临时“屏蔽”某段代码而不用删掉它，提高维护效率。</li>
+</ul>
+</li>
+</ul><h4>自测要点解答</h4><ol>
+<li><strong>认清什么是布尔属性</strong>：只有“是/否”两种状态的开关型属性，典型例子就是复选框默认选中属性 checked。  </li>
+<li><strong>对照完整写法与 HTML5 简写</strong>：  <ul>
+<li>传统完整写法：&lt;input type="checkbox" checked="checked"&gt;  </li>
+<li>HTML5 简写：&lt;input type="checkbox" checked&gt;  </li>
+</ul>
+</li>
+<li><strong>判断对错的规则</strong>：题目如果问“HTML5 中所有属性都必须写成 属性="属性值" 的形式，不能省略属性值”，该说法<strong>错误</strong>——因为<strong>允许部分属性值省略（布尔属性）</strong>。  </li>
+</ol></div><!--/gem:s22b-entry-6--><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">8</span><span>布尔属性可省略值（如 checked）</span></li></ol></div></section>
+<section class="wy-entry" id="s22b-entry-7"><div class="wy-entry-top"><h2 id="s22b-entry-7-h">7. &lt;!--注释内容--&gt;表示注释语句</h2><button class="sh-btn" type="button" data-open-photo data-photos="3" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>7. <code><u class="wy-ul">&lt;!--注释内容--&gt;</u></code>表示注释语句，注释不会在浏览器中显示，用于代码说明。</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><ol start="7"><li><strong>注释</strong>：<code>&lt;!--注释内容--&gt;</code>，注释不会在浏览器中显示，用于代码说明。</li></ol></div><!--gem:s22b-entry-7--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><h4>自测要点解答</h4><ol>
+<li><strong>检查嵌套合法性</strong>：  <ul>
+<li>遵循<strong>先开的后关，后开的先关</strong>原则。  </li>
+<li>&lt;div&gt;&lt;p&gt;文字&lt;/p&gt;&lt;/div&gt;：先开 div，后开 p，先关 p，再关 div → <strong>正确</strong>。  </li>
+<li>&lt;div&gt;&lt;p&gt;文字&lt;/div&gt;&lt;/p&gt;：p 还没关就关了 div → <strong>交叉嵌套，错误</strong>。  </li>
+</ul>
+</li>
+<li><strong>检查大小写与引号缩进</strong>：  <ul>
+<li>HTML <strong>不区分大小写</strong>，但建议统一用<strong>小写</strong>。  </li>
+<li>属性值建议用<strong>双引号</strong>包裹，代码建议<strong>缩进书写</strong>。  </li>
+</ul>
+</li>
+<li><strong>检查标点符号</strong>：  <ul>
+<li>代码里所有尖括号 &lt; &gt;、等号 =、双引号 "、斜杠 / 必须全部使用英文输入法（半角）输入，中文标点会导致报错或失效。  </li>
+</ul>
+</li>
+<li><strong>检查注释语法</strong>：  <ul>
+<li>固定写法：&lt;!--注释内容--&gt;（开头 &lt;!-- 是小于号 + 感叹号 + 两个短横线；结尾 --&gt; 是两个短横线 + 大于号）。  </li>
+<li>效果：不会在浏览器页面中显示，仅用于代码说明。  </li>
+</ul>
+</li>
+</ol></div><!--/gem:s22b-entry-7--><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">5</span><span>不能交叉嵌套；建议小写；英文标点；注释写法</span></li></ol></div></section><section id="extension" class="wy-unit wy-extension"><h2 id="extension-h">延伸</h2><!--gem:ext-html-elements--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><h4>实操题解答</h4><ol>
+<li><strong>审嵌套关系</strong>：外层 &lt;div&gt;...&lt;/div&gt; 包裹内层 &lt;p&gt;...&lt;/p&gt;，没有交叉嵌套，结构意图正确。  </li>
+<li><strong>审标签完整性</strong>：原文此处漏写了一个左尖括号 &lt;，写成了 /p&gt;，浏览器会把 /p&gt; 当成普通正文文字直接显示在网页里，而不会结束段落。  </li>
+<li><strong>修正结果</strong>：</li>
+</ol>
+<pre tabindex="0"><code>&lt;div&gt;
+    &lt;p&gt;这是一段嵌套的文本&lt;/p&gt;
+&lt;/div&gt;</code></pre></div><!--/gem:ext-html-elements--><div class="wy-ext-block" id="ext-html-elements">
+<h4>嵌套规则（常考）</h4>
+<ul>
+<li>可以嵌套：外层包内层，像盒子套盒子。</li>
+<li><strong>不能交叉嵌套</strong>：先开的后关。</li>
+</ul>
+<pre tabindex="0"><code>正确：&lt;div&gt;&lt;p&gt;文字&lt;/p&gt;&lt;/div&gt;
+错误：&lt;div&gt;&lt;p&gt;文字&lt;/div&gt;&lt;/p&gt;</code></pre>
+<div class="tryit">
+  <div class="tryit-bar"><strong>试一试</strong>
+    <div class="tryit-actions" data-pagefind-ignore>
+      <button type="button" class="btn btn-primary tryit-run" data-pagefind-ignore>运行</button>
+      <button type="button" class="btn btn-secondary tryit-reset" data-pagefind-ignore>重置</button>
+    </div>
+  </div>
+  <div class="tryit-grid">
+    <textarea aria-label="试一试" class="tryit-code" spellcheck="false">&lt;div style=&quot;border:1px solid #245444;padding:12px;border-radius:8px&quot;&gt;
+  &lt;h3&gt;外层 div&lt;/h3&gt;
+  &lt;p&gt;内层段落 1&lt;/p&gt;
+  &lt;p&gt;内层段落 2&lt;br&gt;换行后的第二行&lt;/p&gt;
+&lt;/div&gt;</textarea>
+    <iframe class="tryit-preview" sandbox="allow-scripts" title="预览"></iframe>
+  </div>
+</div></div></section><div id="mindmap" class="wy-unit"><div class="wy-section-head"><h2>思维导图</h2><div class="wy-mm-controls" data-pagefind-ignore><button type="button" class="sh-btn" data-mm-zoom="out" aria-label="缩小思维导图" data-pagefind-ignore>−</button><button type="button" class="sh-btn" data-mm-zoom="in" aria-label="放大思维导图">+</button><button type="button" class="sh-btn" data-mm-zoom="reset" aria-label="重置思维导图" data-pagefind-ignore>重置</button></div></div><div class="wy-mm-frame" tabindex="0" aria-label="思维导图"><div class="wy-mm-space"><ul class="wy-mm-src"><li><span>2.2 HTML5 编写注意事项</span><ul><li><span>标记可以嵌套使用，但不能交叉嵌套</span></li><li><span>不区分大小写，建议用小写</span></li><li><span>属性值建议用双引号包裹</span></li><li><span>缩进书写，便于阅读</span></li><li><span>标点符号全部使用英文输入法输入</span></li><li><span>允许部分属性值省略</span><ul><li><span>如布尔属性 checked</span></li></ul></li><li><span><code>&lt;!--注释内容--&gt;</code>表示注释语句</span></li></ul></li></ul></div></div></div><section id="video" class="wy-unit"><h2 id="video-h">视频</h2><a class="chapter-video" href="s21.html#video"><img src="../posters/ch2.jpg" loading="lazy" width="160" height="90" alt=""><strong>第2章 HTML5 文档结构</strong><span>6:51</span></a></section><section id="practice" class="wy-unit"><h2 id="practice-h">习题</h2><ul class="wy-practice-links"><li><a href="#s22b-entry-6">布尔属性可省略值（如 checked）</a></li><li><a href="#s22b-entry-7">不能交叉嵌套；建议小写；英文标点；注释写法</a></li></ul></section></article>
+</div></div></main>
+<dialog class="wy-photo" aria-labelledby="wy-photo-title" data-pagefind-ignore><header><strong id="wy-photo-title">第2章 · 原图 3</strong><div><button type="button" class="sh-btn" data-photo-zoom aria-pressed="false" data-pagefind-ignore>放大</button><button type="button" class="sh-btn" data-photo-close data-pagefind-ignore>关闭</button></div></header><div class="wy-photo-tabs" aria-label="原图" data-pagefind-ignore><button type="button" class="sh-btn" data-photo-number="3" data-photo="../原图/01M6NNXYHM4CKVKAXYFBAB9367.jpg" data-width="3072" data-height="4096">第2章 · 原图 3</button></div><div class="wy-photo-scroll" tabindex="0" data-pagefind-ignore><img alt="第2章 · 原图 3" width="3072" height="4096"></div></dialog>
+<script src="../../assets/js/page-study.js" data-page="wy-s22b" data-subject="web_design"></script>
+</body></html>

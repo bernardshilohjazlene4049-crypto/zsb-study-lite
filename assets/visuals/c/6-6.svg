@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="996" viewBox="0 0 800 996" role="img" aria-labelledby="title desc" data-practice-id="6-6">
+  <title id="title">6-6 · 随堂题分步图解</title>
+  <desc id="desc">下列关于 break 和 continue 语句的说法中，错误的是（ ）。</desc>
+  <rect width="800" height="996" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">6-6 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">下列关于 break 和 continue 语句的说法中，错误的是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="200" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="222" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="238" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="268" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. break 可以用在 switch 语句和循环语句中</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="298" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="328" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. continue 只能用在循环语句中，不能单独用在 switch 语句中</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="358" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="388" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. 在嵌套循环的内层使用 break 可以一次性跳出所有外层循环</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="418" width="720" height="80" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="448" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. 在 for 循环中执行 continue 后，会先执行表达式 3（步进），</text>
+    <text x="60" y="476" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">再判断表达式 2（条件）</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="518" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="540" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="556" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="586" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 对：break 用于结束当前层循环或当前层 switch。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 610 V 624 M 394 618 L 400 624 L 406 618" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="628" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="658" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 对：continue 专用于循环语句，结束本次循环进入下次循环。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 682 V 696 M 394 690 L 400 696 L 406 690" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="700" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="730" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 错：break 只能跳出当前所在的那一层循环，</text>
+    <text x="60" y="758" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">不能一次跳出所有外层循环。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 782 V 796 M 394 790 L 400 796 L 406 790" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="800" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="830" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 对：for 循环中 continue 直接前往步进，再进行条件判断。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="872" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="894" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="910" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="940" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C。</text>
+  </g>
+</svg>

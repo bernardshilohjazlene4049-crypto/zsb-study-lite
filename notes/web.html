@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f9fb">
+  <meta name="description" content="网页制作基础课堂笔记：CSS引入、链接伪类、文本属性、结构化选择器、表单与原生输入控件。">
+  <title>网页制作基础课堂笔记 · 辽宁专升本</title>
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/notes/web.html">
+  <link rel="stylesheet" href="../assets/css/site-unify.css">
+  <link rel="stylesheet" href="../assets/css/site-shell.css">
+  <link rel="stylesheet" href="../assets/css/classroom-notes.css">
+  <script src="../assets/js/site-shell.js"></script>
+  <meta name="zsb-module" content="notes">
+  <meta name="zsb-status" content="ready">
+
+<!-- videos-v1:start -->
+<link rel="stylesheet" href="../assets/css/videos-v1.css">
+<script defer src="../assets/js/videos-v1.js" data-download-base="https://github.com/bernardshilohjazlene4049-crypto/zsb-study-lite/releases/download/videos-v1/"></script>
+<!-- videos-v1:end -->
+<link rel="stylesheet" href="../assets/css/lab-viz.css">
+<script src="../assets/js/lab-viz.js" defer></script>
+</head>
+<body class="notes-page" data-note-sources="data/web-sources.json" data-note-subject="web_design">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="site-brand" href="../index.html"><span class="site-brand__name">辽宁专升本 · 计算机类学习站</span></a>
+      <nav class="site-nav" aria-label="全站导航"><a href="../index.html">首页</a><a href="index.html">课堂笔记</a><a href="../search.html" data-pagefind-ignore>搜索</a></nav>
+    </div>
+  </header>
+  <main class="notes-main" id="main">
+    <nav class="notes-breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span aria-hidden="true">/</span><a href="index.html">课堂笔记</a><span aria-hidden="true">/</span><span aria-current="page">网页制作基础</span></nav>
+    <section class="notes-hero">
+      <p class="notes-eyebrow">WEB · CLASS NOTES</p>
+      <h1 class="notes-title">网页制作基础：CSS 与表单</h1>
+      <p class="notes-lead">按悦悦老师课堂截图整理。把代码画面里的试验拆成“它解决什么问题、怎么写、容易错在哪里”，并保留 17 张原始截图供对照。</p>
+      <div class="notes-stats">
+        <span class="notes-stat"><strong>5</strong> 个主题</span>
+        <span class="notes-stat"><strong>17</strong> 张课堂图</span>
+        <span class="notes-stat"><strong>7</strong> 个自测问题</span>
+      </div>
+      <div class="notes-actions"><a class="sh-btn sh-btn--primary" href="#css-pseudo">从 CSS 开始</a><a class="sh-btn" href="map.html#web">查看学习地图</a><a class="sh-btn" href="sources.html?subject=web_design">原图总库</a></div>
+    </section>
+    <nav class="note-subnav" aria-label="本页主题"><button class="notes-toc-toggle" type="button" data-toc-toggle aria-controls="notes-toc" aria-expanded="false" data-pagefind-ignore>章节目录</button><a href="#css-pseudo">CSS 与链接</a><a href="#text">文本属性</a><a href="#selectors">结构化选择器</a><a href="#forms">表单结构</a><a href="#widgets">原生控件</a><a href="#source-index">原图索引</a></nav>
+    <div class="notes-layout">
+      <aside class="notes-toc" id="notes-toc" aria-label="章节目录">
+        <button class="notes-toc__close" type="button" data-toc-close>关闭目录</button>
+        <a class="notes-toc__subject" href="index.html"><span>网页制作基础</span><span>↗</span></a>
+        <h2 class="notes-toc__title">学习目录</h2>
+        <ol class="notes-toc__list">
+          <li><a href="#css-pseudo"><span class="notes-toc__no">01</span><span>CSS 引入、颜色与链接伪类</span></a></li>
+          <li><a href="#text"><span class="notes-toc__no">02</span><span>文本溢出、阴影、缩进与空白</span></a></li>
+          <li><a href="#selectors"><span class="notes-toc__no">03</span><span>:root 与 :not 选择器</span></a></li>
+          <li><a href="#forms"><span class="notes-toc__no">04</span><span>表单、表格与关联属性</span></a></li>
+          <li><a href="#widgets"><span class="notes-toc__no">05</span><span>datalist 与范围滑块</span></a></li>
+          <li><a href="#source-index"><span class="notes-toc__no">附</span><span>原始截图与待补清单</span></a></li>
+        </ol>
+      </aside>
+      <div class="notes-content">
+        <section class="note-section" id="css-pseudo">
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1-css-pseudo" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="web.class.css" data-asset="web.class.css.mp4" data-duration="147.0" data-bytes="2874468" data-sha256="8e8992a8c3826e06baf2eaae0235e38f5f7bba562effe48761d480dabf3d30f2"><img data-cover="../assets/videos-v1/posters/web.class.css.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">CSS 引入、颜色与链接伪类</span> <span class="v1-time">2:27</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+
+          <header class="note-section__head"><span class="note-section__no">01</span><div><h2 id="css-pseudo-h">CSS 引入、颜色与链接伪类</h2><p class="note-section__summary">同一个页面可以同时使用外部样式表、内部 style 和行内 style；链接有未访问、已访问、悬停、按下四种状态。</p></div></header>
+          <div class="concept-grid">
+            <article class="concept-card"><h3>外部样式表</h3><p>将样式写在 `.css` 文件中，再由 HTML 的 `link` 引入，便于多个页面共享。</p><pre class="code-block"><code>&lt;link rel="stylesheet" href="css/c1.css"&gt;</code></pre></article>
+            <article class="concept-card"><h3>内部与行内样式</h3><p>内部样式写在 `&lt;style&gt;`；行内样式写在元素 `style` 属性中。样式的最终结果仍受来源、选择器优先和书写顺序影响。</p></article>
+            <article class="concept-card"><h3>颜色值</h3><p>`red`、`blue` 是颜色关键字，`#fff` 是十六进制，`rgb(0,0,255)` 表示蓝。多个属性之间用分号分隔。</p></article>
+            <article class="concept-card"><h3>链接四状态</h3><ul><li>`:link` 未访问</li><li>`:visited` 已访问</li><li>`:hover` 鼠标悬停</li><li>`:active` 按下时</li></ul></article>
+          </div>
+          <div class="link-demo"><strong>链接状态试验</strong><a href="#css-pseudo-demo" id="css-pseudo-demo">悬停或按下这个链接</a><p class="question__source">课堂示意：:link、:hover、:active 可直接观察；:visited 受浏览器历史与隐私规则影响，不适合在页面里伪造。</p></div>
+          <pre class="code-block"><code>a:link { color: red; }
+a:visited { color: green; }
+a:hover { color: yellow; font: 30px "楷体"; }
+a:active { color: blue; }</code></pre>
+          <details class="question" id="eg-css-1"><summary>自测：给链接设置 30px 楷体，为什么放在 `a:hover` 中只会在悬停时生效？</summary><div class="question__body"><p>`a:hover` 只在指针位于链接上时匹配，字体属性自然也只在悬停状态应用。若希望链接默认就是这个字体，应写到 `a` 或 `a:link` 的普通规则。</p><p class="question__source">课堂自测，依据第 2 张链接伪类截图整理。</p></div></details><!--lab:eg-css-1--><div class="wy-viz" data-pagefind-ignore><h3>可视化讲解</h3><figure class="lab" data-lab="link"></figure></div><!--/lab:eg-css-1--><!--lab:illus-eg-css-1--><div class="wy-illus" data-illus="eg-css-1"><a class="wy-illus-link" href="../wy/illus/web-05-link.webp" target="_blank" rel="noopener"><img src="../wy/illus/web-05-link.webp" alt="链接伪类四态讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-eg-css-1-->
+          <details class="question" id="eg-css-2"><summary>自测：外部样式表、内部样式和行内样式，分别适合什么场景？</summary><div class="question__body"><p>外部样式表便于多个页面共享和维护；内部样式适合单个页面的集中规则；行内样式只影响一个元素，优先级直观但不利于批量维护。</p><p class="question__source">课堂自测，依据第 1–4 张 CSS 与链接截图整理。</p></div></details><!--lab:eg-css-2--><div class="wy-viz" data-pagefind-ignore><h3>可视化讲解</h3><figure class="lab" data-lab="howto"></figure></div><!--/lab:eg-css-2--><!--lab:illus-eg-css-2--><div class="wy-illus" data-illus="eg-css-2"><a class="wy-illus-link" href="../wy/illus/web-03-css-include.webp" target="_blank" rel="noopener"><img src="../wy/illus/web-03-css-include.webp" alt="CSS三种引入方式讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-eg-css-2-->
+          <details class="source-drawer"><summary>查看本章原始截图</summary><div class="source-grid" data-source-group="css-pseudo"></div></details>
+        </section>
+        <section class="note-section" id="text">
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1-text" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="web.class.text" data-asset="web.class.text.mp4" data-duration="145.24" data-bytes="2961694" data-sha256="9c71f45586f694fb37e9e0144076916738ae6ae65f73890d518ebfb1fa7eadd1"><img data-cover="../assets/videos-v1/posters/web.class.text.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">文本溢出、阴影、缩进与空白</span> <span class="v1-time">2:25</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+
+          <header class="note-section__head"><span class="note-section__no">02</span><div><h2 id="text-h">文本溢出、阴影、缩进与空白</h2><p class="note-section__summary">这组属性都作用在文本呈现上，但解决的是不同问题：截断、装饰、段落开头和空格换行规则。</p></div></header>
+          <div class="demo-pair">
+            <div class="demo-box"><strong>单行溢出</strong><p class="demo-ellipsis">这是一段故意写得足够长的文字，用来展示 text-overflow: ellipsis 的效果。</p><code>overflow:hidden; white-space:nowrap; text-overflow:ellipsis;</code></div>
+            <div class="demo-box"><strong>text-shadow</strong><p class="demo-shadow">文字阴影</p><code>3px 3px 0 #d8d2ff, 7px 7px 10px #bbb;</code></div>
+          </div>
+          <div class="concept-grid">
+            <article class="concept-card"><h3>text-overflow</h3><p>`clip` 直接裁掉；`ellipsis` 在末尾显示省略号。单行省略通常同时需要 `overflow:hidden` 和 `white-space:nowrap`。</p></article>
+            <article class="concept-card"><h3>text-shadow</h3><p>格式：水平偏移 垂直偏移 模糊半径 颜色。前两个偏移可为负，模糊半径不可为负；可写多个阴影，用逗号分隔。</p></article>
+            <article class="concept-card"><h3>text-indent</h3><p>设置首行缩进。`2em` 相当于两个当前字体字号；百分比相对包含块宽度。常用于块级元素，行内元素通常不生效。</p></article>
+            <article class="concept-card"><h3>white-space</h3><ul><li>`normal`：连续空白折叠，自动换行</li><li>`pre`：保留空白，按原样换行</li><li>`nowrap`：折叠空白，不自动换行</li><li>`pre-wrap`：保留空白并自动换行</li><li>`pre-line`：折叠部分空白但保留换行</li></ul></article>
+          </div>
+          <details class="question" id="eg-text-1"><summary>自测：`text-overflow: ellipsis` 单独写为什么经常看不到省略号？</summary><div class="question__body"><p>文本必须先真正溢出并被裁剪。常见单行答案还要设置 `overflow:hidden` 与 `white-space:nowrap`。多行省略通常需要浏览器支持的额外布局方案。</p><p class="question__source">课堂自测，依据第 5–6、9–10 张截图整理。</p></div></details>
+          <details class="question" id="eg-text-2"><summary>自测：`white-space: nowrap` 与 `pre-wrap` 的关键区别是什么？</summary><div class="question__body"><p>`nowrap` 折叠连续空白并禁止自动换行；`pre-wrap` 保留空白和换行，同时允许文本在需要时自动换行。</p><p class="question__source">课堂自测，依据第 9–10 张文本属性截图整理。</p></div></details><!--lab:eg-text-2--><div class="wy-viz" data-pagefind-ignore><h3>可视化讲解</h3><figure class="lab" data-lab="text"></figure></div><!--/lab:eg-text-2--><!--lab:illus-eg-text-2--><div class="wy-illus" data-illus="eg-text-2"><a class="wy-illus-link" href="../wy/illus/web-06-text.webp" target="_blank" rel="noopener"><img src="../wy/illus/web-06-text.webp" alt="文本样式讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-eg-text-2-->
+          <details class="source-drawer"><summary>查看本章原始截图</summary><div class="source-grid" data-source-group="text"></div></details>
+        </section>
+        <section class="note-section" id="selectors">
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1-selectors" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="web.class.selectors" data-asset="web.class.selectors.mp4" data-duration="123.88" data-bytes="2435713" data-sha256="1745e3792a1328ed528c184244896d4721bca85822f8312c94332fd9979c539b"><img data-cover="../assets/videos-v1/posters/web.class.selectors.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">:root 与 :not 选择器</span> <span class="v1-time">2:04</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+
+          <header class="note-section__head"><span class="note-section__no">03</span><div><h2 id="selectors-h">`:root` 与 `:not` 选择器</h2><p class="note-section__summary">`:root` 指向文档根元素，`:not(...)` 匹配参数条件之外的元素。</p></div></header>
+          <div class="concept-grid">
+            <article class="concept-card"><h3>`:root`</h3><p>匹配文档的根元素，HTML 中就是 `&lt;html&gt;`。常用来声明全局 CSS 自定义属性，让变量在整个文档中可继承。</p><pre class="code-block"><code>:root {
+  --brand: #5b4bde;
+  --muted: #667085;
+}</code></pre></article>
+            <article class="concept-card"><h3>`:not()`</h3><p>否定伪类，排除括号中的选择器。例如 `:not(p)` 选择不是段落的元素。它会影响“哪些元素获得样式”，并不会删除被排除元素。</p><pre class="code-block"><code>p:not(.lead) { color: #444; }</code></pre></article>
+          </div>
+          <div class="selector-demo" aria-label="not 选择器匹配示意"><strong>p:not(.is-excluded)</strong><p>普通段落：符合选择器，显示绿色强调。</p><p class="is-excluded">带 .is-excluded：被排除，不显示绿色强调。</p></div>
+          <div class="note-callout"><strong>易错：</strong>`:not(p)` 中括号里写的是要排除的条件；`:root` 不是 `.root` 类选择器，前面的冒号不能省略。</div>
+          <div class="cross-course-links"><strong>回到网页设计主课</strong><a href="../wy/css/selectors.html">CSS 选择器完整课 →</a><a href="../wy/css/pseudo.html">伪类与伪元素 →</a></div>
+          <details class="question" id="eg-selectors-1"><summary>自测：`:not(.tip)` 会不会选择 class 包含 `tip` 的元素？</summary><div class="question__body"><p>不会。它匹配没有 `.tip` 类的元素。若要给 `.tip` 设置样式，应直接使用 `.tip`。</p><p class="question__source">课堂自测，依据第 7–8 张截图整理。</p></div></details><!--lab:eg-selectors-1--><div class="wy-viz" data-pagefind-ignore><h3>可视化讲解</h3><figure class="lab" data-lab="selectors"></figure></div><!--/lab:eg-selectors-1--><!--lab:illus-eg-selectors-1--><div class="wy-illus" data-illus="eg-selectors-1"><a class="wy-illus-link" href="../wy/illus/web-07-pseudo.webp" target="_blank" rel="noopener"><img src="../wy/illus/web-07-pseudo.webp" alt=":root与:not伪类讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-eg-selectors-1-->
+          <details class="source-drawer"><summary>查看本章原始截图</summary><div class="source-grid" data-source-group="selectors"></div></details>
+        </section>
+        <section class="note-section" id="forms">
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1-forms" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="web.class.forms" data-asset="web.class.forms.mp4" data-duration="143.6" data-bytes="2887146" data-sha256="e7272c54f6ec9edc242b884710ebbb76db18f879c396f6b8eb9e10da55cface0"><img data-cover="../assets/videos-v1/posters/web.class.forms.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">表单、表格与 form 关联属性</span> <span class="v1-time">2:24</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+
+          <header class="note-section__head"><span class="note-section__no">04</span><div><h2 id="forms-h">表单、表格与 form 关联属性</h2><p class="note-section__summary">表单负责收集数据，表格负责表格数据展示。不要在表格结构允许的位置随意塞表单，并注意 HTML5 的 form 关联方式。</p></div></header>
+          <div class="concept-grid">
+            <article class="concept-card"><h3>正确嵌套</h3><p>可以把 table 放进 form，也可以在每个单元格 `td` 内放独立表单。直接把 form 塞在不允许的子元素位置会形成无效结构。</p></article>
+            <article class="concept-card"><h3>HTML5 `form` 关联</h3><p>输入控件即使位于 `&lt;form&gt;` 外，也可通过 `form="表单id"` 声明所属表单。课堂第 12 张写了“一个控件可从属多个表单”，但现行 HTML 标准的 `form` 属性是一个 ID 引用；本站示例按单个 id 整理，考场若按指定教材作答请留意这个差异。</p><pre class="code-block"><code>&lt;form id="search"&gt;…&lt;/form&gt;
+&lt;input type="text" form="search"&gt;</code></pre></article>
+          </div>
+          <div class="source-difference" aria-label="课件原文与现行标准差异">
+            <div><strong>课件原文</strong><span>课堂第 12 张写有一个控件可从属多个表单。</span></div>
+            <div><strong>现行标准</strong><span>input 的 form 属性保存一个表单 ID 引用。</span></div>
+            <div><strong>作答提示</strong><span>先按题目指定教材作答，同时保留标准差异，不把两者混写成同一规则。</span></div>
+          </div>
+          <div class="form-map" aria-label="表单 id 与外部输入控件关联示意">
+            <div class="form-map__row"><div class="form-map__box"><strong>form id="search"</strong>定义表单归属</div><span class="form-map__arrow" aria-hidden="true">↔</span><div class="form-map__box"><strong>form="search"</strong>表外控件声明所属表单</div></div>
+            <p class="question__source">依据现行 HTML 标准，form 属性是一个 ID 引用；课件关于“从属多个表单”的课堂表述已单独标明差异。</p>
+          </div>
+          <div class="cross-course-links"><strong>回到网页设计主课</strong><a href="../wy/html/forms.html">HTML 表单基础 →</a><a href="../wy/html5/form-elements.html">HTML5 表单元素 →</a></div>
+          <pre class="code-block"><code>&lt;form action="search.php" method="get"&gt;
+  &lt;table&gt;&lt;tr&gt;&lt;td&gt;&lt;input type="text" name="q"&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/form&gt;</code></pre>
+          <details class="question" id="eg-forms-1"><summary>自测：一个 input 放在 form 后面，还能提交到这个表单吗？</summary><div class="question__body"><p>可以。为 form 设置 id，再在 input 上写 `form="对应id"`，即可建立关联。没有关联属性时，表外的普通控件不会自动属于就近表单。</p><p class="question__source">课堂自测，依据第 11–12 张截图整理。</p></div></details><!--lab:eg-forms-1--><div class="wy-viz" data-pagefind-ignore><h3>可视化讲解</h3><figure class="lab" data-lab="forms"></figure></div><!--/lab:eg-forms-1--><!--lab:illus-eg-forms-1--><div class="wy-illus" data-illus="eg-forms-1"><a class="wy-illus-link" href="../wy/illus/web-08-form.webp" target="_blank" rel="noopener"><img src="../wy/illus/web-08-form.webp" alt="表单与form属性讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-eg-forms-1-->
+          <details class="source-drawer"><summary>查看本章原始截图</summary><div class="source-grid" data-source-group="forms"></div></details>
+        </section>
+        <section class="note-section" id="widgets">
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1-widgets" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="web.class.widgets" data-asset="web.class.widgets.mp4" data-duration="82.28" data-bytes="1583399" data-sha256="052bb494872d896c597042e8fc3d2a2dcf6bd63756614cb42b04b9ab33940002"><img data-cover="../assets/videos-v1/posters/web.class.widgets.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">datalist 与范围滑块</span> <span class="v1-time">1:22</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+
+          <header class="note-section__head"><span class="note-section__no">05</span><div><h2 id="widgets-h">datalist 与范围滑块</h2><p class="note-section__summary">用原生 HTML 给文本输入提供建议值和数值范围，减少手工校验。</p></div></header>
+          <div class="concept-grid">
+            <article class="concept-card"><h3>`datalist`</h3><p>给 `&lt;datalist&gt;` 设置 id，再用输入框的 `list` 属性关联。用户仍可输入列表外的值，这点与只能从固定选项中选择的 `select` 不同。</p><pre class="code-block"><code>&lt;input list="schools"&gt;
+&lt;datalist id="schools"&gt;
+  &lt;option value="辽宁大学"&gt;
+&lt;/datalist&gt;</code></pre></article>
+            <article class="concept-card"><h3>`input[type=range]`</h3><p>用 `min`、`max`、`step`、`value` 控制范围、步长和初始值。未指定时常见默认范围是 0–100，步长为 1。</p><pre class="code-block"><code>&lt;input type="range" min="0" max="100" step="5" value="50"&gt;</code></pre></article>
+          </div>
+          <div class="demo-pair">
+            <div class="range-demo"><strong>范围滑块</strong><div class="range-demo__row"><input id="web-range" type="range" min="0" max="100" step="5" value="50" aria-label="范围滑块示例"><output for="web-range" data-range-output>50</output></div><p class="question__source">也可以直接使用键盘方向键改变数值。</p></div>
+            <div class="datalist-demo"><strong>datalist 输入建议</strong><label for="school-choice">输入或选择学校</label><input id="school-choice" list="school-options" placeholder="例如：辽宁大学"><datalist id="school-options"><option value="辽宁大学"><option value="大连理工大学"><option value="东北大学"><option value="沈阳工业大学"></datalist><p class="question__source">datalist 提供建议，不限制用户输入列表外的值。</p></div>
+          </div>
+          <details class="question" id="eg-widgets-1"><summary>自测：`list="schools"` 中的 schools 写在哪里？</summary><div class="question__body"><p>写在 `&lt;datalist&gt;` 的 `id` 上，输入框的 `list` 保存的是 datalist 的 id，而不是“值列表”的内容。</p><p class="question__source">课堂自测，依据第 13–14 张截图整理。</p></div></details><!--lab:eg-widgets-1--><div class="wy-viz" data-pagefind-ignore><h3>可视化讲解</h3><figure class="lab" data-lab="widgets"></figure></div><!--/lab:eg-widgets-1--><!--lab:illus-eg-widgets-1--><div class="wy-illus" data-illus="eg-widgets-1"><a class="wy-illus-link" href="../wy/illus/web-09-datalist.webp" target="_blank" rel="noopener"><img src="../wy/illus/web-09-datalist.webp" alt="datalist与range讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-eg-widgets-1-->
+          <details class="source-drawer"><summary>查看本章原始截图</summary><div class="source-grid" data-source-group="widgets"></div></details>
+        </section>
+        <section class="note-section" id="source-index">
+          <header class="note-section__head"><span class="note-section__no">附</span><div><h2 id="source-index-h">原始截图与待补清单</h2><p class="note-section__summary">14 张高清截图已按主题整理；3 张课堂手绘图只有低清预览，暂不从模糊画面猜测内容。</p></div></header>
+          <div class="note-callout"><strong>资料边界：</strong>这些是课堂示例与自测，不代表官方题库或完整考试范围。代码示例以培养判断为主，实际浏览器行为还需结合兼容性与项目要求。</div>
+          <div class="notes-actions"><a class="sh-btn" href="sources.html?subject=web_design">查看全部 17 张资料</a><a class="sh-btn" href="map.html#web">返回知识地图</a></div>
+          <details class="source-drawer" open><summary>查看低清预览</summary><div class="source-grid" data-source-group="sketches"></div></details>
+        </section>
+      </div>
+    </div>
+  </main>
+  <dialog class="notes-dialog" data-note-dialog aria-labelledby="note-dialog-title">
+    <div class="notes-dialog__bar"><strong class="notes-dialog__title" id="note-dialog-title" data-dialog-title>原始截图</strong><button class="sh-btn" type="button" data-dialog-close data-pagefind-ignore>关闭</button></div>
+    <img alt="">
+  </dialog>
+  <script src="../assets/js/classroom-notes.js"></script>
+</body>
+</html>

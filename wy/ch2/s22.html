@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2.2 HTML5 文档结构 · 网页设计 · 辽宁专升本</title>
+<meta name="description" content="网页设计 · 2.2 HTML5 文档结构">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site-unify.css">
+<link rel="stylesheet" href="../../assets/css/site-shell.css">
+<script src="../../assets/js/site-shell.js"></script>
+<link rel="stylesheet" href="../../assets/css/wy-points.css">
+<script src="../../assets/js/wy-points.js" defer></script>
+
+<script src="../playground.js" defer></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/wy/ch2/s22.html">
+  <meta name="zsb-module" content="web_design">
+  <meta name="zsb-status" content="ready">
+<link rel="stylesheet" href="../../assets/css/lab-viz.css">
+<script src="../../assets/js/lab-viz.js" defer></script>
+</head>
+<body class="wy-points-page">
+<header class="site-header"><div class="site-header__inner"><a class="site-brand" href="../../index.html">辽宁专升本</a><nav class="site-nav" aria-label="全站导航"><a href="../../search.html" data-pagefind-ignore>搜索</a></nav></div></header>
+<main class="site-main"><div class="site-container">
+<div class="wy-layout" data-chapter="web.ch2">
+<article class="sh-card wy-sheet"><header class="wy-point-head"><span class="wy-point-no">2.2</span><h1>2.2 HTML5 文档结构</h1></header><!--lab:illus--><div class="wy-illus" data-illus="wy.ch2.s22"><a class="wy-illus-link" href="../illus/web-02-structure.webp" target="_blank" rel="noopener"><img src="../illus/web-02-structure.webp" alt="HTML5文档结构讲解图" width="1086" height="1448" loading="lazy" decoding="async"></a></div><!--/lab:illus-->
+<section class="wy-entry" id="s22-entry-1"><div class="wy-entry-top"><h2 id="s22-entry-1-h">引言：四部分组成</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row wy-source-title"><h3>2.2 HTML5 文档结构</h3></div><div class="wy-source-row"><p>HTML 语言目前所用的版本是 HTML5,该版本文档结构由声明、根标签、头部标签和主体标签四部分组成：</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><p>当前主流版本是 <strong>HTML5</strong>。文档结构四部分：<strong>声明、根标签、头标签、体标签</strong>。</p></div><!--gem:s22-entry-1--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>： 一个标准 HTML5 网页就像一封正式公文：第一行亮明“这是 HTML5 文件”（声明），外面套一个大信封（根标签 &lt;html&gt;），里面分上下两格——上格放给浏览器看的“幕后配置”（头标签 &lt;head&gt;），下格放给用户看的“正文画面”（体标签 &lt;body&gt;）。  </li>
+<li><strong>为什么</strong>： 把“元数据配置”和“可见页面内容”拆进 &lt;head&gt; 和 &lt;body&gt;，浏览器就能<strong>先读配置</strong>（比如先知道编码是 utf-8、标题叫 myweb），再按正确的编码去渲染 &lt;body&gt; 里的文字，避免边显示边乱码或页面闪动。</li>
+</ul><h4>自测要点解答</h4><ol>
+<li><strong>背熟四部分名称与先后顺序</strong>：  <ul>
+<li>第 1 部分：<strong>声明</strong> → &lt;!doctype html&gt;（文档类型声明，告诉浏览器当前是 HTML5 标准）。  </li>
+<li>第 2 部分：<strong>根标签</strong> → &lt;html&gt;...&lt;/html&gt;（包裹整个 HTML 文档）。  </li>
+<li>第 3 部分：<strong>头部标签（文件头）</strong> → &lt;head&gt;...&lt;/head&gt;（存放编码、标题、元数据等基础配置）。  </li>
+<li>第 4 部分：<strong>主体标签（文件体）</strong> → &lt;body&gt;...&lt;/body&gt;（存放所有页面可见内容，显示在浏览器主窗口）。  </li>
+</ul>
+</li>
+<li><strong>分辨包含关系</strong>：&lt;!doctype html&gt; 独立写在最前面，在 &lt;html&gt; 之外；&lt;head&gt; 和 &lt;body&gt; 是并列的<strong>兄弟关系</strong>，且都被包裹在根标签 &lt;html&gt; 内部。  </li>
+<li><strong>走读最小完整代码验证输出</strong>：代码里 &lt;title&gt;myweb&lt;/title&gt; 决定标签栏文字，&lt;body&gt;中国，你好！&lt;/body&gt; 决定主窗口文字。  </li>
+</ol></div><!--/gem:s22-entry-1--><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">3</span><span>HTML5 四部分结构：声明、根、头、体</span></li></ol></div></section>
+<section class="wy-entry" id="s22-entry-2"><div class="wy-entry-top"><h2 id="s22-entry-2-h">最小完整示例</h2></div><div class="wy-supplement wy-paper"><h3>整理</h3><h3>最小完整示例</h3><pre tabindex="0"><code>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;meta charset="utf-8"&gt;
+    &lt;title&gt;myweb&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    中国，你好！
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre><p>浏览器标签栏显示 <code>myweb</code>，主窗口显示「中国，你好！」。</p></div><!--lab:s22-entry-2--><div class="wy-viz wy-paper" data-pagefind-ignore data-lab-block="1"><h3>可视化讲解</h3><figure class="lab" data-lab="structure"></figure></div><!--/lab-block--><!--/lab:s22-entry-2--></section>
+<section class="wy-entry" id="s22-entry-3"><div class="wy-entry-top"><h2 id="s22-entry-3-h">2. 结构说明</h2><button class="sh-btn" type="button" data-open-photo data-photos="2" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row"><p>2. 结构说明：</p></div><div class="wy-bracket">
+<div class="wy-source-row"><p>●<code>&lt;!doctype html&gt;</code>：<u class="wy-ul">文档类型声明</u>，告诉浏览器当前是 HTML5 标准。</p></div>
+<div class="wy-source-row"><p>●<code>&lt;html&gt;</code>：<u class="wy-ul">根标签</u>，包裹整个 HTML 文档。</p></div>
+<div class="wy-source-row"><p>●<code>&lt;head&gt;</code>：<u class="wy-ul">文件头标签</u>，存放网页的基础配置信息（如编码、标题、元数据）。</p></div>
+<div class="wy-source-row"><p>●<code>&lt;meta&gt;</code>：<u class="wy-ul">元数据标签</u>。</p><span class="wy-hand">utf-8 万国码 设置网页的编码格式 GB2312</span></div>
+<div class="wy-source-row"><p>●<code>&lt;title&gt;</code>：<u class="wy-ul">网页标题标签</u>，显示在浏览器标签栏。</p><span class="wy-hand">唯一 必须在<code>&lt;head&gt;&lt;/head&gt;</code>里</span></div>
+<div class="wy-source-row"><p>●<code>&lt;body&gt;</code>：<u class="wy-ul">文件体标签</u>，所有页面可见内容都写在这里，会在浏览器主窗口中显示。</p></div>
+</div><div class="wy-source-row"><p>浏览器运行效果如图所示：</p></div><div class="wy-browser"><div class="wy-browser-tab">myweb</div><div class="wy-browser-address">127.0.0.1:8848/网页教材示...</div><div class="wy-browser-body">中国，你好！</div></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><h3>结构说明</h3><div class="tablewrap"><table><thead><tr><th>标签</th><th>作用</th></tr></thead><tbody><tr><td><code>&lt;!doctype html&gt;</code></td><td>文档类型声明，告诉浏览器当前是 HTML5 标准</td></tr><tr><td><code>&lt;html&gt;</code></td><td><strong>根标签</strong>，包裹整个 HTML 文档</td></tr><tr><td><code>&lt;head&gt;</code></td><td><strong>文件头</strong>，存放基础配置（编码、标题、元数据）</td></tr><tr><td><code>&lt;meta&gt;</code></td><td>元数据标签（如设置编码 utf-8 / GB2312）</td></tr><tr><td><code>&lt;title&gt;</code></td><td>网页标题，显示在浏览器<strong>标签栏</strong>；★ <strong>唯一必须写在 <code>&lt;head&gt;&lt;/head&gt;</code> 里的内容</strong></td></tr><tr><td><code>&lt;body&gt;</code></td><td><strong>文件体</strong>，所有页面可见内容写在这里，显示在浏览器主窗口</td></tr></tbody></table></div></div><!--gem:s22-entry-3--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>：  <ul>
+<li>&lt;!doctype html&gt;：写在最顶行，给浏览器打招呼“请按 HTML5 规矩解析我”。  </li>
+<li>&lt;html&gt;...&lt;/html&gt;：最外层总包裹，所有网页标签都装在它肚子里。  </li>
+<li>&lt;head&gt;...&lt;/head&gt;：后台配置区，里面的东西不直接画在网页白纸上。  </li>
+<li>&lt;meta&gt;：写网页的编码等元信息，常见编码 utf-8（万国码，支持全球绝大多数文字）和 GB2312（中文简体）。  </li>
+<li>&lt;body&gt;...&lt;/body&gt;：前台展示区，你在网页里看到的字、图、按钮全放这里。  </li>
+</ul>
+</li>
+<li><strong>为什么</strong>：  <ol>
+<li>为什么要写 &lt;!doctype html&gt;？如果不写文档声明，浏览器可能会退回“怪异模式（Quirks Mode）”去兼容上古时代的网页，导致盒模型和排版出现偏差。  </li>
+<li>为什么 &lt;meta charset="utf-8"&gt; 很重要？计算机底层只认二进制 0 和 1，如果网页保存时用 utf-8 编码，浏览器却猜成 GB2312 解码，汉字就会变成乱码。  </li>
+</ol>
+</li>
+</ul><h4>自测要点解答</h4><ol start="2">
+<li><strong>紧扣教材原文作答</strong>：  <ul>
+<li>位置：显示在浏览器<strong>标签栏</strong>（不是页面正文的 &lt;h1&gt; 标题）。  </li>
+</ul>
+</li>
+<li><strong>避开两个常见混淆</strong>：  <ul>
+<li>不要把 &lt;title&gt; 和 &lt;body&gt; 里的标题标签 &lt;h1&gt; 搞混。  </li>
+</ul>
+</li>
+</ol></div><!--/gem:s22-entry-3--><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">4</span><span><code>&lt;title&gt;</code> 是唯一必须在 <code>&lt;head&gt;</code> 里的内容</span></li></ol></div></section><section id="extension" class="wy-unit wy-extension"><h2 id="extension-h">延伸</h2><div class="wy-ext-block" id="ext-html-basic"><div class="page-hero page-hero--compact">
+  <h3>HTML 基础</h3>
+
+  <p class="lead">一份合格网页至少包含：文档声明、根元素、头部、主体。第2章已讲四部分结构，这里补上「标题 / 段落 / 链接 / 图片」四件套实例。</p>
+</div>
+<pre tabindex="0"><code>&lt;!doctype html&gt;
+&lt;html lang="zh-CN"&gt;
+&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;title&gt;页面标题&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;一级标题&lt;/h1&gt;
+  &lt;p&gt;段落文字。&lt;/p&gt;
+  &lt;a href="https://example.com"&gt;链接文字&lt;/a&gt;
+  &lt;img src="pic.jpg" alt="说明文字"&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+<div class="tryit">
+  <div class="tryit-bar"><strong>试一试</strong>
+    <div class="tryit-actions" data-pagefind-ignore>
+      <button type="button" class="btn btn-primary tryit-run" data-pagefind-ignore>运行</button>
+      <button type="button" class="btn btn-secondary tryit-reset" data-pagefind-ignore>重置</button>
+    </div>
+  </div>
+  <div class="tryit-grid">
+    <textarea aria-label="试一试" class="tryit-code" spellcheck="false">&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;基础页&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;欢迎学习网页设计&lt;/h1&gt;
+  &lt;p&gt;这是一个段落。下面是一个链接：&lt;/p&gt;
+  &lt;p&gt;&lt;a href=&quot;https://example.com&quot; target=&quot;_blank&quot;&gt;打开示例站&lt;/a&gt;&lt;/p&gt;
+  &lt;p&gt;图片需要有效地址才会显示；先用占位说明：&lt;/p&gt;
+  &lt;p&gt;&lt;img src=&quot;https://via.placeholder.com/160x80&quot; alt=&quot;占位图&quot; width=&quot;160&quot; height=&quot;80&quot;&gt;&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+    <iframe class="tryit-preview" sandbox="allow-scripts" title="预览"></iframe>
+  </div>
+
+</div></div><!--gem:ext-html5-intro--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>： 日常最常见的网页骨架内容是“标题 &lt;h1&gt;、段落 &lt;p&gt;、超链接 &lt;a&gt;、图片 &lt;img&gt;”。而 HTML5 相比老版本 HTML4，不仅把文档声明大大简化成 &lt;!doctype html&gt;，还新增了语义分区标签（如 &lt;header&gt;、&lt;nav&gt;、&lt;main&gt;、&lt;article&gt;、&lt;footer&gt;），并且不用装 Flash 插件就能直接播音频（&lt;audio&gt;）和视频（&lt;video&gt;）。  </li>
+<li><strong>为什么</strong>： 过去全用 &lt;div&gt; 划分区块，搜索引擎和读屏软件分不清哪块是导航、哪块是正文；语义标签让机器也能“读懂”页面结构。原生音视频则解决了过去依赖第三方插件带来的安全漏洞与跨设备不兼容问题。</li>
+</ul></div><!--/gem:ext-html5-intro--><div class="wy-ext-block" id="ext-html5-intro"><div class="page-hero page-hero--compact">
+  <h3>HTML5 简介</h3>
+  <p class="lead">HTML5 是 HTML 的当代标准。声明写作 <code>&lt;!doctype html&gt;</code>（第2章已练）。相对旧版，它补强了语义标签、音视频、画布、本地存储等。</p>
+</div>
+<ul>
+<li>更清晰的页面分区标签</li>
+<li>原生 <code>audio</code> / <code>video</code>，减少插件</li>
+<li>表单控件类型更丰富</li>
+</ul>
+<div class="tryit">
+  <div class="tryit-bar"><strong>试一试</strong>
+    <div class="tryit-actions" data-pagefind-ignore>
+      <button type="button" class="btn btn-primary tryit-run" data-pagefind-ignore>运行</button>
+      <button type="button" class="btn btn-secondary tryit-reset" data-pagefind-ignore>重置</button>
+    </div>
+  </div>
+  <div class="tryit-grid">
+    <textarea aria-label="试一试" class="tryit-code" spellcheck="false">&lt;!doctype html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;
+&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;title&gt;HTML5&lt;/title&gt;&lt;/head&gt;
+&lt;body&gt;
+  &lt;header&gt;&lt;h1&gt;站点标题&lt;/h1&gt;&lt;/header&gt;
+  &lt;nav&gt;导航&lt;/nav&gt;
+  &lt;main&gt;&lt;article&gt;&lt;h2&gt;文章&lt;/h2&gt;&lt;p&gt;正文&lt;/p&gt;&lt;/article&gt;&lt;/main&gt;
+  &lt;footer&gt;页脚&lt;/footer&gt;
+&lt;/body&gt;
+&lt;/html&gt;</textarea>
+    <iframe class="tryit-preview" sandbox="allow-scripts" title="预览"></iframe>
+  </div>
+</div></div></section><div id="mindmap" class="wy-unit"><div class="wy-section-head"><h2>思维导图</h2><div class="wy-mm-controls" data-pagefind-ignore><button type="button" class="sh-btn" data-mm-zoom="out" aria-label="缩小思维导图" data-pagefind-ignore>−</button><button type="button" class="sh-btn" data-mm-zoom="in" aria-label="放大思维导图">+</button><button type="button" class="sh-btn" data-mm-zoom="reset" aria-label="重置思维导图" data-pagefind-ignore>重置</button></div></div><div class="wy-mm-frame" tabindex="0" aria-label="思维导图"><div class="wy-mm-space"><ul class="wy-mm-src"><li><span>2.2 HTML5 文档结构</span><ul><li><span>声明、根标签、头部标签和主体标签四部分组成</span></li><li><span>结构说明</span><ul><li><span><code>&lt;!doctype html&gt;</code>：文档类型声明</span></li><li><span><code>&lt;html&gt;</code>：根标签</span></li><li><span><code>&lt;head&gt;</code>：文件头标签</span></li><li><span><code>&lt;meta&gt;</code>：元数据标签</span><ul><li><span class="wy-mm-hand"><span class="sh-sr">手写批注：</span>utf-8 万国码</span></li><li><span class="wy-mm-hand"><span class="sh-sr">手写批注：</span>设置网页的编码格式</span></li><li><span class="wy-mm-hand"><span class="sh-sr">手写批注：</span>GB2312</span></li></ul></li><li><span><code>&lt;title&gt;</code>：网页标题标签</span><ul><li><span>显示在浏览器标签栏</span></li><li><span class="wy-mm-hand"><span class="sh-sr">手写批注：</span>唯一 必须在<code>&lt;head&gt;&lt;/head&gt;</code>里</span></li></ul></li><li><span><code>&lt;body&gt;</code>：文件体标签</span><ul><li><span>所有页面可见内容都写在这里</span></li></ul></li></ul></li></ul></li></ul></div></div></div><section id="video" class="wy-unit"><h2 id="video-h">视频</h2><a class="chapter-video" href="s21.html#video"><img src="../posters/ch2.jpg" loading="lazy" width="160" height="90" alt=""><strong>第2章 HTML5 文档结构</strong><span>6:51</span></a></section><section id="practice" class="wy-unit"><h2 id="practice-h">习题</h2><ul class="wy-practice-links"><li><a href="#s22-entry-1">HTML5 四部分结构：声明、根、头、体</a></li><li><a href="#s22-entry-3"><code>&lt;title&gt;</code> 是唯一必须在 <code>&lt;head&gt;</code> 里的内容</a></li></ul></section></article>
+</div></div></main>
+<dialog class="wy-photo" aria-labelledby="wy-photo-title" data-pagefind-ignore><header><strong id="wy-photo-title">第2章 · 原图 1</strong><div><button type="button" class="sh-btn" data-photo-zoom aria-pressed="false" data-pagefind-ignore>放大</button><button type="button" class="sh-btn" data-photo-close data-pagefind-ignore>关闭</button></div></header><div class="wy-photo-tabs" aria-label="原图" data-pagefind-ignore><button type="button" class="sh-btn" data-photo-number="1" data-photo="../原图/01M6NNXP4W98VHZ3243W11M55Z.jpg" data-width="3072" data-height="4096">第2章 · 原图 1</button><button type="button" class="sh-btn" data-photo-number="2" data-photo="../原图/01M6NNXVKR97GSZJ4XDP4AVTX0.jpg" data-width="4096" data-height="3072">第2章 · 原图 2</button></div><div class="wy-photo-scroll" tabindex="0" data-pagefind-ignore><img alt="第2章 · 原图 1" width="3072" height="4096"></div></dialog>
+<script src="../../assets/js/page-study.js" data-page="wy-s22" data-subject="web_design"></script>
+</body></html>

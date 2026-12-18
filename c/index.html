@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="辽宁专升本 C 语言第 1–9 章系统讲义（程序设计、常量变量数据类型、表达式运算符、输入输出、选择循环、数组字符串、函数与指针）与 5 道图片示例题。">
+  <title>C语言 · 辽宁专升本</title>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="辽宁专升本">
+  <meta property="og:title" content="C语言 · 辽宁专升本">
+  <meta property="og:description" content="辽宁专升本 C 语言第 1–9 章系统讲义（27 节填空背诵 + 54 道随堂题）与 5 道图片示例题及答案解析。">
+  <meta property="og:url" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/c/index.html">
+  <meta property="og:image" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/assets/og/cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../assets/css/site-unify.css">
+  <style>
+    /* 此页仅定义 C 语言题目布局；颜色、字体和导航沿用全站样式。 */
+    :root { --sg-page-gutter:28px; }
+    html { scroll-padding-top:94px; }
+    body { min-height:100vh; }
+    .site-shell { min-height:100vh; display:flex; flex-direction:column; }
+    .site-header__inner { gap:20px; }
+    .site-brand { font-weight:600; letter-spacing:-.012em; }
+    .site-brand__mark { font-size:16px; font-weight:600; line-height:1; }
+    .site-nav { gap:2px; }
+    .site-nav__link { font-weight:500; }
+    .site-nav__link[aria-current="page"] { font-weight:600; }
+    .site-main { flex:1; padding-top:0; padding-bottom:76px; }
+    .page-hero { margin:0; padding:64px 0 39px; border-bottom:1px solid var(--sg-line); }
+    .page-title { font-weight:560; letter-spacing:-.018em; line-height:1.25; }
+    .page-subtitle { margin:11px 0 0; color:var(--sg-ink-muted); font-size:14px; }
+    .staging-banner { display:grid; gap:5px; margin:20px 0 0; padding:14px 16px; border:1px dashed var(--sg-line-strong); border-radius:12px; background:var(--sg-surface-soft); color:var(--sg-ink-secondary); font-size:13px; line-height:1.65; }
+    .staging-banner strong { color:var(--sg-ink); }
+    .practice-section { padding-top:32px; }
+    .section-heading { margin:0 0 19px; }
+    .section-title { font-size:21px; font-weight:560; letter-spacing:-.018em; }
+    .practice-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; align-items:start; }
+    .practice-card { overflow:hidden; border:1px solid var(--sg-line); border-radius:var(--sg-radius-card); background:var(--sg-surface-strong); box-shadow:var(--sg-shadow-xs); transition:border-color var(--sg-transition),box-shadow var(--sg-transition); }
+    .practice-card:hover { border-color:var(--sg-line-strong); box-shadow:var(--sg-shadow-sm); }
+    .practice-card__heading { display:flex; align-items:center; padding:18px 20px 15px; }
+    .practice-card__title { margin:0; font-size:15px; line-height:1.5; letter-spacing:-.01em; font-weight:560; }
+    .practice-card__image { margin:0 20px 20px; overflow:hidden; border:1px solid var(--sg-line); border-radius:var(--sg-radius-md); background:#fff; }
+    .practice-card__image img { display:block; width:100%; height:auto; }
+    .practice-answer { border-top:1px solid var(--sg-line); }
+    .practice-answer summary { list-style:none; display:flex; align-items:center; justify-content:space-between; gap:16px; min-height:55px; padding:13px 20px; color:var(--sg-accent); font-size:14px; font-weight:550; line-height:1.5; cursor:pointer; user-select:none; transition:background var(--sg-transition),color var(--sg-transition); }
+    .practice-answer summary::-webkit-details-marker { display:none; }
+    .practice-answer summary:hover { background:var(--sg-accent-soft); }
+    .practice-answer summary:focus-visible { outline:2px solid var(--sg-accent); outline-offset:-3px; }
+    .answer-chevron { flex:none; width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; transition:transform var(--sg-transition); }
+    .practice-answer[open] .answer-chevron { transform:rotate(180deg); }
+    .practice-answer[open] summary { border-bottom:1px solid var(--sg-line); }
+    .practice-answer__body { padding:18px 20px 20px; background:var(--sg-surface-soft); }
+    .practice-answer__image { margin:0; overflow:hidden; border:1px solid var(--sg-line); border-radius:var(--sg-radius-md); background:#fff; }
+    .practice-answer__image img { display:block; width:100%; height:auto; }
+    .site-footer__inner { justify-content:space-between; }
+    .site-footer__links a { color:var(--sg-ink-secondary); }
+    @media(max-width:1000px) {
+      .site-header__inner { flex-wrap:wrap; padding-block:10px 8px; gap:5px 12px; }
+      .site-brand { margin-right:auto; }
+      .site-nav { flex:0 0 100%; order:3; justify-content:flex-start; overflow-x:auto; padding-bottom:3px; scrollbar-width:none; }
+      .site-nav__link { min-height:36px; }
+      html { scroll-padding-top:112px; }
+      .page-hero { padding-top:48px; }
+    }
+    @media(max-width:767px) {
+      :root { --sg-page-gutter:18px; }
+      .site-main { padding-bottom:54px; }
+      .page-hero { padding:36px 0 28px; }
+      .practice-section { padding-top:26px; }
+      .practice-grid { gap:14px; }
+    }
+    @media(max-width:620px) {
+      .practice-grid { grid-template-columns:minmax(0,1fr); }
+      .page-title { font-size:34px; }
+      .section-title { font-size:19px; }
+    }
+    @media(max-width:430px) {
+      :root { --sg-page-gutter:16px; }
+      .site-header__inner { padding-block:8px 7px; }
+      .site-nav__link { padding-inline:10px; }
+      .page-hero { padding-top:30px; }
+      .practice-card__heading { padding:15px 16px 13px; }
+      .practice-card__image { margin:0 16px 16px; }
+      .practice-answer summary { padding-inline:16px; min-height:52px; }
+      .practice-answer__body { padding:14px 16px 16px; }
+    }
+    @media(prefers-reduced-motion:reduce) {
+      .answer-chevron { transition:none; }
+    }
+  </style>
+<style>@media (max-width:430px){.site-header .site-nav{gap:2px}.site-header .site-nav .site-nav__link{padding-inline:7px}}</style>
+<link rel="manifest" href="../manifest.webmanifest"><script src="../assets/js/sw-register.js" defer></script>
+<link rel="stylesheet" href="../assets/css/site-shell.css"><script src="../assets/js/site-shell.js"></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/c/index.html">
+  <meta name="zsb-module" content="c_language">
+  <meta name="zsb-status" content="ready">
+
+<!-- videos-v1:start -->
+<link rel="stylesheet" href="../assets/css/videos-v1.css">
+<script defer src="../assets/js/videos-v1.js" data-download-base="https://github.com/bernardshilohjazlene4049-crypto/zsb-study-lite/releases/download/videos-v1/"></script>
+<!-- videos-v1:end -->
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-brand" href="../index.html">
+          <span class="site-brand__mark" aria-hidden="true">升</span>
+          <span class="site-brand__name">辽宁专升本</span>
+        </a>
+        <nav class="site-nav" aria-label="科目导航">
+          <a class="site-nav__link" href="../index.html"><span class="site-nav__label">首页</span></a>
+          <a class="site-nav__link" href="../search.html" data-pagefind-ignore><span class="site-nav__label">搜索</span></a>
+          <a class="site-nav__link" href="../jsj/index.html"><span class="site-nav__label">计算机基础</span></a>
+          <a class="site-nav__link" href="../gs/index.html"><span class="site-nav__label">高等数学</span></a>
+          <a class="site-nav__link is-active" aria-current="page" href="./index.html"><span class="site-nav__label">C语言</span></a>
+          <a class="site-nav__link" href="../yy/index.html"><span class="site-nav__label">英语</span></a>
+          <a class="site-nav__link" href="../wy/index.html"><span class="site-nav__label">网页设计</span></a>
+        </nav>
+      </div>
+    </header>
+    <main class="site-main" id="main-content">
+      <div class="site-container">
+        <section class="page-hero" aria-labelledby="page-title">
+          <h1 class="page-title" id="page-title">C语言</h1>
+          <p class="page-subtitle">已上线第 1–9 章完整系统讲义（27 节填空背诵 + 54 道随堂真题）与 5 道图片示例题。</p>
+          <div class="staging-banner"><strong>第 1–9 章系统讲义已上线</strong><span>涵盖程序设计基础、常量与数据类型、表达式与运算符、输入输出函数、选择结构、循环结构、数组与字符串、函数与 static、指针与二维数组 8 大公式，支持一键遮挡填空、随堂闯关与 FSRS 复习打卡。<a href="notes.html" style="margin-left:8px;font-weight:700;color:#2a5f6b;">进入第 1–9 章系统讲义 →</a></span></div>
+        </section>
+        <section class="practice-section" aria-labelledby="practice-heading">
+          <div class="section-heading"><h2 class="section-title" id="practice-heading">5 道题</h2></div>
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1-practice-heading" data-release="published" data-pagefind-ignore><summary>分段讲解视频（2）</summary>
+
+<ul>
+<li data-video-id="c.demo_page" data-asset="c.demo_page.mp4" data-duration="160.52" data-bytes="2978375" data-sha256="03968814d4a51c85b60b8bcdb9a3f00a06e3f3f277c90751ea022b3fdaf0f553"><img data-cover="../assets/videos-v1/posters/c.demo_page.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">图片示例题（运算、循环、指针与函数）</span> <span class="v1-time">2:41</span></div></li>
+<li data-video-id="c.identifier_sample" data-asset="c.identifier_sample.mp4" data-duration="68.6" data-bytes="1394911" data-sha256="69015072d4f26cb7aa50c28a250056ce32648d9387056f6eb1a0b07cd159af3b"><img data-cover="../assets/videos-v1/posters/c.identifier_sample.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">标识符命名规则与关键字</span> <span class="v1-time">1:09</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+
+          <div class="practice-grid card-grid card-grid--2">
+            <article class="content-card practice-card">
+              <div class="practice-card__heading"><h3 class="practice-card__title">第 1 题</h3></div>
+              <figure class="practice-card__image"><img src="q/LNZSB_demo_q01.webp" alt="第 1 题题干" loading="eager" decoding="async" width="900" height="108"></figure>
+              <details class="practice-answer"><summary data-pagefind-ignore>查看答案与解析<svg class="answer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="practice-answer__body"><figure class="practice-answer__image"><img src="a/LNZSB_demo_q01.webp" alt="第 1 题答案与解析" loading="lazy" decoding="async"></figure></div></details>
+            </article>
+            <article class="content-card practice-card">
+              <div class="practice-card__heading"><h3 class="practice-card__title">第 2 题</h3></div>
+              <figure class="practice-card__image"><img src="q/LNZSB_demo_q02.webp" alt="第 2 题题干" loading="lazy" decoding="async" width="900" height="108"></figure>
+              <details class="practice-answer"><summary data-pagefind-ignore>查看答案与解析<svg class="answer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="practice-answer__body"><figure class="practice-answer__image"><img src="a/LNZSB_demo_q02.webp" alt="第 2 题答案与解析" loading="lazy" decoding="async"></figure></div></details>
+            </article>
+            <article class="content-card practice-card">
+              <div class="practice-card__heading"><h3 class="practice-card__title">第 3 题</h3></div>
+              <figure class="practice-card__image"><img src="q/LNZSB_demo_q03.webp" alt="第 3 题题干" loading="lazy" decoding="async" width="900" height="176"></figure>
+              <details class="practice-answer"><summary data-pagefind-ignore>查看答案与解析<svg class="answer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="practice-answer__body"><figure class="practice-answer__image"><img src="a/LNZSB_demo_q03.webp" alt="第 3 题答案与解析" loading="lazy" decoding="async"></figure></div></details>
+            </article>
+            <article class="content-card practice-card">
+              <div class="practice-card__heading"><h3 class="practice-card__title">第 4 题</h3></div>
+              <figure class="practice-card__image"><img src="q/LNZSB_demo_q04.webp" alt="第 4 题题干" loading="lazy" decoding="async" width="900" height="108"></figure>
+              <details class="practice-answer"><summary data-pagefind-ignore>查看答案与解析<svg class="answer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="practice-answer__body"><figure class="practice-answer__image"><img src="a/LNZSB_demo_q04.webp" alt="第 4 题答案与解析" loading="lazy" decoding="async"></figure></div></details>
+            </article>
+            <article class="content-card practice-card">
+              <div class="practice-card__heading"><h3 class="practice-card__title">第 5 题</h3></div>
+              <figure class="practice-card__image"><img src="q/LNZSB_demo_q05.webp" alt="第 5 题题干" loading="lazy" decoding="async" width="900" height="108"></figure>
+              <details class="practice-answer"><summary data-pagefind-ignore>查看答案与解析<svg class="answer-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="practice-answer__body"><figure class="practice-answer__image"><img src="a/LNZSB_demo_q05.webp" alt="第 5 题答案与解析" loading="lazy" decoding="async"></figure></div></details>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer"><div class="site-footer__inner"><span>辽宁专升本</span><nav class="site-footer__links" aria-label="页脚导航"><a href="../index.html">首页</a><a href="../gs/index.html">高等数学</a><a href="../yy/index.html">英语</a></nav></div></footer>
+  </div>
+</body>
+</html>

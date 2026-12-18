@@ -1,0 +1,38 @@
+.c-practice-visual {
+  margin: 0.75rem 0 0;
+  min-width: 0;
+  padding: 0.5rem;
+  border: 1px solid #d4e2eb;
+  border-radius: 12px;
+  background: #f7fafc;
+  color: #233b50;
+}
+.c-practice-visual figcaption {
+  margin: 0 0 0.5rem;
+  font-size: 0.88rem;
+  font-weight: 650;
+}
+.c-practice-visual a {
+  display: block;
+  min-width: 0;
+  color: #235e90;
+  text-decoration: none;
+}
+.c-practice-visual img {
+  display: block;
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+.c-practice-visual__hint {
+  display: block;
+  text-align: center;
+  font-size: 0.8rem;
+  margin-top: 0.4rem;
+}
+.c-practice-visual a:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 3px;
+}

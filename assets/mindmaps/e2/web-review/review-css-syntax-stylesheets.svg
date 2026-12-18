@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1126" viewBox="0 0 690 1126" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:css-syntax-stylesheets" data-source="notes/web-review.html#css-syntax-stylesheets">
+<title id="svg-title">06 CSS规则、三种引入方式与基础颜色 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 921" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 793 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 921 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 665" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 326 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 424 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 537 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 665 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 978 V 1049" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1049 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">06 CSS规则、三种引入方式与基础颜色</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">理解CSS选择器与声明的关系，并能够比较行内、内</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">部和外部样式。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">CSS规则通常由选择器和声明块构成；声明使用属性</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">名、冒号、属性值及分号表达样式。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">CSS可以通过元素的style属性、文档中的style</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">样式块或外部样式表引入。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="382" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">外部样式表通常通过link元素的rel=styleshe</text>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">et关系引入，有利于页面之间复用样式。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="480" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="513" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">color用于文字颜色，background-color用</text>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">于背景颜色；常见颜色表示方法包括颜色关键字、十六</text>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">进制值和rgb形式。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="608" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="641" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">最终样式由层叠来源、重要性、层叠层、选择器权重、</text>
+<text x="138" y="671" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">作用范围及书写顺序等规则决定；普通行内声明通常优</text>
+<text x="138" y="701" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">先于同来源的普通样式表声明。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="736" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="769" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 不能简单认定内部CSS一定优先于外部CSS</text>
+<text x="90" y="799" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">，也不能不考虑!important等规则就说行内样式</text>
+<text x="90" y="829" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">具有绝对最高优先级。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="864" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="897" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 两个具有相同优先级和权重的普通CSS规则都设</text>
+<text x="90" y="927" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">置了同一个元素的color属性，前一个为red，后一</text>
+<text x="90" y="957" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">个为blue。没有其他规则干预时，最终颜色是什么？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="992" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">blue。因为在这些层叠条件相同的情况下，后出现的</text>
+<text x="138" y="1055" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">声明覆盖前面的声明。若选择器权重或重要性不同，则</text>
+<text x="138" y="1085" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">需要重新比较层叠规则。</text>
+</g>
+</svg>

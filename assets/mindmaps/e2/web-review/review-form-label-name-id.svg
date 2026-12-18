@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1126" viewBox="0 0 690 1126" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:form-label-name-id" data-source="notes/web-review.html#form-label-name-id">
+<title id="svg-title">11 表单字段的label、id、name与value · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 876" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 733 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 876 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 620" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 326 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 424 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 522 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 620 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 948 V 1034" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1034 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">11 表单字段的label、id、name与value</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">准确理解表单标注、字段标识、提交键名和用户输入值</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">之间的区别。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">label可以通过for关联具有对应id的可标注控件</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">，用户点击标签文字时通常可以聚焦或激活控件。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">id用于在文档中标识元素，可以配合标签关联、片段</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">导航、CSS选择器及脚本操作。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="382" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">name通常作为表单提交数据的字段名称；value或</text>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">用户当前输入值构成相应的字段值。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="480" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="513" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">表单以符合规则的控件构建提交数据，未设置name的</text>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">普通输入控件通常不会形成对应的命名字段。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="578" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="611" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">页面外表单控件的form属性应引用目标form的id</text>
+<text x="138" y="641" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">，而不是通过目标form的name建立该归属关系。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="676" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="709" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 不要把name等同于id。label的for通</text>
+<text x="90" y="739" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">常匹配控件id，而表单提交使用控件name作为字段</text>
+<text x="90" y="769" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">键名；单独设置id并不等于已经提供可提交字段名。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="804" width="594" height="144" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="837" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 某文本输入框的id为student-field、n</text>
+<text x="90" y="867" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">ame为nickname，用户输入Ming。其label</text>
+<text x="90" y="897" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">的for应填写什么？正常表单提交时对应的键值是什</text>
+<text x="90" y="927" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">么？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="962" width="546" height="144" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="995" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">①label的for填写student-field，因为它</text>
+<text x="138" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">要关联控件id。②正常成功提交该控件时，字段键值</text>
+<text x="138" y="1055" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">为nickname=Ming。③student-field主</text>
+<text x="138" y="1085" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">要是文档标识，并不是本例的提交键名。</text>
+</g>
+</svg>

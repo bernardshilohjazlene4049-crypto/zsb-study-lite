@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="1106" viewBox="0 0 800 1106" role="img" aria-labelledby="title desc" data-practice-id="7-2">
+  <title id="title">7-2 · 随堂题分步图解</title>
+  <desc id="desc">已知定义 float b[10] = {1.5f, 2.5f}; 下列关于数组 b 的叙述中，错误的是（ ）。</desc>
+  <rect width="800" height="1106" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">7-2 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="80" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">已知定义 float b[10] = {1.5f, 2.5f}; 下列关于数组 b </text>
+    <text x="60" y="186" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">的叙述中，错误的是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="228" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="250" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="266" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="296" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. 数组 b 合法的下标范围是 0 到 9</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="326" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="356" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. 元素 b[2] 到 b[9] 的初始值自动为 0</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="386" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="416" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. sizeof(b) 的值为 40 字节</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="446" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="476" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. 元素 b[10] 表示数组 b 的最后一个元素</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="518" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="540" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="556" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="586" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 对：10 个元素下标为 0~9。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 610 V 624 M 394 618 L 400 624 L 406 618" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="628" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="658" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 对：部分初始化时未显式赋值的元素自动补 0。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 682 V 696 M 394 690 L 400 696 L 406 690" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="700" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="730" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 对：float 占 4 字节，10 个元素总大小 sizeof(b) = 40 字节。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 754 V 768 M 394 762 L 400 768 L 406 762" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="772" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="802" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 错：最后一个元素是 b[9]，b[10] 已经数组越界。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="844" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="866" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="882" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="912" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="954" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="976" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示</text>
+  </g>
+  <g data-part="note">
+    <rect x="40" y="992" width="720" height="80" rx="12" fill="#fff5e4" stroke="#d9ac63"/>
+    <text x="60" y="1022" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示：sizeof(b) 为 40 字节以 sizeof(float) 为 4 为前提，</text>
+    <text x="60" y="1050" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">这是常见实现，并非 C 标准对所有实现的规定。原答案不变。</text>
+  </g>
+</svg>

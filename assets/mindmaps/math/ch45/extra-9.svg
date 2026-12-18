@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="补-9">
+<title id="title">补-9 · 练习可视化讲解</title>
+<desc id="desc">f(x,y)=x²-xy，求 f(x+y, y/x)
+\(f(x+y,\frac{y}{x})=(x+y)^2-(x+y)\frac{y}{x}=x^2+2xy+y^2-y-\dfrac{y^2}{x}\)。**答：\(x^2+2xy+y^2-y-\dfrac{y^2}{x}\)**
+\(x^2+2xy+y^2-y-\dfrac{y^2}{x}\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">补-9  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">f(x,y)=x²-xy，求 f(x+y, y/x)</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<rect x="65.0" y="63.0" width="200" height="82" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="165.0" y="88.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">f(x,y)=x²−xy</text>
+<line x1="269.00" y1="104.00" x2="294.00" y2="104.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="300.0" y="63.0" width="200" height="82" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="400.0" y="88.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">代入 x+y 与 y/x</text>
+<line x1="504.00" y1="104.00" x2="529.00" y2="104.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="535.0" y="63.0" width="200" height="82" rx="10" fill="#e4f2ef" stroke="#9db9cb"/>
+<text x="635.0" y="88.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">展开并合并</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">可微 ⇒ 偏导存在 ⇒（不推出）连续；偏导连续 ⇒ 可微。</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">极值：偏导存在时驻点是必要条件，但不是充分条件。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">f(x+y,(y)/(x))=(x+y)²-(x+y)(y)/(x)=x²+2xy+y²-y-(y²)/(x)。答：x²</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">+2xy+y²-y-(y²)/(x)</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">x²+2xy+y²-y-(y²)/(x)</text>
+</g>
+</svg>

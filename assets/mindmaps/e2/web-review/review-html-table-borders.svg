@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1126" viewBox="0 0 690 1126" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:html-table-borders" data-source="notes/web-review.html#html-table-borders">
+<title id="svg-title">05 表格边框、分隔线与历史属性 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 891" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 763 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 891 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 650" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 326 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 439 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 552 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 650 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 948 V 1034" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1034 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">05 表格边框、分隔线与历史属性</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">区分传统HTML表格外框和内部线条的控制方式，学</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">会用CSS完成现代实现。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">历史HTML表格中的frame属性用于指定外围边框的</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">可见部分。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">历史rules属性用于描述表格内部单元格之间的分隔</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">线形式。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="382" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="415" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">frame的above、below、hsides、vside</text>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">s等值用于区分不同外框位置；rules的rows、co</text>
+<text x="138" y="475" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">ls、all等值用于区分内部线条。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="510" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">现代网页更推荐使用CSS的border分别设置表格和</text>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">单元格边框。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="608" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="641" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">border-collapse可以控制相邻单元格边框采</text>
+<text x="138" y="671" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">用合并还是分离的布局方式。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="706" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="739" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 frame与rules是历史表格表现属性，不</text>
+<text x="90" y="769" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">应作为新网站样式实现的首选方案；外边框与内部边线</text>
+<text x="90" y="799" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">也不能混为一个概念。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="834" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="867" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 某表格需要在每个单元格周围显示细边框，并使</text>
+<text x="90" y="897" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">相邻边框合并为单条线。现代CSS应该重点使用哪些</text>
+<text x="90" y="927" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">属性？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="962" width="546" height="144" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="995" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">使用border设置表格单元格边框，使用border-</text>
+<text x="138" y="1025" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">collapse:collapse使相邻边框合并。应将这</text>
+<text x="138" y="1055" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">些规则放在CSS中，而不是依赖旧式frame或rule</text>
+<text x="138" y="1085" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">s属性。</text>
+</g>
+</svg>

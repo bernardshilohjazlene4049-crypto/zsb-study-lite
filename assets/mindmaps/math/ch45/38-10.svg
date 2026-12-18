@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="991" viewBox="0 0 800 991" role="img" aria-labelledby="title desc" data-practice-id="38-10">
+<title id="title">38-10 · 练习可视化讲解</title>
+<desc id="desc">(x-3)/(2k)=(y+1)/(k+1)=(z-3)/5 与 (x-1)/3=y+5=(z+2)/(k-2) 垂直，求 k
+\(6k+(k+1)+5(k-2)=0\) ⇒ \(12k=9\)。**答：\(k=\dfrac34\)**
+\(k=\dfrac34\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="991" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">38-10  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(x-3)/(2k)=(y+1)/(k+1)=(z-3)/5 与 (x-1)/3=y+5=(z+2)/(k-2)</text>
+<text x="58" y="214" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">垂直，求 k</text>
+<rect x="36" y="264" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="297" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 304)">
+<line x1="270.00" y1="177.00" x2="440.00" y2="177.00" stroke="#235e90" stroke-width="4" marker-end="url(#arrow)"/>
+<line x1="270.00" y1="177.00" x2="270.00" y2="57.00" stroke="#18776e" stroke-width="4" marker-end="url(#arrow)"/>
+<circle cx="270" cy="177" r="4" fill="#233b50" stroke="none" stroke-width="2"/>
+<text x="448" y="184" font-size="22" fill="#233b50" text-anchor="start" font-weight="400">s₁</text>
+<text x="279.0" y="49.0" font-size="22" fill="#233b50" text-anchor="start" font-weight="400">s₂</text>
+<path d="M 292 177 v -22 h -22" fill="none" stroke="#a65a24" stroke-width="3"/>
+<text x="400" y="222" font-size="24" fill="#a65a24" text-anchor="middle" font-weight="400">s₁·s₂=0</text>
+</g>
+<rect x="36" y="552" width="728" height="173" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="587" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">交线方向 s=n₁× n₂；过点 + 方向 → 参数式/点向式；</text>
+<text x="58" y="654" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">线面位置先算 s· n，为 0 再代点；两直线先看方向是否平行，</text>
+<text x="58" y="689" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">再联立判相交/异面。</text>
+<rect x="36" y="739" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="774" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">6k+(k+1)+5(k-2)=0 ⇒ 12k=9。答：k=(3)/(4)</text>
+<rect x="36" y="856" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="891" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="923" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">k=(3)/(4)</text>
+</g>
+</svg>

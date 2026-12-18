@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1026" viewBox="0 0 800 1026" role="img" aria-labelledby="title desc" data-practice-id="43-1">
+<title id="title">43-1 · 练习可视化讲解</title>
+<desc id="desc">f=y³-x²+6x-12y+10 的极值
+\(f=y^3-x^2+6x-12y+10\)。
+驻点 \((3,-2)\)：\(\Delta=24&gt;0,A=-2&lt;0\) ⇒ 极大值 \(f=35\)；
+驻点 \((3,2)\)：\(\Delta=-24&lt;0\) ⇒ 鞍点，非极值。
+**答：极大值 35（在 \((3,-2)\)）；无极小值**
+极大值 35（在 \((3,-2)\)）；无极小值</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="1026" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">43-1  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">f=y³-x²+6x-12y+10 的极值</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<line x1="61.00" y1="112.00" x2="342.00" y2="112.00" stroke="#526c80" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="157.50" y1="204.00" x2="157.50" y2="12.00" stroke="#526c80" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="345" y="118.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="166.5" y="20" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<line x1="157.50" y1="178.00" x2="256.50" y2="178.00" stroke="#526c80" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="256.50" y1="112.00" x2="256.50" y2="178.00" stroke="#526c80" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="256.5" cy="178.0" r="6" fill="#18776e" stroke="none" stroke-width="2"/>
+<text x="246.5" y="168.0" font-size="20" fill="#233b50" text-anchor="end" font-weight="400">(3,-2)</text>
+<line x1="157.50" y1="46.00" x2="256.50" y2="46.00" stroke="#526c80" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="256.50" y1="112.00" x2="256.50" y2="46.00" stroke="#526c80" stroke-width="1" stroke-dasharray="4 4"/>
+<circle cx="256.5" cy="46.0" r="6" fill="#a65a24" stroke="none" stroke-width="2"/>
+<text x="246.5" y="36.0" font-size="20" fill="#233b50" text-anchor="end" font-weight="400">(3,2)</text>
+<rect x="375" y="25" width="356" height="64" rx="10" fill="#e4f2ef" stroke="#9db9cb"/>
+<text x="553" y="51" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">(3,-2)：极大值点</text>
+<text x="553" y="76" font-size="20" fill="#18776e" text-anchor="middle" font-weight="400">Δ&gt;0，A&lt;0</text>
+<rect x="375" y="102" width="356" height="64" rx="10" fill="#fff3de" stroke="#9db9cb"/>
+<text x="553" y="128" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">(3,2)：鞍点</text>
+<text x="553" y="153" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">Δ&lt;0</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">① f_(x)=f_(y)=0 找驻点；② 算 A,B,C,Δ=AC-B²；③ 分类；④</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">代回求值。</text>
+<rect x="36" y="669" width="728" height="208" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">f=y³-x²+6x-12y+10。</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">驻点 (3,-2)：Δ=24&gt;0,A=-2&lt;0 ⇒ 极大值 f=35；</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">驻点 (3,2)：Δ=-24&lt;0 ⇒ 鞍点，非极值。</text>
+<text x="58" y="841" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">答：极大值 35（在 (3,-2)）；无极小值</text>
+<rect x="36" y="891" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="926" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="958" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">极大值 35（在 (3,-2)）；无极小值</text>
+</g>
+</svg>

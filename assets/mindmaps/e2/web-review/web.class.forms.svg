@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1058" viewBox="0 0 690 1058" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.class.forms" data-source="notes/web.html#forms">
+<title id="svg-title">表单、表格与 form 关联属性 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 868" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 145 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 243 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 439 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 868 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 270 V 341" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 341 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 466 V 755" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 582 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 755 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 910 V 981" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 981 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">表单、表格与 form 关联属性</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">表单负责收集数据，表格负责表格数据展示。不要在表</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">格结构允许的位置随意塞表单，并注意 HTML5 的</text>
+<text x="90" y="181" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">form 关联方式。</text>
+</g>
+<g data-node="2" data-depth="1">
+<rect x="72" y="216" width="594" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">正确嵌套</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">可以把 table 放进 form，也可以在每个单元格</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">`td` 内放独立表单。直接把 form 塞在不允许</text>
+<text x="138" y="377" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">的子元素位置会形成无效结构。</text>
+</g>
+<g data-node="4" data-depth="1">
+<rect x="72" y="412" width="594" height="54" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">HTML5 `form` 关联</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="480" width="546" height="204" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="513" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">输入控件即使位于 `&lt;form&gt;` 外，也可通过 `f</text>
+<text x="138" y="543" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">orm=&quot;表单id&quot;` 声明所属表单。课堂第 12 张</text>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">写了“一个控件可从属多个表单”，但现行 HTML</text>
+<text x="138" y="603" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">标准的 `form` 属性是一个 ID 引用；本站示例</text>
+<text x="138" y="633" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">按单个 id 整理，考场若按指定教材作答请留意这个</text>
+<text x="138" y="663" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">差异。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="698" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="731" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">依据现行 HTML 标准，form 属性是一个 ID</text>
+<text x="138" y="761" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">引用；课件关于“从属多个表单”的课堂表述已单独标</text>
+<text x="138" y="791" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">明差异。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="826" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="859" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测：一个 input 放在 form 后面，还能提交</text>
+<text x="90" y="889" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">到这个表单吗？</text>
+</g>
+<g data-node="8" data-depth="2">
+<rect x="120" y="924" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="957" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">可以。为 form 设置 id，再在 input 上写</text>
+<text x="138" y="987" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">`form=&quot;对应id&quot;`，即可建立关联。没有关联属</text>
+<text x="138" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">性时，表外的普通控件不会自动属于就近表单。</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="516" viewBox="0 0 640 516" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="web.html5.browsers" data-source="wy/html5/browsers.html">
+  <title id="svg-title">浏览器支持 · 思维导图</title>
+  <desc id="svg-desc">节点逐字摘自 wy/html5/browsers.html</desc>
+  <rect width="100%" height="100%" rx="18" fill="#f6f8fb"/>
+  <path d="M 40 74 V 82 H 20 V 297" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 20 172 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 20 297 H 52" fill="none" stroke="#839eb9" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 324 V 332 H 72 V 450" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M 72 367 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 72 450 H 94" fill="none" stroke="#aabaca" stroke-width="2.5" stroke-linecap="round"/>
+  <g data-node="0" data-depth="0">
+    <rect x="28" y="20" width="584" height="54" rx="12" fill="#173e62" stroke="#173e62" stroke-width="1.5"/>
+    <text x="320" y="55.2" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="24" font-weight="700" text-anchor="middle" fill="#ffffff">浏览器支持</text>
+  </g>
+  <g data-node="1" data-depth="1">
+    <rect x="52" y="90" width="560" height="164" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="122.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">不同浏览器对 HTML5 新特性支持程度不同。</text>
+    <text x="68" y="150.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">现代 Chrome/Edge/Firefox/Safari</text>
+    <text x="68" y="178.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">对语义标签、音视频、canvas、</text>
+    <text x="68" y="206.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">本地存储支持良好；老旧 IE 需谨慎。</text>
+    <text x="68" y="234.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">考试了解「特性检测 / 优雅降级」即可。</text>
+  </g>
+  <g data-node="2" data-depth="1">
+    <rect x="52" y="270" width="560" height="54" rx="12" fill="#e6f0f8" stroke="#a6bed3" stroke-width="1.5"/>
+    <text x="68" y="303.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="600" text-anchor="start" fill="#183d5f">考试提醒</text>
+  </g>
+  <g data-node="3" data-depth="2">
+    <rect x="94" y="340" width="518" height="54" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="373.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">不要死记版本表；理解「检测是否支持再使用」。</text>
+  </g>
+  <g data-node="4" data-depth="2">
+    <rect x="94" y="410" width="518" height="80" rx="12" fill="#ffffff" stroke="#c6d3df" stroke-width="1.5"/>
+    <text x="110" y="442.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">语义标签在旧浏览器可能当未知元素，可用 CSS</text>
+    <text x="110" y="470.8" font-family='"Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif' font-size="20" font-weight="400" text-anchor="start" fill="#263c51">display:block 兜底（了解）。</text>
+  </g>
+</svg>

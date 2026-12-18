@@ -1,0 +1,579 @@
+/* ==========================================================================
+   Apple Liquid Glass 全站终极光学液态玻璃层 (iOS 26 / visionOS / macOS Tahoe)
+   由 site-shell.js 锚定为 <head> 末尾最高优先级样式表，100% 穿透全站 176 个页面：
+   - 配色：纯净「红 · 蓝 · 黑」三色光学折射（学院蓝光晕 + 朱砂红光晕 + 墨黑字体/黑曜石代码区）
+   - 顶栏与底栏：全站统一悬浮圆角胶囊玻璃岛（Floating Liquid Glass Capsule）
+   - 卡片材质：半透高饱和磨砂折射 + 双层高光镜面折射边缘（Specular Refractive Rim）
+   ========================================================================== */
+
+:root {
+  --sh-bg: #e8eef7;
+  --sg-bg: #e8eef7;
+  --page: #e8eef7;
+  --sh-surface: rgba(255, 255, 255, 0.56);
+  --sg-surface: rgba(255, 255, 255, 0.56);
+  --sg-surface-strong: rgba(255, 255, 255, 0.68);
+  --glass: rgba(255, 255, 255, 0.56);
+  --sh-ink: #0b0f17;
+  --sg-ink: #0b0f17;
+  --sh-ink-2: #232a36;
+  --sg-ink-secondary: #232a36;
+  --sh-ink-3: #424b59;
+  --sg-ink-muted: #424b59;
+  --sg-ink-faint: #475161;
+  --lg-card-blur: blur(28px) saturate(210%);
+  --lg-bar-blur: blur(32px) saturate(220%);
+  --lg-specular:
+    inset 0 1.5px 1px 0 rgba(255, 255, 255, 0.98),
+    inset 1px 0 1px 0 rgba(255, 255, 255, 0.72),
+    inset 0 -1.5px 2px 0 rgba(29, 78, 216, 0.09);
+  --lg-drop:
+    0 16px 40px -10px rgba(15, 23, 42, 0.13),
+    0 4px 10px rgba(15, 23, 42, 0.05),
+    0 0 0 0.5px rgba(15, 23, 42, 0.09);
+  --lg-drop-hover:
+    0 22px 48px -10px rgba(29, 78, 216, 0.20),
+    0 6px 14px rgba(15, 23, 42, 0.06),
+    0 0 0 1px rgba(59, 130, 246, 0.34);
+  --lg-ease: 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* 1. 打穿所有子模块的实色 body / 外壳遮挡层，露出底层红·蓝液态漫射光场 */
+html {
+  background-color: #e8eef7 !important;
+}
+body,
+body.notes-page,
+body.shell-page,
+body.wy-page,
+body.wy-catalog-page,
+body.wy-points-page,
+body.wl-page {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #0b0f17;
+}
+:is(.site-shell, .notes-main, .site-main, .home-main, .app, .workspace, .columns, .wy-layout, .lx-host) {
+  position: relative;
+  z-index: 1;
+  background: transparent !important;
+}
+
+/* 2. 全站固定红·蓝·冰晶动态液态漫射光晕层 (.lg-ambient) */
+.lg-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(900px 520px at 50% -10%, rgba(255, 255, 255, 0.85), transparent 70%),
+    linear-gradient(180deg, #eef3fb 0%, #e4ecf8 52%, #eaeff9 100%);
+}
+.lg-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(56px);
+  will-change: transform;
+  animation: lg-orb-drift 18s ease-in-out infinite alternate;
+}
+.lg-orb--blue1 {
+  top: -10%;
+  left: -6%;
+  width: min(56vw, 680px);
+  height: min(56vw, 680px);
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.34) 0%, rgba(59, 130, 246, 0.14) 48%, transparent 72%);
+}
+.lg-orb--red1 {
+  top: 6%;
+  right: -7%;
+  width: min(50vw, 600px);
+  height: min(50vw, 600px);
+  background: radial-gradient(circle, rgba(220, 38, 38, 0.27) 0%, rgba(239, 68, 68, 0.11) 48%, transparent 72%);
+  animation-duration: 22s;
+  animation-direction: alternate-reverse;
+}
+.lg-orb--blue2 {
+  bottom: -12%;
+  left: 12%;
+  width: min(52vw, 640px);
+  height: min(52vw, 640px);
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.26) 0%, rgba(96, 165, 250, 0.12) 50%, transparent 72%);
+  animation-duration: 25s;
+}
+.lg-orb--red2 {
+  bottom: 8%;
+  right: 10%;
+  width: min(44vw, 520px);
+  height: min(44vw, 520px);
+  background: radial-gradient(circle, rgba(185, 28, 28, 0.21) 0%, rgba(37, 99, 235, 0.10) 52%, transparent 72%);
+  animation-duration: 20s;
+  animation-direction: alternate-reverse;
+}
+@keyframes lg-orb-drift {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(24px, -20px, 0) scale(1.07); }
+}
+
+/* 3. 全站顶部悬浮圆角胶囊玻璃岛 (iOS 26 / macOS Tahoe Floating Glass Island) */
+.shell-header.site-header,
+body > header.site-header {
+  position: sticky !important;
+  top: 10px !important;
+  z-index: 98 !important;
+  width: min(calc(100% - 24px), 1280px) !important;
+  margin: 10px auto 6px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(255, 255, 255, 0.90) !important;
+  background-color: rgba(255, 255, 255, 0.56) !important;
+  background-image: linear-gradient(135deg, rgba(255, 255, 255, 0.82) 0%, rgba(255, 255, 255, 0.40) 52%, rgba(232, 242, 255, 0.58) 100%) !important;
+  backdrop-filter: var(--lg-bar-blur) !important;
+  -webkit-backdrop-filter: var(--lg-bar-blur) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.98),
+    inset 0 -1px 1px rgba(29, 78, 216, 0.08),
+    0 14px 34px -8px rgba(15, 23, 42, 0.14),
+    0 0 0 0.5px rgba(15, 23, 42, 0.10) !important;
+}
+.shell-header__inner {
+  width: calc(100% - 28px) !important;
+}
+.shell-nav__link {
+  border-radius: 999px !important;
+  transition: all var(--lg-ease) !important;
+}
+.shell-nav__link:hover {
+  background-color: rgba(255, 255, 255, 0.72) !important;
+  box-shadow: inset 0 1px 0 #ffffff, 0 3px 10px rgba(15, 23, 42, 0.07) !important;
+}
+.shell-nav__link.is-active {
+  color: #1e3a8a !important;
+  background-color: rgba(219, 234, 254, 0.78) !important;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.92) 0%, rgba(219, 234, 254, 0.72) 100%) !important;
+  box-shadow: inset 0 1px 0 #ffffff, 0 4px 12px -2px rgba(29, 78, 216, 0.22), 0 0 0 0.5px rgba(29, 78, 216, 0.24) !important;
+}
+
+/* 4. 全站 176 页全模块一级主卡片 -> 苹果高折射液态玻璃材质 */
+:is(
+  /* Shell / Home / Overview / Search / Lab / Tower */
+  .sh-card,
+  .sys-card,
+  .tw-card,
+  .lab-pane,
+  .lab-toolbar,
+  .srch-group,
+  .srch-filters,
+  .subj-chapter,
+  .mind-card,
+  /* Notes 课堂资料全系列 (notes/index, network-review, web-review, network, web, map, sources) */
+  .notes-hero,
+  .notes-hub-card,
+  .exam-check-card,
+  .notes-tool-card,
+  .notes-toc,
+  .notes-rail__card,
+  .note-section,
+  .review-topic,
+  .knowledge-track,
+  .knowledge-notes,
+  .source-library-panel,
+  .source-library-card,
+  /* Web Design & Network (wy 111 页 + wl 29 页) */
+  .wy-side,
+  .wy-article,
+  .wy-article.content-card,
+  .wy-sheet,
+  .wy-paper:not(.wy-source),
+  .wy-chapter-head,
+  .map-card,
+  .vcard,
+  .course-entry,
+  .course-entry__fallback,
+  .lesson-brief,
+  .lesson-review,
+  .lesson-side-card,
+  /* Math / English / Computer Basics / C / Study Center */
+  .topic-section,
+  .content-card,
+  .map-panel,
+  .lesson-card,
+  .chapter-index,
+  .map-index,
+  .notes-section,
+  .point-card,
+  .vocab-wrap,
+  .panel,
+  .sidebar,
+  .rail,
+  .nf-card,
+  .offline-card,
+  .gs-viz,
+  .lab,
+  .info-card,
+  .glass,
+  .subject-card,
+  .video-card,
+  .mistake-card,
+  .tool-card,
+  .tip-card,
+  .empty-state
+):not(.home-hero):not(.c-code-wrap) {
+  background-color: rgba(255, 255, 255, 0.56) !important;
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.80) 0%,
+    rgba(255, 255, 255, 0.36) 46%,
+    rgba(230, 241, 255, 0.54) 100%
+  ) !important;
+  backdrop-filter: var(--lg-card-blur) !important;
+  -webkit-backdrop-filter: var(--lg-card-blur) !important;
+  border: 1px solid rgba(255, 255, 255, 0.88) !important;
+  box-shadow: var(--lg-specular), var(--lg-drop) !important;
+  transition: transform var(--lg-ease), box-shadow var(--lg-ease), border-color var(--lg-ease);
+}
+
+/* 可交互卡片悬浮时产生苹果液态镜面抬升与蓝光折射边 */
+:is(
+  a.sh-card,
+  a.home-note-card,
+  a.notes-hub-card,
+  a.exam-check-card,
+  a.notes-tool-card,
+  a.map-card,
+  a.content-card,
+  .notes-hub-card--entry,
+  .source-library-card,
+  .c-ov-card
+):hover {
+  transform: translateY(-3px);
+  border-color: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: var(--lg-specular), var(--lg-drop-hover) !important;
+}
+
+/* 5. 二级内嵌玻璃单元（保持通透晶莹与顶部白高光，避免多层嵌套 blur 影响滚屏帧率） */
+:is(
+  .wy-entry,
+  .wy-chapter-row,
+  .learning-block,
+  .question-card.practice-card,
+  .practice-card,
+  .question,
+  .qitem,
+  .ex-list a,
+  .ref-wrap,
+  .tryit,
+  .concept-card,
+  .interactive-card,
+  .source-card,
+  .example-card,
+  .index-tile,
+  .quiz-question,
+  .topic-item,
+  .c-ov-card,
+  .c-svg-card,
+  .sys-quiz-box,
+  .sys-heat-row,
+  .tw-stat-grid,
+  .tw-subject-card,
+  .tw-detail-row,
+  .srch-hub__cat,
+  .staging-banner
+) {
+  background-color: rgba(255, 255, 255, 0.62) !important;
+  background-image: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.86) 0%,
+    rgba(242, 247, 255, 0.48) 100%
+  ) !important;
+  border: 1px solid rgba(255, 255, 255, 0.86) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.96),
+    0 6px 18px -6px rgba(15, 23, 42, 0.07),
+    0 0 0 0.5px rgba(15, 23, 42, 0.08) !important;
+}
+.learning-block {
+  border-left: 4px solid #1d4ed8 !important;
+}
+
+/* 红宝石折射玻璃：易错警示、错题提示、重点批注、SQL表结构条 */
+:is(
+  .mistake-block,
+  .sys-card__pitfall,
+  .sys-note-box,
+  .review-pitfall,
+  .source-difference,
+  .lab-schema,
+  .sh-note
+) {
+  background-color: rgba(254, 242, 242, 0.68) !important;
+  background-image: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(254, 226, 226, 0.56) 100%
+  ) !important;
+  border: 1px solid rgba(252, 165, 165, 0.85) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 8px 22px -6px rgba(185, 28, 28, 0.12) !important;
+}
+.mistake-block {
+  border-left: 4px solid #dc2626 !important;
+}
+
+/* 蓝红双色棱镜高光横幅：L0 核心结论、首页实操卡、每日目标条 */
+:is(.sys-card__l0, .sys-home-lab, .sys-chapter-banner, .sys-goal-bar, .c-ov-maps) {
+  background-color: rgba(239, 246, 255, 0.66) !important;
+  background-image: linear-gradient(
+    130deg,
+    rgba(219, 234, 254, 0.76) 0%,
+    rgba(255, 255, 255, 0.62) 50%,
+    rgba(254, 226, 226, 0.58) 100%
+  ) !important;
+  border: 1px solid rgba(255, 255, 255, 0.92) !important;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.98),
+    0 10px 26px -8px rgba(29, 78, 216, 0.15),
+    0 0 0 0.5px rgba(59, 130, 246, 0.24) !important;
+}
+
+/* 6. 讲义吸顶栏、三栏目录、搜索胶囊：高透悬浮磨砂条 */
+:is(.lx-point-switch, .lx-ch-strip, .sys-view-filter, .srch-form, .lx-toc, .lx-side, .chapter-jump, .review-toc-filter) {
+  background-color: rgba(255, 255, 255, 0.58) !important;
+  background-image: linear-gradient(145deg, rgba(255, 255, 255, 0.84) 0%, rgba(236, 244, 255, 0.50) 100%) !important;
+  backdrop-filter: var(--lg-bar-blur) !important;
+  -webkit-backdrop-filter: var(--lg-bar-blur) !important;
+  border: 1px solid rgba(255, 255, 255, 0.90) !important;
+  box-shadow: var(--lg-specular), 0 10px 28px -8px rgba(15, 23, 42, 0.11), 0 0 0 0.5px rgba(15, 23, 42, 0.09) !important;
+}
+
+/* 7. 按钮体系：冰晶白玻璃按钮 vs 液态蓝宝石主按钮 vs 液态红宝石胶囊 */
+:is(.sh-btn, .btn):not(.sh-btn--primary):not(.btn--primary):not(.btn-primary):not(.lab-run-btn):not(.sys-tool-btn--lab) {
+  background-color: rgba(255, 255, 255, 0.68) !important;
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.94) 0%, rgba(238, 244, 253, 0.62) 100%) !important;
+  backdrop-filter: blur(14px) saturate(180%);
+  -webkit-backdrop-filter: blur(14px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.92) !important;
+  box-shadow: inset 0 1px 0 #ffffff, 0 3px 10px -2px rgba(15, 23, 42, 0.08), 0 0 0 0.5px rgba(15, 23, 42, 0.14) !important;
+  color: #0b0f17;
+  transition: transform var(--lg-ease), box-shadow var(--lg-ease), color var(--lg-ease) !important;
+}
+:is(.sh-btn, .btn):not(.sh-btn--primary):not(.btn--primary):not(.btn-primary):not(.lab-run-btn):hover {
+  transform: translateY(-1px);
+  color: #1d4ed8 !important;
+  box-shadow: inset 0 1px 0 #ffffff, 0 8px 18px -4px rgba(29, 78, 216, 0.20), 0 0 0 1px rgba(59, 130, 246, 0.36) !important;
+}
+
+:is(.sh-btn--primary, .btn--primary, .btn.btn-primary, .lab-run-btn, .tw-enter) {
+  color: #ffffff !important;
+  background-color: #1d4ed8 !important;
+  background-image: linear-gradient(
+    180deg,
+    rgba(147, 197, 253, 0.42) 0%,
+    rgba(37, 99, 235, 0.12) 46%,
+    rgba(23, 37, 84, 0.36) 100%
+  ) !important;
+  border: 1px solid rgba(147, 197, 253, 0.62) !important;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.52),
+    inset 0 -1px 0 rgba(15, 23, 42, 0.28),
+    0 8px 22px -4px rgba(29, 78, 216, 0.45) !important;
+}
+:is(.sh-btn--primary, .btn--primary, .btn.btn-primary, .lab-run-btn, .tw-enter):hover {
+  transform: translateY(-1.5px);
+  background-color: #1e40af !important;
+  color: #ffffff !important;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.62),
+    0 12px 26px -4px rgba(29, 78, 216, 0.55) !important;
+}
+
+/* 8. 黑曜石深色玻璃：保护首页 Hero 与全部代码编辑/运行窗格始终深邃通透 */
+/* 全科主页三阶模块化知识架构蓝图 (.sys-arch) */
+.sys-arch {
+  margin: 18px 0;
+  display: grid;
+  gap: 16px;
+}
+.sys-arch__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+}
+.sys-arch__eyebrow {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: rgba(219, 234, 254, 0.78);
+  border: 1px solid rgba(147, 197, 253, 0.9);
+  color: #1e3a8a;
+  font-size: 11.5px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+.sys-arch__title {
+  margin: 0;
+  font-size: clamp(18px, 2.2vw, 22px);
+  color: #0b0f17;
+  letter-spacing: -0.02em;
+}
+.sys-arch__sub {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #424b59;
+}
+.sys-arch__stages {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+.sys-arch__stage {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 16px;
+  border-radius: 18px;
+  background-color: rgba(255, 255, 255, 0.62);
+  background-image: linear-gradient(145deg, rgba(255, 255, 255, 0.88) 0%, rgba(238, 245, 255, 0.50) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.90);
+  box-shadow: inset 0 1.5px 0 #ffffff, 0 8px 22px -8px rgba(15, 23, 42, 0.09), 0 0 0 0.5px rgba(15, 23, 42, 0.08);
+}
+.sys-arch__stage-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sys-arch__stage-badge {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #1d4ed8;
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 700;
+}
+.sys-arch__stage-count {
+  font-size: 12px;
+  font-weight: 650;
+  color: #424b59;
+}
+.sys-arch__stage-title {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #0b0f17;
+}
+.sys-arch__stage-focus {
+  margin: 0;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(254, 242, 242, 0.78);
+  border: 1px solid rgba(252, 165, 165, 0.82);
+  color: #991b1b;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.sys-arch__chapters {
+  display: grid;
+  gap: 8px;
+  margin-top: 2px;
+}
+.sys-arch__ch {
+  display: grid;
+  gap: 5px;
+  padding-top: 7px;
+  border-top: 1px dashed rgba(15, 23, 42, 0.12);
+}
+.sys-arch__ch-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e3a8a;
+  text-decoration: none;
+}
+a.sys-arch__ch-title:hover {
+  color: #b91c1c;
+  text-decoration: underline;
+}
+.sys-arch__secs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.sys-arch__sec-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(191, 219, 254, 0.9);
+  color: #232a36;
+  font-size: 11.5px;
+  font-weight: 560;
+  text-decoration: none;
+}
+a.sys-arch__sec-chip:hover {
+  background: #eff4ff;
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+@media (max-width: 920px) {
+  .sys-arch__stages {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* 8. 黑曜石深色玻璃：保护首页 Hero 与全部代码编辑/运行窗格始终深邃通透 */
+.home-hero {
+  background-color: #0f131d !important;
+  background-image:
+    radial-gradient(560px circle at 88% 18%, rgba(37, 99, 235, 0.42), transparent 62%),
+    radial-gradient(460px circle at 12% 90%, rgba(220, 38, 38, 0.30), transparent 60%),
+    linear-gradient(145deg, rgba(255, 255, 255, 0.10) 0%, rgba(255, 255, 255, 0) 48%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.28), 0 22px 48px -12px rgba(15, 23, 42, 0.38) !important;
+}
+
+/* 9. 手机端悬浮圆角液态玻璃胶囊底栏与顶栏适配 */
+@media (max-width: 820px) {
+  .shell-header.site-header,
+  body > header.site-header {
+    top: 6px !important;
+    width: calc(100% - 16px) !important;
+    margin: 6px auto 4px !important;
+  }
+  .shell-tabbar {
+    inset: auto 10px calc(8px + env(safe-area-inset-bottom, 0px)) 10px !important;
+    height: 58px !important;
+    padding: 4px 5px !important;
+    border-radius: 999px !important;
+    border: 1px solid rgba(255, 255, 255, 0.90) !important;
+    background-color: rgba(255, 255, 255, 0.62) !important;
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.88) 0%, rgba(235, 243, 255, 0.58) 100%) !important;
+    backdrop-filter: var(--lg-bar-blur) !important;
+    -webkit-backdrop-filter: var(--lg-bar-blur) !important;
+    box-shadow:
+      inset 0 1.5px 1px rgba(255, 255, 255, 0.98),
+      0 14px 36px rgba(15, 23, 42, 0.18),
+      0 0 0 0.5px rgba(15, 23, 42, 0.12) !important;
+  }
+}
+
+/* 10. 无障碍与降级保护 */
+.index-number {
+  color: #1d4ed8 !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lg-orb {
+    animation: none !important;
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :is(.sh-card, .sys-card, .notes-hero, .notes-hub-card, .note-section, .wy-article, .topic-section, .shell-header.site-header, .shell-tabbar) {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+}

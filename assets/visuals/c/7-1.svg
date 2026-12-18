@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="1190" viewBox="0 0 800 1190" role="img" aria-labelledby="title desc" data-practice-id="7-1">
+  <title id="title">7-1 · 随堂题分步图解</title>
+  <desc id="desc">下列关于 C 语言一维数组的定义或操作中，合法的是（ ）。</desc>
+  <rect width="800" height="1190" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">7-1 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">下列关于 C 语言一维数组的定义或操作中，合法的是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="200" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="222" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="238" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="268" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. int n = 10; int a[n];</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="298" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="328" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. int a[5]; a = {1, 2, 3, 4, 5};</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="358" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="388" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. int a[10] = {0}; a++;</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="418" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="448" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. int a[] = {1, 2, 3};</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="490" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="512" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="528" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="558" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A 错：传统 C89 专升本语法题中，定义数组时元素个数必须为常量</text>
+    <text x="60" y="586" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">或常量表达式，不能是变量 n。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 610 V 624 M 394 618 L 400 624 L 406 618" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="628" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="658" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B 错：大括号整体赋值只能用于定义初始化，定义后不能对数组名 </text>
+    <text x="60" y="686" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">a 整体赋值。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 710 V 724 M 394 718 L 400 724 L 406 718" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="728" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="758" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C 错：数组名 a 是指针常量（地址常量），不能执行 a++。</text>
+  </g>
+  <g data-step="4">
+    <path d="M 400 782 V 796 M 394 790 L 400 796 L 406 790" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="800" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="830" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 对：省略元素个数但给出 3 个初值，系统自动按 3 </text>
+    <text x="60" y="858" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">个元素分配空间。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="900" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="922" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="938" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="968" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="1010" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="1032" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示</text>
+  </g>
+  <g data-part="note">
+    <rect x="40" y="1048" width="720" height="108" rx="12" fill="#fff5e4" stroke="#d9ac63"/>
+    <text x="60" y="1078" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">校核提示：本题按传统 C89 口径作答；C99 </text>
+    <text x="60" y="1106" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">支持符合条件的变长数组。数组名不是指针常量，</text>
+    <text x="60" y="1134" font-size="20" fill="#754b17" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">而是在多数表达式中转换为指向首元素的指针。原答案不变。</text>
+  </g>
+</svg>

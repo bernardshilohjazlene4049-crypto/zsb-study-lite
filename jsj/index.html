@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f8fa">
+<title>计算机基础 · 辽宁专升本</title>
+  <meta name="description" content="计算机基础：第一章、第四章 Excel、第五章 PowerPoint">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="辽宁专升本">
+  <meta property="og:title" content="计算机基础 · 辽宁专升本">
+  <meta property="og:description" content="计算机基础：第一章、第四章 Excel、第五章 PowerPoint">
+  <meta property="og:url" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/jsj/index.html">
+  <meta property="og:image" content="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/assets/og/cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/css/site-unify.css">
+<style>
+:root{--sg-content-width:1160px}
+html{scroll-padding-top:calc(var(--sticky-clearance, 84px) + 22px)}
+body{overflow-x:clip}
+.site-header{position:sticky;top:0}
+.site-header__inner{gap:14px}.site-brand{font-weight:620}.site-brand__mark{background:#1e3a8a;font-weight:600;font-size:16px}
+.site-nav{gap:2px}.site-nav__link{font-weight:520}.site-nav__label{opacity:1;max-width:none}
+.site-main{padding-top:22px}.page-hero{margin:34px 0 40px}.page-title{font-weight:560;letter-spacing:-.018em}.page-subtitle{margin-top:10px}
+.section{margin-block:0 44px;scroll-margin-top:calc(var(--sticky-clearance, 84px) + 22px)}
+.section-heading{margin:0 0 16px;align-items:center}.section-title{font-weight:590;letter-spacing:-.015em;font-size:clamp(21px,2.2vw,25px)}
+.chapter-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.chapter-link{display:flex;align-items:center;gap:14px;min-height:96px;padding:20px;border:1px solid var(--sg-line);background:rgba(255, 255, 255, .9);border-radius:var(--sg-radius-card);transition:border-color .18s,transform .18s,box-shadow .18s}
+.chapter-link:hover,.resource-link:hover{border-color:var(--sg-line-strong);transform:translateY(-2px);box-shadow:var(--sg-shadow-hover)}
+.chapter-index{font:500 24px/1 var(--sg-font-sans);color:#525a68;flex:none;letter-spacing:-.035em}
+.chapter-name{font-size:15px;line-height:1.55;font-weight:580;flex:1;min-width:0}.arrow{font-size:21px;font-weight:350;color:var(--sg-ink-muted);flex:none}
+.video-card{overflow:hidden;scroll-margin-top:calc(var(--sticky-clearance, 84px) + 22px)}.video-card .media-frame{background:#dbeafe}.video-card video{object-fit:contain}
+.video-card .content-card__body{min-height:unset;padding:13px 16px 15px}
+.video-label{display:flex;align-items:center;gap:10px;min-width:0}.video-label h3{flex:1;min-width:0;font-weight:560;font-size:15px}
+.video-number{font-size:13px;color:var(--sg-ink-muted);font-variant-numeric:tabular-nums}.video-duration{font-size:12px;color:var(--sg-ink-muted);font-variant-numeric:tabular-nums}
+.resource-link{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:64px;padding:16px 20px;border:1px solid var(--sg-line);border-radius:var(--sg-radius-card);background:white;transition:transform .18s,border-color .18s,box-shadow .18s}
+.resource-link strong{font-size:15px;font-weight:560}.resource-link small{display:block;font-size:12px;color:var(--sg-ink-muted);margin-top:3px}.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.map-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(230px,1fr);gap:13px;align-items:start}
+.map-picture{margin:0;overflow:hidden}.map-picture img{display:block;width:100%;height:auto;object-fit:contain}.map-layout .resource-link{min-height:88px}
+.study-panel{padding:clamp(18px,3.1vw,32px);min-width:0;overflow:hidden}
+.study-panel h3{font-size:clamp(18px,2.4vw,23px);font-weight:590;letter-spacing:-.016em;line-height:1.5;margin:0 0 12px}
+.study-panel h4{font-size:18px;font-weight:590;margin:26px 0 10px}
+.legend{margin:0 0 18px;color:var(--sg-ink-muted);font-size:13px}
+.table-scroller{position:relative;min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;border:1px solid var(--sg-line);border-radius:11px;background:#fff;scrollbar-width:thin;scrollbar-color:#bfdbfe #eff4ff}
+.table-scroller:focus-visible{outline:2px solid var(--sg-accent);outline-offset:-2px}
+.table-scroller table{min-width:1010px;width:100%;border-collapse:separate;border-spacing:0;font-size:13px;line-height:1.65}
+.table-scroller th,.table-scroller td{padding:13px 14px;text-align:left;vertical-align:top;border-right:1px solid #eff4ff;border-bottom:1px solid #eff4ff;overflow-wrap:break-word}
+.table-scroller tr>*:last-child{border-right:0}.table-scroller tbody tr:last-child td{border-bottom:0}
+.table-scroller th{background:#eff4ff;color:#1d4ed8;font-weight:620;white-space:nowrap;position:sticky;top:0}
+.table-scroller tbody tr:nth-child(even){background:#eff4ff}.table-scroller tbody tr:hover{background:#eff4ff}
+.table-scroller th:nth-child(1),.table-scroller td:nth-child(1){min-width:68px}
+.table-scroller th:nth-child(2),.table-scroller td:nth-child(2){min-width:70px}
+.table-scroller th:nth-child(3),.table-scroller td:nth-child(3){min-width:190px}
+.table-scroller th:nth-child(4),.table-scroller td:nth-child(4){min-width:146px}
+.table-scroller th:nth-child(5),.table-scroller td:nth-child(5){min-width:115px}
+.table-scroller th:nth-child(6),.table-scroller td:nth-child(6){min-width:180px}
+.table-scroller th:nth-child(7),.table-scroller td:nth-child(7){min-width:240px}
+.table-scroll-hint{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 9px;font-size:12px;color:var(--sg-ink-muted)}
+.table-scroll-hint::after{content:'→';font-size:18px;color:var(--sg-ink-secondary)}
+.study-notes{max-width:950px;font-size:14px;line-height:1.9;white-space:pre-line;overflow-wrap:anywhere}
+.study-notes p{margin:22px 0}.study-notes h2{margin:30px 0 12px;font-size:19px;font-weight:590;letter-spacing:-.015em}
+.study-notes ul{padding-left:23px;margin:10px 0}.study-notes li{margin:4px 0}.study-notes li strong{font-weight:600}
+.site-footer__inner{justify-content:flex-start}.site-footer__links{gap:20px}
+@media(max-width:1000px){.chapter-list{grid-template-columns:1fr 1fr}.map-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:767px){.site-header__inner{flex-wrap:wrap}.site-nav{width:100%;flex:0 0 100%;overflow-x:auto;justify-content:flex-start;scrollbar-width:thin;padding-bottom:4px}.site-nav__link{flex:none}.site-main{padding-top:10px}.page-hero{margin:24px 0 29px}.section{margin-bottom:32px}.chapter-link{min-height:86px;padding:16px}.study-panel{padding:16px}.resource-grid{grid-template-columns:1fr}.table-scroll-hint{display:flex}}
+@media(max-width:430px){.chapter-list{grid-template-columns:1fr;gap:9px}.chapter-link{min-height:68px;padding:13px 17px}.chapter-index{font-size:21px}.page-title{font-size:32px}.video-card .content-card__body{padding:13px}}
+@media(prefers-reduced-motion:reduce){.chapter-link,.resource-link{transition:none}.chapter-link:hover,.resource-link:hover{transform:none}}
+</style>
+<style>.table-scroll-hint{display:none}@media (max-width:767px){.table-scroll-hint{display:flex}}@media (max-width:430px){.site-header .site-nav{gap:2px}.site-header .site-nav .site-nav__link{padding-inline:7px}}</style>
+<link rel="stylesheet" href="../assets/css/lecture-player.css">
+<link rel="manifest" href="../manifest.webmanifest"><script src="../assets/js/sw-register.js" defer></script><script src="../assets/js/caption-position.js" defer></script><script src="../assets/js/lecture-player.js" defer></script>
+<link rel="stylesheet" href="../assets/css/site-shell.css"><script src="../assets/js/site-shell.js"></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/jsj/index.html">
+  <meta name="zsb-module" content="computer_basics">
+  <meta name="zsb-status" content="ready">
+</head>
+<body class="site-shell">
+<header class="site-header"><div class="site-header__inner">
+<a class="site-brand" href="../index.html"><span class="site-brand__mark" aria-hidden="true">升</span><span class="site-brand__name">辽宁专升本</span></a>
+<nav class="site-nav" aria-label="科目导航">
+          <a class="site-nav__link" href="../index.html"><span class="site-nav__label">首页</span></a>
+          <a class="site-nav__link" href="../search.html" data-pagefind-ignore><span class="site-nav__label">搜索</span></a>
+          <a class="site-nav__link is-active" aria-current="page" href="./index.html"><span class="site-nav__label">计算机基础</span></a>
+          <a class="site-nav__link" href="../gs/index.html"><span class="site-nav__label">高等数学</span></a>
+          <a class="site-nav__link" href="../c/index.html"><span class="site-nav__label">C语言</span></a>
+          <a class="site-nav__link" href="../yy/index.html"><span class="site-nav__label">英语</span></a>
+          <a class="site-nav__link" href="../wy/index.html"><span class="site-nav__label">网页设计</span></a>
+        </nav></div></header>
+<nav class="site-subnav" aria-label="本页导航"><div class="site-subnav__inner">
+<a class="site-subnav__link" href="#chapters">章节</a><a class="site-subnav__link" href="#videos">Excel 视频</a><a class="site-subnav__link" href="#mindmap">思维导图</a><a class="site-subnav__link" href="#excel">操作题汇总</a><a class="site-subnav__link" href="#exam">模拟考试</a><a class="site-subnav__link" href="#qbank">题库样本</a>
+</div></nav>
+<main class="site-main"><div class="site-container">
+<section class="page-hero" aria-labelledby="page-heading"><h1 class="page-title" id="page-heading">计算机基础</h1><p class="page-subtitle">第一章、第四章 Excel、第五章 PowerPoint</p></section>
+<section class="section" id="chapters"><div class="section-heading"><h2 id="chapters-h" class="section-title">章节</h2></div>
+<div class="chapter-list">
+<a class="chapter-link" href="jsj1.html"><span class="chapter-name">第一章 计算机基础知识</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="chapter-link" href="#videos"><span class="chapter-name">第四章 Excel</span><span class="arrow" aria-hidden="true">↓</span></a>
+<a class="chapter-link" href="excel-notes.html"><span class="chapter-name">第四章 Excel 手写笔记整理</span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="chapter-link" href="ppt5.html"><span class="chapter-name">第五章 PowerPoint 操作题</span><span class="arrow" aria-hidden="true">→</span></a>
+</div></section>
+<section class="section" id="videos"><div class="section-heading"><h2 id="videos-h" class="section-title">讲解视频（4.1–4.7）</h2></div>
+<div class="card-grid card-grid--3"><article class="content-card video-card" id="video-4-1"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.1.jpg?v=2" src="videos/4.1.mp4?v=2" width="640" height="360" aria-label="4.1 基础知识 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.1.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.1</span><h3 class="content-card__title">基础知识</h3><span class="video-duration">5:31</span></div></div></article>
+<article class="content-card video-card" id="video-4-2"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.2.jpg?v=2" src="videos/4.2.mp4?v=2" width="640" height="360" aria-label="4.2 基本操作 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.2.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.2</span><h3 class="content-card__title">基本操作</h3><span class="video-duration">6:14</span></div></div></article>
+<article class="content-card video-card" id="video-4-3"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.3.jpg?v=2" src="videos/4.3.mp4?v=2" width="640" height="360" aria-label="4.3 数据美化 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.3.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.3</span><h3 class="content-card__title">数据美化</h3><span class="video-duration">6:22</span></div></div></article>
+<article class="content-card video-card" id="video-4-4"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.4.jpg?v=2" src="videos/4.4.mp4?v=2" width="640" height="360" aria-label="4.4 数据计算 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.4.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.4</span><h3 class="content-card__title">数据计算</h3><span class="video-duration">9:28</span></div></div></article>
+<article class="content-card video-card" id="video-4-5"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.5.jpg?v=2" src="videos/4.5.mp4?v=2" width="640" height="360" aria-label="4.5 数据管理 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.5.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.5</span><h3 class="content-card__title">数据管理</h3><span class="video-duration">10:34</span></div></div></article>
+<article class="content-card video-card" id="video-4-6"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.6.jpg?v=2" src="videos/4.6.mp4?v=2" width="640" height="360" aria-label="4.6 图表 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.6.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.6</span><h3 class="content-card__title">图表</h3><span class="video-duration">5:28</span></div></div></article>
+<article class="content-card video-card" id="video-4-7"><div class="media-frame"><video controls playsinline preload="none" data-poster="posters/4.7.jpg?v=2" src="videos/4.7.mp4?v=2" width="640" height="360" aria-label="4.7 页面设置与打印 讲解视频"><track kind="captions" srclang="zh" label="中文字幕" data-src="videos/4.7.vtt"></video></div><div class="content-card__body"><div class="video-label"><span class="video-number">4.7</span><h3 class="content-card__title">页面设置与打印</h3><span class="video-duration">4:59</span></div></div></article></div>
+<div style="margin-top:13px"><a class="resource-link" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-excel-videos/" target="_blank" rel="noopener noreferrer"><strong>Excel 讲解视频（在线版）</strong><span class="arrow" aria-hidden="true">↗</span></a></div></section>
+<section class="section" id="mindmap"><div class="section-heading"><h2 id="mindmap-h" class="section-title">Excel 选项卡思维导图</h2></div><div class="map-layout"><figure class="content-card map-picture"><img data-src="mindmap.png" loading="lazy" alt="第四章 Excel 思维导图" width="2400" height="1210"></figure><a href="mm.html" class="resource-link"><strong>交互版思维导图</strong><span class="arrow" aria-hidden="true">→</span></a></div></section>
+<section class="section" id="excel"><div class="section-heading"><h2 id="excel-h" class="section-title">操作题考点汇总</h2></div><div class="content-card study-panel">
+<h3>第四章 Excel 操作题：选项卡 / 组 / 命令汇总</h3>
+<p class="legend"><code>**</code> 表示由题目给出的内容。「题型」是模板里的通用答题格式；「例」是模板原有的具体例题，模板里只有 5 道（第 5、13、14、23a、23b 号）。</p>
+<p class="table-scroll-hint" id="table-hint">表格可左右滑动查看全部列</p>
+<div class="table-scroller" role="region" aria-label="Excel 操作题命令汇总表，可水平滚动" aria-describedby="table-hint" tabindex="0"><table>
+<thead>
+<tr>
+<th>题号</th>
+<th>小节</th>
+<th>题目要求简述</th>
+<th>选项卡</th>
+<th>组</th>
+<th>命令按钮</th>
+<th>对话框 / 关键设置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4.2</td>
+<td>插入工作表</td>
+<td>开始（或右键工作表标签→插入）</td>
+<td>单元格</td>
+<td>插入→插入工作表</td>
+<td>右键方式：插入对话框选「工作表」→确定</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4.2</td>
+<td>删除工作表</td>
+<td>开始（或右键标签→删除）</td>
+<td>单元格</td>
+<td>删除→删除工作表</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3</td>
+<td>4.2</td>
+<td>移动工作表</td>
+<td>开始（或右键标签）</td>
+<td>单元格</td>
+<td>格式→移动或复制工作表</td>
+<td>选「下列选定工作表之前」的位置</td>
+</tr>
+<tr>
+<td>4</td>
+<td>4.2</td>
+<td>复制工作表</td>
+<td>开始（或右键标签）</td>
+<td>单元格</td>
+<td>格式→移动或复制工作表</td>
+<td>勾选「建立副本」，并选好位置</td>
+</tr>
+<tr>
+<td>5</td>
+<td>4.2</td>
+<td>重命名工作表；<strong>例：把 Sheet1 改名为「成绩单」</strong></td>
+<td>开始（或右键 Sheet1 标签→重命名）</td>
+<td>单元格</td>
+<td>格式→重命名工作表</td>
+<td>输入「成绩单」</td>
+</tr>
+<tr>
+<td>6</td>
+<td>4.2</td>
+<td>隐藏工作表</td>
+<td>开始（或右键标签→隐藏）</td>
+<td>单元格</td>
+<td>格式→隐藏和取消隐藏→隐藏工作表</td>
+<td>—</td>
+</tr>
+<tr>
+<td>7</td>
+<td>4.2</td>
+<td>更改工作表标签颜色</td>
+<td>开始（或右键标签）</td>
+<td>单元格</td>
+<td>格式→工作表标签颜色</td>
+<td>选题目要求的颜色</td>
+</tr>
+<tr>
+<td>8</td>
+<td>4.2</td>
+<td>插入单元格 / 行 / 列</td>
+<td>右键菜单</td>
+<td>—</td>
+<td>插入</td>
+<td>选活动单元格右移、活动单元格下移、整行或整列</td>
+</tr>
+<tr>
+<td>9</td>
+<td>4.2</td>
+<td>清除单元格</td>
+<td>开始</td>
+<td>编辑</td>
+<td>清除→全部清除</td>
+<td>—</td>
+</tr>
+<tr>
+<td>10</td>
+<td>4.2</td>
+<td>删除单元格</td>
+<td>开始</td>
+<td>单元格</td>
+<td>删除→删除单元格</td>
+<td>选右侧单元格左移、下方单元格上移、整行或整列</td>
+</tr>
+<tr>
+<td>11</td>
+<td>4.2</td>
+<td>移动 / 复制单元格</td>
+<td>右键菜单</td>
+<td>—</td>
+<td>剪切（或复制）→粘贴</td>
+<td>—</td>
+</tr>
+<tr>
+<td>12</td>
+<td>4.3</td>
+<td>设置单元格格式（通用题型）</td>
+<td>右键→设置单元格格式；或用开始选项卡</td>
+<td>字体 / 对齐方式 / 数字</td>
+<td>对话框里的数字、对齐、字体、边框、填充选项卡</td>
+<td>按题目要求设置</td>
+</tr>
+<tr>
+<td>13</td>
+<td>4.3</td>
+<td><strong>例 1：E3:E8 保留 2 位小数</strong></td>
+<td>右键→设置单元格格式</td>
+<td>—</td>
+<td>「数字」选项卡</td>
+<td>分类选「数值」（模板未写，待核对），小数位数设为 2</td>
+</tr>
+<tr>
+<td>14</td>
+<td>4.3</td>
+<td><strong>例 2：A2:E2 单元格颜色设为红色</strong></td>
+<td>开始</td>
+<td>字体</td>
+<td>填充颜色</td>
+<td>红色</td>
+</tr>
+<tr>
+<td>15</td>
+<td>4.3</td>
+<td>行高 / 列宽</td>
+<td>右键行号（或列标）</td>
+<td>—</td>
+<td>行高 / 列宽</td>
+<td>输入题目给的数值</td>
+</tr>
+<tr>
+<td>16</td>
+<td>4.3</td>
+<td>单元格样式</td>
+<td>开始</td>
+<td>样式</td>
+<td>单元格样式</td>
+<td>选题目指定的样式</td>
+</tr>
+<tr>
+<td>17</td>
+<td>4.3</td>
+<td>套用表格格式</td>
+<td>开始</td>
+<td>样式</td>
+<td>套用表格格式</td>
+<td>选题目指定的格式</td>
+</tr>
+<tr>
+<td>18</td>
+<td>4.3</td>
+<td>条件格式</td>
+<td>开始</td>
+<td>样式</td>
+<td>条件格式→突出显示单元格规则</td>
+<td>按题目设置规则和格式</td>
+</tr>
+<tr>
+<td>19</td>
+<td>4.3</td>
+<td>替换</td>
+<td>开始</td>
+<td>编辑</td>
+<td>查找和选择→替换</td>
+<td>查找内容填 **，替换为填 **，点「全部替换」</td>
+</tr>
+<tr>
+<td>20</td>
+<td>4.4</td>
+<td>输入公式或函数并填充</td>
+<td>（编辑栏 / 单元格）</td>
+<td>—</td>
+<td>输入「=公式」→回车→拖动填充柄</td>
+<td>题目要求用函数时必须用函数，例如 SUM(A1:A10)；不能写成「+」相加</td>
+</tr>
+<tr>
+<td>21</td>
+<td>4.5</td>
+<td>单字段或多字段排序</td>
+<td>数据</td>
+<td>排序和筛选</td>
+<td>排序</td>
+<td>排序依据填 **，次序填 **；有次要关键字就点「添加条件」</td>
+</tr>
+<tr>
+<td>22</td>
+<td>4.5</td>
+<td>自动筛选</td>
+<td>数据</td>
+<td>排序和筛选</td>
+<td>筛选</td>
+<td>点 ** 字段的筛选箭头，选数字筛选或文本筛选，按题目设置</td>
+</tr>
+<tr>
+<td>23</td>
+<td>4.5</td>
+<td>分类汇总（第 1 步排序，第 2 步汇总）</td>
+<td>数据</td>
+<td>① 排序和筛选 ② 分级显示</td>
+<td>① 排序 ② 分类汇总</td>
+<td>分类字段、汇总方式、选定汇总项</td>
+</tr>
+<tr>
+<td>23a</td>
+<td>4.5</td>
+<td><strong>例 1：按性别，求计算机成绩的平均值</strong></td>
+<td>数据</td>
+<td>同上</td>
+<td>同上</td>
+<td>先按「性别」排序；分类字段选性别，汇总方式选平均值，汇总项勾计算机</td>
+</tr>
+<tr>
+<td>23b</td>
+<td>4.5</td>
+<td><strong>例 2：求不同地区铅笔、钢笔、圆珠笔的总销量</strong></td>
+<td>数据</td>
+<td>同上</td>
+<td>同上</td>
+<td>先按「地区」排序；分类字段选地区，汇总方式选求和，汇总项勾铅笔、钢笔、圆珠笔</td>
+</tr>
+<tr>
+<td>24</td>
+<td>4.5</td>
+<td>数据验证</td>
+<td>数据</td>
+<td>数据工具</td>
+<td>数据验证</td>
+<td>「设置」选项卡里设置允许的类型。整数要设介于、最小值、最大值；序列要填来源（英文逗号分隔），并勾选「提供下拉箭头」</td>
+</tr>
+<tr>
+<td>25</td>
+<td>4.6</td>
+<td>插入图表</td>
+<td>插入</td>
+<td>图表</td>
+<td>选图表类型</td>
+<td>选不相邻的区域时按住 Ctrl，并要选上列标题</td>
+</tr>
+<tr>
+<td>26</td>
+<td>4.6</td>
+<td>修饰图表</td>
+<td>图表工具：设计 / 格式</td>
+<td>图表样式、图表布局等</td>
+<td>添加图表元素、切换行/列、选择数据、更改图表类型</td>
+<td>格式选项卡与形状格式相同，比如图表大小</td>
+</tr>
+<tr>
+<td>27</td>
+<td>4.6</td>
+<td>插入迷你图</td>
+<td>插入</td>
+<td>迷你图</td>
+<td>折线 / 柱形 / 盈亏</td>
+<td>数据范围填 **，位置范围填 **</td>
+</tr>
+<tr>
+<td>28</td>
+<td>4.6</td>
+<td>修饰迷你图</td>
+<td>迷你图工具：设计</td>
+<td>—</td>
+<td>按题目要求操作</td>
+<td>—</td>
+</tr>
+<tr>
+<td>29</td>
+<td>4.6</td>
+<td>数据透视表（标准操作，模板未写）：按性别统计数学平均分</td>
+<td>插入</td>
+<td>表格</td>
+<td>数据透视表</td>
+<td>位置选新工作表；性别拖到行，数学拖到值，值字段设置改平均值；源数据改后要刷新</td>
+</tr>
+</tbody>
+</table></div>
+<div class="study-notes"><p>说明：
+- 4.1 和 4.7 在模板里没有操作题。
+- 模板最后一页「常见选中区域」的规则：做排序、筛选、分类汇总、插入图表、数据透视表，或者题目里出现数据清单、记录单时，要从 A2 开始，连列标题一起选，不要选 A1 的表标题。迷你图选不选列标题都可以。
+- 数据透视表模板里只提到了要选列标题，没有给出完整步骤，待核对。</p><h2 id="_1">按选项卡归纳：选项卡 → 组 → 常考命令</h2><ul>
+<li><strong>开始</strong></li>
+<li>单元格组：插入 / 删除工作表（单元格）；格式（移动或复制、重命名、隐藏、标签颜色、行高、列宽）</li>
+<li>字体组：填充颜色、字体</li>
+<li>对齐方式组：对齐</li>
+<li>数字组：小数位数、数字格式</li>
+<li>样式组：条件格式、套用表格格式、单元格样式</li>
+<li>编辑组：清除→全部清除；查找和选择→替换</li>
+<li><strong>插入</strong></li>
+<li>图表组：柱形图、折线图、饼图等</li>
+<li>迷你图组：折线、柱形、盈亏</li>
+<li>表格组：数据透视表</li>
+<li><strong>数据</strong></li>
+<li>排序和筛选组：排序、筛选</li>
+<li>分级显示组：分类汇总</li>
+<li>数据工具组：数据验证</li>
+<li><strong>图表工具：设计 / 格式</strong>：添加图表元素、切换行/列、选择数据、更改图表类型、图表样式、大小</li>
+<li><strong>迷你图工具：设计</strong>：修饰迷你图</li>
+<li><strong>右键菜单</strong>（不属于任何选项卡）：工作表标签的插入、删除、重命名、移动或复制、隐藏、标签颜色；设置单元格格式；行高、列宽；插入单元格；剪切、复制、粘贴</li>
+</ul></div>
+</div></section>
+<section class="section" id="exam"><div class="section-heading"><h2 id="exam-h" class="section-title">Excel 操作题模拟考试</h2></div><a class="resource-link" href="https://bernardshilohjazlene4049-crypto.github.io/excel-ops-exam/" target="_blank" rel="noopener noreferrer"><strong>Excel 操作题模拟考试</strong><span class="arrow" aria-hidden="true">↗</span></a></section>
+<section class="section" id="qbank"><div class="section-heading"><h2 id="qbank-h" class="section-title">题库样本（26 题）</h2></div><div class="resource-grid">
+<a class="resource-link" href="qbank/Questions.pdf"><span><strong>题目 Questions.pdf</strong><small>26 题 · PDF</small></span><span class="arrow" aria-hidden="true">→</span></a>
+<a class="resource-link" href="qbank/MarkScheme.pdf"><span><strong>答案 MarkScheme.pdf</strong><small>参考答案 · PDF</small></span><span class="arrow" aria-hidden="true">→</span></a>
+</div></section>
+</div></main>
+<footer class="site-footer"><div class="site-footer__inner"><nav class="site-footer__links" aria-label="页脚导航"><a href="../index.html">首页</a><a href="#chapters">章节</a><a href="#videos">讲解视频</a><a href="#qbank">题库样本</a></nav></div></footer>
+<script>
+(()=>{const header=document.querySelector('.site-header');const sub=document.querySelector('.site-subnav');const update=()=>{const height=(header?.getBoundingClientRect().height||0)+(sub?.getBoundingClientRect().height||0);document.documentElement.style.setProperty('--sticky-clearance',Math.ceil(height)+'px')};update();addEventListener('resize',update,{passive:true});if('ResizeObserver'in window){new ResizeObserver(update).observe(header)}const videos=[...document.querySelectorAll('video')];videos.forEach(v=>v.addEventListener('play',()=>videos.forEach(other=>{if(other!==v&&!other.paused)other.pause()})));
+window.addEventListener('load', () => {
+  const img = document.querySelector('.map-picture img[data-src]');
+  if (!img) return;
+  if (!('IntersectionObserver' in window)) {
+    img.src = img.dataset.src;
+    return;
+  }
+  let timer = null;
+  let lastHeight = document.documentElement.scrollHeight;
+  const startObserving = () => {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          img.src = img.dataset.src;
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '100px 0px' });
+    observer.observe(img);
+  };
+
+  const ro = new ResizeObserver(() => {
+    const h = document.documentElement.scrollHeight;
+    if (h !== lastHeight) {
+      lastHeight = h;
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        ro.disconnect();
+        startObserving();
+      }, 150);
+    }
+  });
+  ro.observe(document.documentElement);
+  timer = setTimeout(() => {
+    ro.disconnect();
+    startObserving();
+  }, 300);
+});
+})();
+</script>
+<script type="module" src="../assets/js/features/topic-kit-navigation.js"></script>
+<script type="module" src="../assets/js/features/cs-basics-mindmaps.js" data-page="jsj-index"></script>
+</body></html>

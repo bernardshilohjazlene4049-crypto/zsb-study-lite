@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1246" viewBox="0 0 690 1246" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:css-text-formatting" data-source="notes/web-review.html#css-text-formatting">
+<title id="svg-title">08 CSS文本阴影、空白处理、溢出与链接状态 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 1011" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 868 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 1011 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 710" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 341 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 469 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 582 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 710 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1068 V 1154" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1154 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">08 CSS文本阴影、空白处理、溢出与链接状态</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">掌握常见文本表现属性及链接交互状态，能够判断属性</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">组合的效果。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">text-shadow可以设置水平偏移、垂直偏移、模</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">糊半径和颜色；偏移允许负值，模糊半径不能为负。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">white-space控制文本空白与换行行为，norma</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">l、pre、nowrap具有不同的保留空白和折行方式</text>
+<text x="138" y="377" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="412" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">text-overflow中的clip用于裁切溢出内容，</text>
+<text x="138" y="475" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">ellipsis用于显示省略提示；单行省略通常还需要</text>
+<text x="138" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">限定宽度、禁止自动换行和隐藏溢出。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="540" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">text-indent可以控制文本块首行缩进，例如2e</text>
+<text x="138" y="603" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">m表示相对于相应字体尺寸的长度。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="638" width="546" height="144" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="671" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">链接伪类:link、:visited、:hover、:ac</text>
+<text x="138" y="701" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">tive分别对应未访问、已访问、悬停和激活状态；在</text>
+<text x="138" y="731" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">相同权重下常按照LVHA顺序书写，并可额外考虑键盘</text>
+<text x="138" y="761" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">焦点状态。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="796" width="594" height="144" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="829" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 仅设置text-overflow:ellipsis</text>
+<text x="90" y="859" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">通常不能保证出现省略号；还需要元素确实产生可被裁</text>
+<text x="90" y="889" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">切的文本溢出。:hover也不等于所有设备都具有鼠</text>
+<text x="90" y="919" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">标悬停。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="954" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="987" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 某单行标题希望超出固定宽度后显示省略号。除</text>
+<text x="90" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">了text-overflow:ellipsis，还应设置哪</text>
+<text x="90" y="1047" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">些关键条件？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="1082" width="546" height="144" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="1115" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">需要使元素具有可发生溢出的宽度限制，常配合whit</text>
+<text x="138" y="1145" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">e-space:nowrap禁止自动换行，以及overfl</text>
+<text x="138" y="1175" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">ow:hidden裁切多余内容。三个方面共同作用才能</text>
+<text x="138" y="1205" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">实现常见单行省略效果。</text>
+</g>
+</svg>

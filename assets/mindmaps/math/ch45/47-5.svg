@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="956" viewBox="0 0 800 956" role="img" aria-labelledby="title desc" data-practice-id="47-5">
+<title id="title">47-5 · 练习可视化讲解</title>
+<desc id="desc">∬cos y² dxdy，D 由 x=1, y=2, y=x-1 围成
+换序：\(0\le y\le2,\ 1\le x\le y+1\) ⇒ \(\int_0^2 y\cos(y^2)\,dy=\dfrac12\sin4\)。**答：\(\dfrac12\sin4\)**
+\(\dfrac12\sin4\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="956" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">47-5  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∬cos y² dxdy，D 由 x=1, y=2, y=x-1 围成</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 269)">
+<polygon points="191.67,186.67 191.67,184.27 191.67,181.88 191.67,179.48 191.67,177.08 191.67,174.69 191.67,172.29 191.67,169.90 191.67,167.50 191.67,165.10 191.67,162.71 191.67,160.31 191.67,157.92 191.67,155.52 191.67,153.12 191.67,150.73 191.67,148.33 191.67,145.94 191.67,143.54 191.67,141.15 191.67,138.75 191.67,136.35 191.67,133.96 191.67,131.56 191.67,129.17 191.67,126.77 191.67,124.38 191.67,121.98 191.67,119.58 191.67,117.19 191.67,114.79 191.67,112.40 191.67,110.00 191.67,107.60 191.67,105.21 191.67,102.81 191.67,100.42 191.67,98.02 191.67,95.63 191.67,93.23 191.67,90.83 191.67,88.44 191.67,86.04 191.67,83.65 191.67,81.25 191.67,78.85 191.67,76.46 191.67,74.06 191.67,71.67 191.67,69.27 191.67,66.88 191.67,64.48 191.67,62.08 191.67,59.69 191.67,57.29 191.67,54.90 191.67,52.50 191.67,50.10 191.67,47.71 191.67,45.31 191.67,42.92 191.67,40.52 191.67,38.12 191.67,35.73 191.67,33.33 345.00,33.33 342.60,35.73 340.21,38.12 337.81,40.52 335.42,42.92 333.02,45.31 330.62,47.71 328.23,50.10 325.83,52.50 323.44,54.90 321.04,57.29 318.65,59.69 316.25,62.08 313.85,64.48 311.46,66.88 309.06,69.27 306.67,71.67 304.27,74.06 301.88,76.46 299.48,78.85 297.08,81.25 294.69,83.65 292.29,86.04 289.90,88.44 287.50,90.83 285.10,93.23 282.71,95.63 280.31,98.02 277.92,100.42 275.52,102.81 273.12,105.21 270.73,107.60 268.33,110.00 265.94,112.40 263.54,114.79 261.15,117.19 258.75,119.58 256.35,121.98 253.96,124.38 251.56,126.77 249.17,129.17 246.77,131.56 244.38,133.96 241.98,136.35 239.58,138.75 237.19,141.15 234.79,143.54 232.40,145.94 230.00,148.33 227.60,150.73 225.21,153.12 222.81,155.52 220.42,157.92 218.02,160.31 215.62,162.71 213.23,165.10 210.83,167.50 208.44,169.90 206.04,172.29 203.65,174.69 201.25,177.08 198.85,179.48 196.46,181.88 194.06,184.27 191.67,186.67" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="186.67" x2="394.00" y2="186.67" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="115.00" y1="201.00" x2="115.00" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="192.66666666666669" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="123.0" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="121.0" y="205.66666666666669" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<line x1="191.67" y1="110.00" x2="268.33" y2="110.00" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">x=1；x=y+1；y=2</text>
+<text x="565" y="186" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">橙线：内层积分方向</text>
+</g>
+<rect x="36" y="517" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">画区域定上下限；被积函数含 y² 的三角等难积时优先换序；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先算内层。</text>
+<rect x="36" y="669" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="704" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="736" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">换序：0≤ y≤2, 1≤ x≤ y+1 ⇒ ∫₀² ycos (y²) dy=(1)/(2)sin</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">4。答：(1)/(2)sin 4</text>
+<rect x="36" y="821" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="856" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="888" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(1)/(2)sin 4</text>
+</g>
+</svg>

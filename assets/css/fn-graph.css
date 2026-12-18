@@ -1,0 +1,37 @@
+/* 辽宁专升本 · 函数图像，作用域仅限 .fn-graph */
+.fn-graph{--fg-ink:var(--zsb-ink,var(--ink,#1e3a8a));--fg-muted:var(--zsb-muted,#525a68);--fg-line:var(--zsb-line,var(--zsb-border,#dbeafe));--fg-accent:var(--zsb-accent,#2563eb);--fg-soft:#eff4ff;--fg-alt:#b91c1c;box-sizing:border-box;margin:14px 0 18px;color:var(--fg-ink);font:inherit;min-width:0}
+.fn-graph *, .fn-graph *::before,.fn-graph *::after{box-sizing:border-box}
+.fn-graph__shell{border:1px solid var(--fg-line);border-radius:13px;overflow:hidden;background:#fff}
+.fn-graph__plots{display:grid;grid-template-columns:repeat(var(--fg-cols,1),minmax(0,1fr));gap:0}
+.fn-graph__panel{min-width:0;position:relative}
+.fn-graph__panel + .fn-graph__panel{border-left:1px solid var(--fg-line)}
+.fn-graph__view{display:block;width:100%;aspect-ratio:1.85;min-height:175px;max-height:300px;background:linear-gradient(180deg,#fff,#eff4ff);touch-action:pan-y}
+.fn-graph__grid{stroke:#eff4ff;stroke-width:1;vector-effect:non-scaling-stroke}
+.fn-graph__axis{stroke:#60a5fa;stroke-width:1.25;vector-effect:non-scaling-stroke}
+.fn-graph__curve{fill:none;stroke:var(--fg-accent);stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.fn-graph__curve--alt{stroke:var(--fg-alt)}
+.fn-graph__curve--secondary{stroke:#60a5fa;stroke-width:1.9;stroke-dasharray:5 4}
+.fn-graph__asymptote{stroke:#60a5fa;stroke-width:1.4;stroke-dasharray:5 5;vector-effect:non-scaling-stroke}
+.fn-graph__point{stroke:var(--fg-accent);stroke-width:2;vector-effect:non-scaling-stroke}
+.fn-graph__point--open{fill:#fff}
+.fn-graph__point--filled{fill:var(--fg-accent)}
+.fn-graph__point--alt{stroke:var(--fg-alt)}
+.fn-graph__point--alt.fn-graph__point--filled{fill:var(--fg-alt)}
+.fn-graph__label{fill:var(--fg-muted);font:12px system-ui,-apple-system,'Segoe UI',sans-serif;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+.fn-graph>figcaption,.fn-graph__caption{padding:9px 14px 0;color:var(--fg-muted);font-size:12px;line-height:1.5;min-height:25px}
+.fn-graph__control{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px 14px}
+.fn-graph__button{appearance:none;border:1px solid var(--fg-line);border-radius:8px;background:#fff;color:var(--fg-ink);font:inherit;font-size:13px;line-height:1;padding:9px 12px;cursor:pointer;min-height:38px}
+.fn-graph__button:hover{background:var(--fg-soft);border-color:#bfdbfe}
+.fn-graph__button:focus-visible,.fn-graph__range:focus-visible{outline:3px solid #bfdbfe;outline-offset:2px}
+.fn-graph__step{font-size:12px;color:var(--fg-muted);flex:1;line-height:1.6;min-width:115px}
+.fn-graph__parameter{display:flex;align-items:center;gap:9px;flex:1 1 180px;font-size:13px}
+.fn-graph__range{width:100%;min-width:80px;accent-color:var(--fg-accent);cursor:pointer;touch-action:pan-y}
+.fn-graph__value{font-size:13px;font-variant-numeric:tabular-nums;min-width:32px;text-align:right}
+.fn-graph__flow{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;min-height:160px;padding:28px 12px;background:linear-gradient(#fff,#eff4ff)}
+.fn-graph__flow-node{padding:10px 13px;border:1px solid var(--fg-line);border-radius:10px;font-size:clamp(13px,2vw,18px);background:#fff;white-space:nowrap}
+.fn-graph__flow-node.is-active{background:#eff4ff;border-color:#bfdbfe;color:#1d4ed8}
+.fn-graph__flow-arrow{color:#60a5fa;font-size:22px}
+.fn-graph__number{display:block;width:100%;height:132px}
+.fn-graph__hidden{display:none!important}
+@media(max-width:600px){.fn-graph__shell{border-radius:11px}.fn-graph__plots{grid-template-columns:1fr}.fn-graph__panel + .fn-graph__panel{border-left:0;border-top:1px solid var(--fg-line)}.fn-graph__view{aspect-ratio:1.65;min-height:175px;max-height:255px}.fn-graph__control{padding:10px 12px 12px;gap:8px}.fn-graph>figcaption,.fn-graph__caption{padding:7px 12px 0}.fn-graph__button{min-height:40px}.fn-graph__step{flex-basis:100%;order:-1}.fn-graph__flow{min-height:140px}.fn-graph__flow-node{padding:8px 9px}}
+@media(prefers-reduced-motion:no-preference){.fn-graph__button{transition:background-color .16s,border-color .16s}.fn-graph__flow-node{transition:background-color .2s,border-color .2s}.fn-graph__curve{transition:opacity .15s}}

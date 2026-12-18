@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="991" viewBox="0 0 800 991" role="img" aria-labelledby="title desc" data-practice-id="48-4">
+<title id="title">48-4 · 练习可视化讲解</title>
+<desc id="desc">∫_0^2 dx ∫_0^{x²/2} f dy + ∫_2^{2√2} dx ∫_0^{√(8-x²)} f dy
+抛物线与圆 \(x^2+y^2=8\) 第一象限拼接，\(0\le y\le2\)。
+**答：\(\displaystyle\int_0^{2}\!\int_{\sqrt{2y}}^{\sqrt{8-y^2}}f\,dx\,dy\)**
+\(\displaystyle\int_0^{2}\!\int_{\sqrt{2y}}^{\sqrt{8-y^2}}f\,dx\,dy\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="991" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">48-4  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∫_0^2 dx ∫_0^{x²/2} f dy + ∫_2^{2√2} dx ∫_0^{√(8-x²)} f</text>
+<text x="58" y="214" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">dy</text>
+<rect x="36" y="264" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="297" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  区域图</text>
+<g transform="translate(0 304)">
+<polygon points="119.69,188.00 139.19,185.56 147.27,183.12 153.47,180.69 158.69,178.25 163.29,175.81 167.46,173.38 171.28,170.94 174.85,168.50 178.19,166.06 181.36,163.62 184.37,161.19 187.24,158.75 190.00,156.31 192.65,153.88 195.21,151.44 197.69,149.00 200.09,146.56 202.42,144.12 204.69,141.69 206.90,139.25 209.05,136.81 211.15,134.38 213.21,131.94 215.22,129.50 217.19,127.06 219.12,124.62 221.02,122.19 222.88,119.75 224.70,117.31 226.50,114.88 228.26,112.44 230.00,110.00 231.71,107.56 233.39,105.12 235.05,102.69 236.69,100.25 238.31,97.81 239.90,95.38 241.47,92.94 243.02,90.50 244.55,88.06 246.07,85.62 247.56,83.19 249.04,80.75 250.50,78.31 251.95,75.88 253.38,73.44 254.79,71.00 256.19,68.56 257.58,66.12 258.95,63.69 260.31,61.25 261.65,58.81 262.99,56.38 264.31,53.94 265.62,51.50 266.91,49.06 268.20,46.62 269.47,44.19 270.74,41.75 271.99,39.31 273.23,36.88 274.47,34.44 275.69,32.00 275.69,32.00 278.09,34.44 280.42,36.88 282.68,39.31 284.87,41.75 286.99,44.19 289.06,46.62 291.06,49.06 293.01,51.50 294.90,53.94 296.74,56.38 298.53,58.81 300.26,61.25 301.95,63.69 303.59,66.12 305.18,68.56 306.73,71.00 308.23,73.44 309.69,75.88 311.11,78.31 312.49,80.75 313.82,83.19 315.12,85.62 316.38,88.06 317.59,90.50 318.78,92.94 319.92,95.38 321.03,97.81 322.11,100.25 323.15,102.69 324.15,105.12 325.12,107.56 326.06,110.00 326.96,112.44 327.84,114.88 328.68,117.31 329.49,119.75 330.26,122.19 331.01,124.62 331.73,127.06 332.41,129.50 333.07,131.94 333.69,134.38 334.29,136.81 334.86,139.25 335.39,141.69 335.90,144.12 336.38,146.56 336.83,149.00 337.26,151.44 337.65,153.88 338.02,156.31 338.36,158.75 338.67,161.19 338.96,163.62 339.22,166.06 339.45,168.50 339.65,170.94 339.82,173.38 339.97,175.81 340.09,178.25 340.19,180.69 340.25,183.12 340.30,185.56 340.31,188.00" fill="#bee2da" stroke="#18776e" stroke-width="2"/>
+<line x1="65.00" y1="188.00" x2="394.00" y2="188.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<line x1="119.69" y1="201.00" x2="119.69" y2="13.00" stroke="#526c80" stroke-width="1.7" marker-end="url(#arrow)"/>
+<text x="401" y="194.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">x</text>
+<text x="127.69134213489858" y="19" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">y</text>
+<text x="125.69134213489858" y="207.0" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">O</text>
+<line x1="230.00" y1="110.00" x2="326.06" y2="110.00" stroke="#a65a24" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="565" y="55" font-size="26" fill="#18776e" text-anchor="middle" font-weight="700">区域 D</text>
+<text x="565" y="93" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">x=√(2y)；x=√(8−y²)</text>
+<text x="565" y="186" font-size="20" fill="#a65a24" text-anchor="middle" font-weight="400">橙线：内层积分方向</text>
+</g>
+<rect x="36" y="552" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="587" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先根据原累次积分画出区域，再换成“先 x 后</text>
+<text x="58" y="654" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">y”或反过来重新读边界。</text>
+<rect x="36" y="704" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="739" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">抛物线与圆 x²+y²=8 第一象限拼接，0≤ y≤2。</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">答：∫₀²∫_(√(2y))^(√(8-y²))f dx dy</text>
+<rect x="36" y="856" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="891" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="923" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">∫₀²∫_(√(2y))^(√(8-y²))f dx dy</text>
+</g>
+</svg>

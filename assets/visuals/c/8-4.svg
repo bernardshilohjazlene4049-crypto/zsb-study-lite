@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="852" viewBox="0 0 800 852" role="img" aria-labelledby="title desc" data-practice-id="8-4">
+  <title id="title">8-4 · 随堂题分步图解</title>
+  <desc id="desc">已知函数定义为 double calc(int a, char c) { return a + c; }，下列哪项不是该函数的合法向前声明（ ）。</desc>
+  <rect width="800" height="852" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">8-4 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="80" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">已知函数定义为 double calc(int a, char c) { return a + c; </text>
+    <text x="60" y="186" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">}，下列哪项不是该函数的合法向前声明（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="228" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="250" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="266" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="296" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. double calc(int a, char c);</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="326" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="356" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. double calc(int, char);</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="386" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="416" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. double calc(int x, char y);</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="446" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="476" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. double calc(char a, int c);</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="518" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="540" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="556" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="586" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A、B、C 参数类型顺序均为 (int, char)，仅参数名省略或换名，</text>
+    <text x="60" y="614" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">均合法。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 638 V 652 M 394 646 L 400 652 L 406 646" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="656" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="686" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D 把参数类型顺序颠倒为 (char, int)，与函数定义不匹配，非法。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="728" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="750" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="766" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="796" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D。</text>
+  </g>
+</svg>

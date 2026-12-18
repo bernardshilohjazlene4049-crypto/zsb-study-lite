@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="800" height="980" viewBox="0 0 800 980" role="img" aria-labelledby="title desc" data-practice-id="7-6">
+  <title id="title">7-6 · 随堂题分步图解</title>
+  <desc id="desc">已知 char ch2[11] = "hahahahaha"; 执行 scanf("%s", &amp;ch2[4]); 并从键盘输入 123&lt;回车&gt; 后，再执行 printf("%s", ch2); 的输出结果是（ ）。</desc>
+  <rect width="800" height="980" fill="#f7fafc"/>
+  <g data-part="header">
+    <rect x="0" y="0" width="800" height="78" rx="0" fill="#193a50" stroke="none"/>
+    <text x="40" y="49" font-size="27" fill="#ffffff" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">7-6 · C 语言随堂练习</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="90" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="112" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原题</text>
+  </g>
+  <g data-part="stem">
+    <rect x="40" y="128" width="720" height="108" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="158" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">已知 char ch2[11] = "hahahahaha"; 执行 scanf("%s", &amp;ch2[4]);</text>
+    <text x="60" y="186" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif"> 并从键盘输入 123&lt;回车&gt; 后，再执行 printf("%s", ch2); </text>
+    <text x="60" y="214" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">的输出结果是（ ）。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="256" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="278" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">选项</text>
+  </g>
+  <g data-part="option" data-option="A">
+    <rect x="40" y="294" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="324" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">A. haha123aha</text>
+  </g>
+  <g data-part="option" data-option="B">
+    <rect x="40" y="354" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="384" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B. haha123</text>
+  </g>
+  <g data-part="option" data-option="C">
+    <rect x="40" y="414" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="444" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">C. 123hahaha</text>
+  </g>
+  <g data-part="option" data-option="D">
+    <rect x="40" y="474" width="720" height="52" rx="12" fill="#ffffff" stroke="#d4e2eb"/>
+    <text x="60" y="504" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">D. hahahahaha123</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="546" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="568" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">分步解答</text>
+  </g>
+  <g data-step="1">
+    <rect x="40" y="584" width="720" height="52" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="614" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">原 ch2[0..3] 为 'h','a','h','a'。</text>
+  </g>
+  <g data-step="2">
+    <path d="M 400 638 V 652 M 394 646 L 400 652 L 406 646" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="656" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="686" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">从 &amp;ch2[4] 写入 "123" 后，ch2[4]='1', ch2[5]='2', </text>
+    <text x="60" y="714" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">ch2[6]='3', ch2[7]='\0'。</text>
+  </g>
+  <g data-step="3">
+    <path d="M 400 738 V 752 M 394 746 L 400 752 L 406 746" fill="none" stroke="#237b82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="40" y="756" width="720" height="80" rx="12" fill="#edf5fa" stroke="#b9d5e5"/>
+    <text x="60" y="786" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">printf("%s", ch2) 输出到 ch2[7] 的 '\0' 停止，结果为 </text>
+    <text x="60" y="814" font-size="20" fill="#233b50" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">haha123。</text>
+  </g>
+  <g data-part="label">
+    <rect x="40" y="856" width="5" height="23" rx="2" fill="#237b82" stroke="none"/>
+    <text x="56" y="878" font-size="22" fill="#16545c" font-weight="700" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">答案</text>
+  </g>
+  <g data-part="answer">
+    <rect x="40" y="894" width="720" height="52" rx="12" fill="#e8f5ee" stroke="#68a48b"/>
+    <text x="60" y="924" font-size="20" fill="#20553e" font-family="'Noto Sans CJK SC','Microsoft YaHei','PingFang SC',sans-serif">B。</text>
+  </g>
+</svg>

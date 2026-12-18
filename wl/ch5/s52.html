@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>5.2 IPv6 数据报的组成 · 计算机网络 · 辽宁专升本</title>
+<meta name="description" content="计算机网络 · 5.2 IPv6 数据报的组成">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/css/site-unify.css">
+<link rel="stylesheet" href="../../assets/css/site-shell.css">
+<script src="../../assets/js/site-shell.js"></script>
+<link rel="stylesheet" href="../../assets/css/wy-points.css">
+<link rel="stylesheet" href="../../assets/css/net-viz.css">
+<script src="../../assets/js/wy-points.js" defer></script>
+<script src="../../assets/js/net-viz.js" defer></script>
+  <link rel="canonical" href="https://bernardshilohjazlene4049-crypto.github.io/zsb-study-lite/wl/ch5/s52.html">
+  <meta name="zsb-module" content="network">
+  <meta name="zsb-status" content="ready">
+
+<!-- videos-v1:start -->
+<link rel="stylesheet" href="../../assets/css/videos-v1.css">
+<script defer src="../../assets/js/videos-v1.js" data-download-base="https://github.com/bernardshilohjazlene4049-crypto/zsb-study-lite/releases/download/videos-v1/"></script>
+<!-- videos-v1:end -->
+</head>
+<body class="wy-points-page wl-page">
+<header class="site-header"><div class="site-header__inner"><a class="site-brand" href="../../index.html">辽宁专升本</a><nav class="site-nav" aria-label="全站导航"><a href="../../search.html" data-pagefind-ignore>搜索</a></nav></div></header>
+<main class="site-main"><div class="site-container">
+<div class="wy-layout" data-chapter="net.ch5">
+<article class="sh-card wy-sheet"><header class="wy-point-head"><span class="wy-point-no">5.2</span><h1>5.2 IPv6 数据报的组成</h1>
+<!-- videos-v1:start -->
+<details class="v1-videos" id="videos-v1" data-release="published" data-pagefind-ignore><summary>知识点讲解视频（1）</summary>
+
+<ul>
+<li data-video-id="net.s52" data-asset="net.s52.mp4" data-duration="61.16" data-bytes="1233768" data-sha256="6dcce39ca50f6865345424910840bbf47e56fa8cc2b04e402da38760ef2c26c8"><img data-cover="../../assets/videos-v1/posters/net.s52.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><div><span class="v1-title">5.2 IPv6 数据报的组成</span> <span class="v1-time">1:01</span></div></li>
+</ul>
+</details>
+<!-- videos-v1:end -->
+</header><!--lab:illus--><div class="wy-illus" data-illus="wl.ch5.s52" hidden></div><!--/lab:illus-->
+<section class="wy-entry" id="e-5-2-1"><div class="wy-entry-top"><h2 id="e-5-2-1-h">（2）IPv6 数据报的组成</h2><button class="sh-btn" type="button" data-open-photo data-photos="1" data-pagefind-ignore>打开原图</button></div><div class="wy-source wy-paper"><div class="wy-source-row wl-source-mark"><p>【印刷】</p></div><div class="wy-source-row"><p>（2）IPv6 数据报的组成</p></div><div class="wy-source-row"><p>● 由两大部分组成：</p></div><div class="wy-source-row"><p>1. 基本首部　40B</p></div><div class="wy-source-row"><p>2. 有效载荷　有效载荷也称为净负荷。有效载荷允许有零个或多个扩展首部，再后面是数据部分。</p></div><div class="wy-source-row"><p>（图）IPv6 数据报：基本首部（40 字节，发送在前）+ 有效载荷（不超过 65535 字节）；有效载荷 = 扩展首部 1 … 扩展首部 N（选项）+ 数据部分</p></div></div><div class="wy-supplement wy-paper"><h3>整理</h3><p>IPv6 数据报 = 基本首部（固定 40 字节）+ 有效载荷（也叫净负荷，不超过 65535 字节）。</p><p>有效载荷里可以有 0 个或多个扩展首部（属于选项），后面是数据部分。基本首部最先发送。</p></div><!--gem:5-2-1--><div class="wy-supplement wy-paper wy-gem"><h3>讲解</h3><ul>
+<li><strong>直观意思</strong>：IPv6 把快递单（基本首部）做了大瘦身和大规整：字段减少、长度死死固定在 40 字节，常用的只留 8 个核心字段；像“分片、路由选项”这种不是每次都用的附加单据，全部挪到外面做成“扩展首部”，像链表一样用“下一个首部”指针一个串一个，不需要就不挂。  </li>
+<li><strong>为什么</strong>：IPv4 的基本首部长度是可变的（20–60 字节），路由器每收到一个包都要先算首部长度、处理各种可选项、还要重算首部检验和，转发很慢；IPv6 把基本首部定死在 40 字节，绝大多数扩展首部沿途路由器甚至不用看（只有逐跳选项才逐跳检查），极大提高了路由器硬件转发效率。</li>
+</ul></div><!--/gem:5-2-1--><div class="wy-viz wy-paper" data-pagefind-ignore><h3>可视化讲解</h3><figure class="nv" role="group" aria-label="可视化讲解 1" data-viz="{&quot;m&quot;:&quot;steps&quot;,&quot;f&quot;:[{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;基本首部 40B | 有效载荷 ≤65535B&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;sc&quot;,&quot;min&quot;:0,&quot;max&quot;:100,&quot;sg&quot;:[{&quot;a&quot;:0,&quot;b&quot;:20,&quot;c&quot;:&quot;n hi&quot;,&quot;x&quot;:&quot;基本首部 40B&quot;},{&quot;a&quot;:20,&quot;b&quot;:100,&quot;c&quot;:&quot;h&quot;,&quot;x&quot;:&quot;有效载荷 ≤65535B&quot;}],&quot;lg&quot;:0}]},{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;有效载荷 = 扩展首部 1 … 扩展首部 N + 数据部分&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;sc&quot;,&quot;min&quot;:0,&quot;max&quot;:100,&quot;sg&quot;:[{&quot;a&quot;:0,&quot;b&quot;:20,&quot;c&quot;:&quot;n&quot;,&quot;x&quot;:&quot;基本首部 40B&quot;},{&quot;a&quot;:20,&quot;b&quot;:45,&quot;c&quot;:&quot;s&quot;,&quot;x&quot;:&quot;扩展首部 1 … 扩展首部 N&quot;},{&quot;a&quot;:45,&quot;b&quot;:100,&quot;c&quot;:&quot;h&quot;,&quot;x&quot;:&quot;数据部分&quot;}],&quot;lg&quot;:0}]}]}"></figure><figure class="nv" role="group" aria-label="可视化讲解 2" data-viz="{&quot;m&quot;:&quot;steps&quot;,&quot;f&quot;:[{&quot;l&quot;:&quot;&quot;,&quot;r&quot;:&quot;基本首部发送在前&quot;,&quot;b&quot;:[{&quot;t&quot;:&quot;sc&quot;,&quot;min&quot;:0,&quot;max&quot;:100,&quot;sg&quot;:[{&quot;a&quot;:0,&quot;b&quot;:20,&quot;c&quot;:&quot;n hi&quot;,&quot;x&quot;:&quot;基本首部 40B&quot;},{&quot;a&quot;:20,&quot;b&quot;:100,&quot;c&quot;:&quot;h&quot;,&quot;x&quot;:&quot;有效载荷 ≤65535B&quot;}],&quot;lg&quot;:0},{&quot;t&quot;:&quot;ln&quot;,&quot;i&quot;:[[&quot;→ 发送方向&quot;,&quot;&quot;]]}]}]}"></figure></div><div class="wy-selfcheck"><h3>自测要点</h3><ol class="wy-practice"><li class="sh-card"><span class="rn">1</span><span>IPv6 基本首部多少字节？</span></li><li class="sh-card"><span class="rn">2</span><span>有效载荷最长多少字节？</span></li><li class="sh-card"><span class="rn">3</span><span>扩展首部放在哪一部分里，可以有几个？</span></li></ol></div></section><section id="practice" class="wy-unit"><h2 id="practice-h">习题</h2><ul class="wy-practice-links"><li><a href="#e-5-2-1">IPv6 基本首部多少字节？</a></li><li><a href="#e-5-2-1">有效载荷最长多少字节？</a></li><li><a href="#e-5-2-1">扩展首部放在哪一部分里，可以有几个？</a></li></ul></section></article>
+</div>
+</div></main>
+<dialog class="wy-photo" aria-labelledby="wy-photo-title" data-pagefind-ignore><header><strong id="wy-photo-title">原图 · 笔记 02</strong><div><button type="button" class="sh-btn" data-photo-zoom aria-pressed="false" data-pagefind-ignore>放大</button><button type="button" class="sh-btn" data-photo-close data-pagefind-ignore>关闭</button></div></header><div class="wy-photo-tabs" aria-label="原图" data-pagefind-ignore><button type="button" class="sh-btn" data-photo-number="1" data-photo="../原图/n02.jpg" data-width="1920" data-height="1080">原图 · 笔记 02</button></div><div class="wy-photo-scroll" tabindex="0" data-pagefind-ignore><img alt="" width="1920" height="1080"></div></dialog>
+<script src="../../assets/js/page-study.js" data-page="wl-s52" data-subject="network"></script>
+<script type="module" src="../../assets/js/features/network-mindmaps.js" data-page="wl-s52"></script>
+</body></html>

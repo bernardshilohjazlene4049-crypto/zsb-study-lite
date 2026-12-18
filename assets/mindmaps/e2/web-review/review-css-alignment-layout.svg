@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="1246" viewBox="0 0 690 1246" role="img" aria-labelledby="svg-title svg-desc" data-topic-id="review:css-alignment-layout" data-source="notes/web-review.html#css-alignment-layout">
+<title id="svg-title">09 CSS文本对齐、容器居中与传统align属性 · 思维导图</title>
+<desc id="svg-desc">节点逐字摘自 notes/web-review.html</desc>
+<rect width="100%" height="100%" fill="#f6f8fb"/>
+<path d="M 48 74 V 1011" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 130 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 868 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 48 1011 H 72" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 172 V 710" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 228 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 341 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 469 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 582 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 710 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1068 V 1154" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<path d="M 96 1154 H 120" fill="none" stroke="#9bb2c8" stroke-width="2"/>
+<g data-node="0" data-depth="0">
+<rect x="24" y="20" width="642" height="54" rx="12" fill="#1f4568" stroke="#173650" stroke-width="1.6"/>
+<text x="42" y="53" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" fill="#ffffff">09 CSS文本对齐、容器居中与传统align属性</text>
+</g>
+<g data-node="1" data-depth="1">
+<rect x="72" y="88" width="594" height="84" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="121" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">能够区分文字在容器中居中、容器本身居中以及历史H</text>
+<text x="90" y="151" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">TML对齐写法。</text>
+</g>
+<g data-node="2" data-depth="2">
+<rect x="120" y="186" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="219" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">text-align:center主要控制容器内行内级内</text>
+<text x="138" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">容的水平对齐，不直接让容器自身水平居中。</text>
+</g>
+<g data-node="3" data-depth="2">
+<rect x="120" y="284" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="317" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">对于具有适当宽度且存在剩余水平空间的块级容器，可</text>
+<text x="138" y="347" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">以使用左右自动外边距进行水平居中，例如margin</text>
+<text x="138" y="377" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">:0 auto。</text>
+</g>
+<g data-node="4" data-depth="2">
+<rect x="120" y="412" width="546" height="114" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="445" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">固定高度且只有单行文本时，可以通过适当设置line</text>
+<text x="138" y="475" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">-height实现视觉上的垂直居中，但不适合一般多</text>
+<text x="138" y="505" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">行内容。</text>
+</g>
+<g data-node="5" data-depth="2">
+<rect x="120" y="540" width="546" height="84" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="573" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">现代多行或复杂布局可采用Flexbox等布局方式，</text>
+<text x="138" y="603" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">根据主轴和交叉轴选择对齐属性。</text>
+</g>
+<g data-node="6" data-depth="2">
+<rect x="120" y="638" width="546" height="144" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="671" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">旧教材可能通过align属性控制文本、图片或表格外</text>
+<text x="138" y="701" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">观；现代实现应按实际需求区分text-align、ma</text>
+<text x="138" y="731" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">rgin-inline、caption-side、vertic</text>
+<text x="138" y="761" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">al-align等CSS属性。</text>
+</g>
+<g data-node="7" data-depth="1">
+<rect x="72" y="796" width="594" height="144" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="829" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">易错点 margin:0 auto不是通用垂直居中方法</text>
+<text x="90" y="859" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">；text-align:center也不会自动改变块级盒</text>
+<text x="90" y="889" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">子在页面中的位置。历史align属性在不同元素上的</text>
+<text x="90" y="919" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">含义并不完全一致。</text>
+</g>
+<g data-node="8" data-depth="1">
+<rect x="72" y="954" width="594" height="114" rx="12" fill="#dceaf5" stroke="#8eabc3" stroke-width="1.6"/>
+<text x="90" y="987" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">自测 一个宽300px的块级容器需要在父容器中水平</text>
+<text x="90" y="1017" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">居中，同时希望容器内部文字居中。应分别采用什么C</text>
+<text x="90" y="1047" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="600" fill="#214765">SS思路？</text>
+</g>
+<g data-node="9" data-depth="2">
+<rect x="120" y="1082" width="546" height="144" rx="12" fill="#ffffff" stroke="#c3d0dc" stroke-width="1.6"/>
+<text x="138" y="1115" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">①让容器具有明确或适当的宽度，并使用左右auto外</text>
+<text x="138" y="1145" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">边距进行水平居中。②为容器设置text-align:c</text>
+<text x="138" y="1175" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">enter，使内部行内文本水平居中。二者分别解决容</text>
+<text x="138" y="1205" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="20" font-weight="400" fill="#263747">器位置与内容位置问题。</text>
+</g>
+</svg>

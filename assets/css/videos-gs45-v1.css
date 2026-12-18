@@ -1,0 +1,26 @@
+/* Layout for the gs45 blocks, which intentionally have no poster images. */
+.v1-gs45 > ul > li {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.v1-gs45 > ul > li > div:has(> .v1-title) {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .3rem .6rem;
+  min-width: 0;
+}
+
+.v1-gs45 .v1-title {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .v1-gs45 > ul > li > div:has(> .v1-title) {
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+  }
+}

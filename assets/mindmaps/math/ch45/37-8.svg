@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="991" viewBox="0 0 800 991" role="img" aria-labelledby="title desc" data-practice-id="37-8">
+<title id="title">37-8 · 练习可视化讲解</title>
+<desc id="desc">过 (0,0,0),(1,2,3),(2,-1,1) 的平面
+\(n=\overrightarrow{OA}\times\overrightarrow{OB}\) 用两点 \((1,2,3),(2,-1,1)\) 得 \(n=(5,5,-5)\)。**答：\(x+y-z=0\)**
+\(x+y-z=0\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="991" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">37-8  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">过 (0,0,0),(1,2,3),(2,-1,1) 的平面</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<polygon points="80.00,155.00 256.00,155.00 309.00,75.00 133.00,75.00" fill="#d5eae5" stroke="#18776e" stroke-width="2"/>
+<circle cx="192" cy="114" r="5" fill="#233b50" stroke="none" stroke-width="2"/>
+<text x="205" y="138" font-size="20" fill="#233b50" text-anchor="start" font-weight="400">P</text>
+<text x="105" y="180" font-size="20" fill="#526c80" text-anchor="start" font-weight="400">平面示意</text>
+<line x1="192.00" y1="114.00" x2="192.00" y2="20.00" stroke="#235e90" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="202" y="34" font-size="22" fill="#235e90" text-anchor="start" font-weight="400">n</text>
+<rect x="353" y="28" width="386" height="54" rx="10" fill="#edf5fa" stroke="#a9c0d0"/>
+<text x="546" y="53" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">OA=(1,2,3)，OB=(2,−1,1)</text>
+<line x1="546.00" y1="82.00" x2="546.00" y2="92.00" stroke="#18776e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="353" y="94" width="386" height="54" rx="10" fill="#edf5fa" stroke="#a9c0d0"/>
+<text x="546" y="119" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">OA×OB=(5,5,−5)</text>
+<line x1="546.00" y1="148.00" x2="546.00" y2="158.00" stroke="#18776e" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="353" y="160" width="386" height="54" rx="10" fill="#edf5fa" stroke="#a9c0d0"/>
+<text x="546" y="185" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">过原点</text>
+</g>
+<rect x="36" y="517" width="728" height="173" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">先找法向量 n（已知 // 平面则抄其法向量；已知 //</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">两方向则叉积；垂直于某平面则 n· n₀=0），再代点法式；</text>
+<text x="58" y="654" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">两平面关系看 n₁· n₂ 与系数比例。</text>
+<rect x="36" y="704" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="739" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">n=向量 OA×向量 OB 用两点 (1,2,3),(2,-1,1) 得 n=(5,5,-5)。</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">答：x+y-z=0</text>
+<rect x="36" y="856" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="891" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="923" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">x+y-z=0</text>
+</g>
+</svg>

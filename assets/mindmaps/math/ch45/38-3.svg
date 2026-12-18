@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="991" viewBox="0 0 800 991" role="img" aria-labelledby="title desc" data-practice-id="38-3">
+<title id="title">38-3 · 练习可视化讲解</title>
+<desc id="desc">过 A(1,2,1) 且平行于直线 {2x-4y+z=0, 3x-y-2z=0} 的直线
+\(s=(2,-4,1)\times(3,-1,-2)=(9,7,10)\)，过 \((1,2,1)\)。**答：\(\dfrac{x-1}{9}=\dfrac{y-2}{7}=\dfrac{z-1}{10}\)**
+\(\dfrac{x-1}{9}=\dfrac{y-2}{7}=\dfrac{z-1}{10}\)</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L7 3 L0 6 Z" fill="#526c80"/></marker></defs>
+<rect width="800" height="991" rx="18" fill="#f2f7fa"/>
+<g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="36" y="24" width="728" height="72" rx="10" fill="#20486b" stroke="none"/>
+<text x="58" y="68" font-size="30" fill="#ffffff" text-anchor="start" font-weight="700">38-3  ·  高数第四、五章练习</text>
+<rect x="36" y="112" width="728" height="103" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="147" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">01  原题</text>
+<text x="58" y="179" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">过 A(1,2,1) 且平行于直线 {2x-4y+z=0, 3x-y-2z=0} 的直线</text>
+<rect x="36" y="229" width="728" height="274" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="262" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">02  关系与计算示意</text>
+<g transform="translate(0 269)">
+<rect x="65.0" y="63.0" width="200" height="82" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="165.0" y="88.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">n₁=(2,−4,1)，</text>
+<text x="165.0" y="118.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">n₂=(3,−1,−2)</text>
+<line x1="269.00" y1="104.00" x2="294.00" y2="104.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="300.0" y="63.0" width="200" height="82" rx="10" fill="#edf5fa" stroke="#9db9cb"/>
+<text x="400.0" y="88.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">s=n₁×n₂=(9,7,</text>
+<text x="400.0" y="118.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">10)</text>
+<line x1="504.00" y1="104.00" x2="529.00" y2="104.00" stroke="#18776e" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="535.0" y="63.0" width="200" height="82" rx="10" fill="#e4f2ef" stroke="#9db9cb"/>
+<text x="635.0" y="88.0" font-size="22" fill="#233b50" text-anchor="middle" font-weight="400">过 A(1,2,1)</text>
+</g>
+<rect x="36" y="517" width="728" height="173" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="552" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">03  本考点套路（原稿）</text>
+<text x="58" y="584" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">交线方向 s=n₁× n₂；过点 + 方向 → 参数式/点向式；</text>
+<text x="58" y="619" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">线面位置先算 s· n，为 0 再代点；两直线先看方向是否平行，</text>
+<text x="58" y="654" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">再联立判相交/异面。</text>
+<rect x="36" y="704" width="728" height="138" rx="10" fill="#ffffff" stroke="#cfdee6"/>
+<text x="58" y="739" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">04  解题过程（原稿）</text>
+<text x="58" y="771" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">s=(2,-4,1)×(3,-1,-2)=(9,7,10)，过 (1,2,1)。答：(x-1)/(9)</text>
+<text x="58" y="806" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">=(y-2)/(7)=(z-1)/(10)</text>
+<rect x="36" y="856" width="728" height="103" rx="10" fill="#e4f2ef" stroke="#cfdee6"/>
+<text x="58" y="891" font-size="22" fill="#18776e" text-anchor="start" font-weight="700">05  源稿答案</text>
+<text x="58" y="923" font-size="24" fill="#233b50" text-anchor="start" font-weight="400">(x-1)/(9)=(y-2)/(7)=(z-1)/(10)</text>
+</g>
+</svg>
